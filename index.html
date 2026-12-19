@@ -228,7 +228,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 <!-- 1 FLUX -->
 <section class="page" id="p1"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 1</span>
   <div class="kicker">3.1</div><h2>Area vector and electric flux</h2>
-  <p class="lead">A flat plate of area 0.5 m² sits in a uniform field \(E = 100\ \mathrm{N/C}\). Tilt it and count the lines that thread it.</p>
+  <p class="lead">A flat plate of area 0.5 m² sits in a uniform field \(E = 100\ \mathrm{N/C}\). Tap one of the angles on the picture (or use the slider) and count the lines that thread it.</p>
   <div class="row">
     <div class="col"><div class="pinned"><canvas id="plate" width="620" height="380" aria-label="tilting plate in uniform field"></canvas><span class="hint">drag to turn</span></div></div>
     <div class="col">
@@ -300,7 +300,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 <!-- 2 SOLID ANGLE -->
 <section class="page" id="p2"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 2</span>
   <div class="kicker">3.2</div><h2>Solid angle and the flux of a point charge</h2>
-  <p class="lead">Lines leave a point charge evenly in every direction. A disc on the axis catches exactly the lines inside the cone drawn from the charge to its rim. Widen the disc and compare the count with the formula.</p>
+  <p class="lead">Lines leave a point charge evenly in every direction. A disc on the axis catches exactly the lines inside the cone drawn from the charge to its rim. Tap one of the three standard discs on the picture, then fine-tune with the slider, and compare the count with the formula.</p>
   <div class="row">
     <div class="col" style="flex:1.4 1 460px"><div class="pinned"><canvas id="coneCv" width="760" height="440" aria-label="cone of field lines from a point charge to a disc"></canvas><span class="hint">drag to turn</span></div></div>
     <div class="col">
@@ -406,7 +406,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 <!-- 3 GAUSS -->
 <section class="page" id="p3"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 3</span>
   <div class="kicker">3.3</div><h2>Gauss's law</h2>
-  <p class="lead">Each unit of charge sends out 10 lines. Every crossing going <span style="color:#2f7d43">out</span> scores +1, going <span style="color:var(--red)">in</span> scores −1. Change the surface, move the charge out through the wall, add a second charge outside: watch the <b>net</b>.</p>
+  <p class="lead">Each unit of charge sends out 10 lines. Every crossing going <span style="color:#2f7d43">out</span> scores +1, going <span style="color:var(--red)">in</span> scores −1. Change the surface, move the charge out through the wall, add a second charge outside: watch the <b>net</b>. Tap a ring on the x-axis to put the charge there.</p>
   <div class="pinned"><canvas id="lab3" width="1000" height="440" aria-label="3D surface around a charge with field lines being counted"></canvas><span class="hint">drag to turn</span></div>
   <div class="row">
     <div class="col">
@@ -494,7 +494,8 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="slider"><label for="mr">radius r</label><input type="range" id="mr" min="0.10" max="0.50" step="0.05" value="0.20"><output id="mrO"></output></div>
     <div class="slider"><label for="mq">charge q</label><input type="range" id="mq" min="1" max="3" step="1" value="1"><output id="mqO"></output></div>
     <div class="slider"><label for="moff">charge off-centre</label><input type="range" id="moff" min="0" max="0.8" step="0.2" value="0"><output id="moffO"></output></div>
-  </div><div class="col"><span class="readout" id="mRead">φ = —</span><br><button class="btn pri" id="mSweep">▶ Add the flux tile by tile</button></div></div>
+  </div><div class="col"><span class="readout" id="mRead">φ = —</span><br><button class="btn pri" id="mSweep">Add the flux tile by tile</button>
+    <div id="mGuess" style="margin-top:10px"><p class="small" style="margin:0">Guess first: push the 1 nC charge almost to the wall (0.8 r). The total will be</p><button class="btn" data-g="more">bigger</button><button class="btn" data-g="same">the same</button><button class="btn" data-g="less">smaller</button><div id="mGfb"></div></div></div></div>
   <div class="prob qk" data-type="mcq" data-ans="1" id="c3"><div class="ptag">Quick check</div>
     <p>A closed surface encloses \(+2q\). A charge \(+3q\) sits just outside it. The net flux through the surface is</p>
     <div class="opts row2"><button class="opt">\(5q/\varepsilon_0\)</button><button class="opt">\(2q/\varepsilon_0\)</button><button class="opt">\(-q/\varepsilon_0\)</button><button class="opt">it depends on the shape</button></div>
@@ -510,11 +511,19 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
   <div class="kicker">3.2–3.3 · Symmetry</div><h2>Complete the solid: charges on cubes</h2>
   <p class="lead">A charge at corner O of a cube: most of its lines miss the cube. Build seven more cubes around it and O becomes the centre of one big cube.</p>
   <div class="row"><div class="col" style="flex:1.4 1 420px"><div class="pinned"><canvas id="cornerCv" width="700" height="440" aria-label="eight cubes around a corner charge"></canvas><span class="hint">drag to turn</span></div>
-      <button class="btn pri" id="buildCubes">▶ Add the 7 cubes that complete the solid</button></div>
+      <button class="btn pri" id="buildCubes">Add one more cube</button> <span class="small">or tap the picture</span></div>
     <div class="col"><div class="theory" style="margin-top:0">
       <h3>The rule</h3>
       <p>When a point charge sits on a cube (or other symmetric solid), build the smallest arrangement of identical solids that surrounds it completely. The total flux \(q/\varepsilon_0\) is then shared equally among identical faces placed alike with respect to the charge. A face in the plane of the charge, so that \(\vec E\) only skims it, receives none.</p>
     </div></div></div>
+  <h3 style="font:600 20px 'Source Serif 4';margin:22px 0 4px">Put the charge on the cube</h3>
+  <p class="lead">Drag the charge, or tap one of the small rings: it snaps to the places exam questions use. Each face shows its share of the charge's total flux \(q/\varepsilon_0\); the cube's total is at the bottom.</p>
+  <div class="row"><div class="col" style="flex:1.4 1 420px"><div class="pinned"><canvas id="cubeCv" width="700" height="460" aria-label="cube with a charge that snaps to standard positions; flux share shown on each face"></canvas><span class="hint">drag the charge · drag elsewhere to turn</span></div></div>
+    <div class="col">
+      <div class="chips" id="cubePos"><button class="btn" data-k="0">Body centre</button><button class="btn" data-k="1">Face centre</button><button class="btn" data-k="2">Edge middle</button><button class="btn" data-k="3">Corner</button><button class="btn" data-k="4">Off-centre inside</button><button class="btn" data-k="5">Outside, near a face</button></div>
+      <p id="cubeSay" style="font-size:17px"></p>
+      <p class="small">Blue face: flux goes out. Red face: flux comes in. No colour: the field only skims that face, so it carries nothing. The numbers are fractions of \(q/\varepsilon_0\).</p>
+    </div></div>
   <div class="theory">
 <div data-call="Asked very often: charge at a corner, flux through a far face">    <table class="sum">
       <tr><th>Where q sits</th><th>Cubes needed</th><th>Flux through the cube</th><th>Per face</th></tr>
@@ -573,20 +582,11 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="sol hide"><div class="kicker">Solution</div><b>Force from flux.</b> The plate has density \(\sigma = q/2RL\). On an element \(dA\) the force normal to the plate is \(\sigma E_n\,dA\), and \(\int E_n\,dA\) is the flux \(\phi\) of the half-cylinder's field through the plate: \(F = \sigma\phi\) (components along the plate cancel by symmetry).
       <br><b>The flux.</b> Cut the half-cylinder into long strips parallel to the axis; each is a line charge \(dQ\), whose flux \(dQ/\varepsilon_0\) spreads out evenly by angle round it. Seen from any point of the semicircle, the diameter (the plate) subtends 90° (angle in a semicircle), so a quarter of every strip's flux crosses the plate: \(\phi = Q/4\varepsilon_0\).
       \[F = \frac{q}{2RL}\cdot\frac{Q}{4\varepsilon_0} = \frac{qQ}{8\varepsilon_0RL}\ \Rightarrow\ \textbf{(D)}.\]</div></div>
-  <h3 style="font:600 20px 'Source Serif 4';margin:22px 0 4px">What symmetry cannot do</h3>
-  <p class="lead">A 1 nC charge anywhere inside a cube of side 0.4 m. The meter integrates \(\vec E\cdot\hat n\) over each face separately; the front face is coloured by how much flux each bit carries.</p>
-  <div class="row"><div class="col" style="flex:1.4 1 420px"><div class="pinned"><canvas id="cubeCv" width="700" height="420" aria-label="cube with off-centre charge"></canvas><span class="hint">drag to turn</span></div></div>
-    <div class="col">
-      <div class="slider"><label for="cx">charge x</label><input type="range" id="cx" min="-0.15" max="0.15" step="0.05" value="0.1"><output id="cxO"></output></div>
-      <div class="slider"><label for="cz">charge z</label><input type="range" id="cz" min="-0.15" max="0.15" step="0.05" value="0.1"><output id="czO"></output></div>
-      <table class="data" id="faceTab"></table>
-      <p class="small">The total is always \(q/\varepsilon_0\), but the faces share it unequally and \(E\) changes across each face. Gauss's law always holds; it gives \(E\) only when symmetry makes \(E\) constant over the surface (next page).</p>
-    </div></div>
   <div class="prob qk" data-type="mcq" data-ans="2" id="c4"><div class="ptag">Quick check</div>
     <p>A charge \(q\) sits at a corner of a cube. The flux through one of the three faces that do <b>not</b> touch that corner is</p>
     <div class="opts row2"><button class="opt">\(q/6\varepsilon_0\)</button><button class="opt">\(q/8\varepsilon_0\)</button><button class="opt">\(q/24\varepsilon_0\)</button><button class="opt">\(q/48\varepsilon_0\)</button></div>
     <div class="fb"></div>
-    <div class="sol hide">Eight cubes surround the corner, so this cube gets \(q/8\varepsilon_0\). The three faces at the corner pass nothing (\(\vec E\) lies in them), so the three far faces share it: \(q/24\varepsilon_0\) each. Press the build button: the readout at the bottom checks it numerically.</div>
+    <div class="sol hide">Eight cubes surround the corner, so this cube gets \(q/8\varepsilon_0\). The three faces at the corner pass nothing (\(\vec E\) lies in them), so the three far faces share it: \(q/24\varepsilon_0\) each. Add all 8 cubes in the picture above: the readout at the bottom checks it numerically, and the cube below shows it on the faces.</div>
   </div>
   <p class="bridge">Next: Fields from Gauss's law. When symmetry fixes the direction of E, the flux equation gives E itself: wire, sheet, shell, sphere.</p>
   <div class="next"><button class="btn" data-go="3">← Back: Gauss's law</button><button class="btn pri" data-go="5">Next: Fields from Gauss's law →</button></div>
@@ -719,9 +719,9 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 <!-- 6 NON-UNIFORM, CAVITIES -->
 <section class="page" id="p6"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 6</span>
   <div class="kicker">3.5–3.6</div><h2>Non-uniform density; cavities</h2>
-  <p class="lead">A uniformly charged ball with a spherical hole in it. The arrows show the field at each point of a grid. Slide the hole off-centre: every arrow <b>inside the hole</b> is the same.</p>
+  <p class="lead">A uniformly charged ball with a spherical hole in it. The arrows show the field at each point of a grid. Drag the hole sideways on the picture: every arrow <b>inside the hole</b> stays the same.</p>
   <div class="row">
-    <div class="col" style="flex:1.4 1 460px"><div class="pinned"><canvas id="cavCv" width="760" height="460" aria-label="field arrows in a charged ball with a spherical cavity"></canvas></div></div>
+    <div class="col" style="flex:1.4 1 460px"><div class="pinned"><canvas id="cavCv" width="760" height="460" aria-label="field arrows in a charged ball with a spherical cavity" style="cursor:ew-resize"></canvas><span class="hint">drag the hole</span></div></div>
     <div class="col">
       <div class="slider"><label for="cavA">cavity offset a</label><input type="range" id="cavA" min="0" max="1" step="0.05" value="0.5"><output id="cavAO"></output></div>
       <span class="readout" id="cavRead"></span>
@@ -878,9 +878,10 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 <!-- 7 CONDUCTORS -->
 <section class="page" id="p7"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 7</span>
   <div class="kicker">Gauss's law at work</div><h2>Conductors</h2>
-  <p class="lead">A metal slab is full of free electrons. Switch on an outside field and watch them move until they cancel it inside.</p>
+  <p class="lead">A metal slab is full of free electrons. Step through what happens when an outside field is switched on: the electrons move until they cancel it inside.</p>
   <div class="pinned"><canvas id="condCv" width="1000" height="330" aria-label="electrons in a conductor rearranging"></canvas></div>
-  <button class="btn pri" id="condGo">⚡ Switch on the field</button> <span class="readout" id="condRead"></span>
+  <button class="btn pri" id="condGo">Next stage</button> <span class="small">or tap the metal</span> <span class="readout" id="condRead"></span>
+  <p id="condSay" style="font-size:17px;margin:6px 0 0"></p>
   <div id="r-cond" class="theory">
     <h3>A conductor in electrostatic equilibrium</h3><figure class="dfig"><svg viewBox="0 0 300 200" role="img" aria-label="conductor in equilibrium"><path d="M60,60 C120,20 220,30 250,90 C270,140 200,180 130,170 C70,160 40,110 60,60 Z" fill="rgba(120,130,150,.30)" stroke="#1d2433" stroke-width="2"/><text x="70" y="58" fill="#c0312b" font-size="16" text-anchor="middle" class="hw">+</text><text x="120" y="36" fill="#c0312b" font-size="16" text-anchor="middle" class="hw">+</text><text x="185" y="40" fill="#c0312b" font-size="16" text-anchor="middle" class="hw">+</text><text x="240" y="80" fill="#c0312b" font-size="16" text-anchor="middle" class="hw">+</text><text x="255" y="130" fill="#c0312b" font-size="16" text-anchor="middle" class="hw">+</text><text x="200" y="172" fill="#c0312b" font-size="16" text-anchor="middle" class="hw">+</text><text x="130" y="172" fill="#c0312b" font-size="16" text-anchor="middle" class="hw">+</text><text x="62" y="130" fill="#c0312b" font-size="16" text-anchor="middle" class="hw">+</text><text x="150" y="105" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">E = 0 inside</text><line x1="120" y1="30" x2="112" y2="6" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><line x1="250" y1="90" x2="282" y2="78" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><line x1="200" y1="176" x2="210" y2="198" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><line x1="58" y1="62" x2="30" y2="44" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><text x="150" y="196" fill="#c0312b" font-size="13" text-anchor="middle" class="hw">charge on the surface; E ⟂ surface</text></svg><figcaption>Charge sits on the surface; E is zero inside and normal just outside.</figcaption></figure>
     <p>In a metal the outer electrons are free to wander through the whole body. If a field existed anywhere inside, they would drift under \(-e\vec E\): that would be a current. In equilibrium nothing moves, so <b>the field inside the material of a conductor is zero</b>. The induced charges make a field \(\vec E_i\) that cancels \(\vec E_0\) exactly inside.</p>
@@ -998,6 +999,10 @@ function glow(cam,v,R,col){var P=cam.p(v),c=cam.c,r=R*P[3]*cam.sc,g=c.createRadi
 function paper(c,w,h,step){c.fillStyle="#fff";c.fillRect(0,0,w,h);c.strokeStyle="#eef2f7";c.lineWidth=1;for(var x=0;x<=w;x+=step){c.beginPath();c.moveTo(x+.5,0);c.lineTo(x+.5,h);c.stroke();}for(var y=0;y<=h;y+=step){c.beginPath();c.moveTo(0,y+.5);c.lineTo(w,y+.5);c.stroke();}}
 function fib(N,seed){var out=[];for(var i=0;i<N;i++){var y=1-2*(i+0.5)/N,r=Math.sqrt(1-y*y),ph=i*2.399963+seed;out.push([r*Math.cos(ph),y,r*Math.sin(ph)]);}return out;}
 function add(a,b,k){k=k==null?1:k;return [a[0]+b[0]*k,a[1]+b[1]*k,a[2]+b[2]*k];}
+function cvXY(cv,e){var r=cv.getBoundingClientRect();return [(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height];}
+function onTap(cv,fn){var d=null;cv.addEventListener("pointerdown",function(e){d=[e.clientX,e.clientY];});cv.addEventListener("pointerup",function(e){if(!d)return;var m=Math.hypot(e.clientX-d[0],e.clientY-d[1]);d=null;if(m<6){var p=cvXY(cv,e);fn(p[0],p[1]);}});}
+function chipRow(c,list,x,y,selIdx){var out=[];c.font="600 13px JetBrains Mono";c.textAlign="left";list.forEach(function(t,i){var w=c.measureText(t).width+18;c.fillStyle=i===selIdx?"#e8eefb":"#fff";c.strokeStyle=i===selIdx?"#2a4fb8":"#1d2433";c.lineWidth=1.3;c.fillRect(x,y,w,26);c.strokeRect(x+.5,y+.5,w,26);c.fillStyle=i===selIdx?"#2a4fb8":"#1d2433";c.fillText(t,x+9,y+18);out.push([x,y,w,26]);x+=w+8;});return out;}
+function hitChip(r,x,y){for(var i=0;i<(r||[]).length;i++){var b=r[i];if(x>=b[0]&&x<=b[0]+b[2]&&y>=b[1]&&y<=b[1]+b[3])return i;}return -1;}
 
 /* ---------- surfaces for the line-counting labs ---------- */
 var SHAPES={
@@ -1060,6 +1065,7 @@ function meterSet(){var r=+$("#mr").value,q=+$("#mq").value,off=+$("#moff").valu
   $("#mrO").textContent=r2(r,2)+" m";$("#mqO").textContent=q+" nC";$("#moffO").textContent=off?r2(off,1)+" r":"centred";}
 ["mr","mq","moff"].forEach(function(id){$("#"+id).oninput=meterSet;});
 $("#mSweep").onclick=function(){MT.k=0;MT.run=true;};
+$$("#mGuess [data-g]").forEach(function(b){b.onclick=function(){$$("#mGuess [data-g]").forEach(function(x){x.classList.toggle("sel",x===b);});$("#mq").value=1;$("#moff").value=0.8;meterSet();MT.guess=b.dataset.g;$("#mGfb").innerHTML="";};});
 function meterDraw(dt){var cam=MT.cam,c=cam.c,W=1000,H=430,r=MT.r,res=MT.res;cam.tick(dt);if(MT.run){MT.k=Math.min(res.tiles.length,MT.k+dt*110);if(MT.k>=res.tiles.length)MT.run=false;}
   paper(c,W,H,20);var dth=Math.PI/NT,dph=2*Math.PI/NP,maxD=0;res.tiles.forEach(function(t){maxD=Math.max(maxD,Math.abs(t.f/t.dA));});
   var list=res.tiles.map(function(t,idx){var th0=t.i*dth,th1=(t.i+1)*dth,p0=t.j*dph,p1=(t.j+1)*dph,P=function(th,ph){return [r*Math.sin(th)*Math.cos(ph),r*Math.cos(th),r*Math.sin(th)*Math.sin(ph)];};
@@ -1078,6 +1084,7 @@ function meterDraw(dt){var cam=MT.cam,c=cam.c,W=1000,H=430,r=MT.r,res=MT.res;cam
   // colour key
   for(var k=0;k<=20;k++){c.fillStyle="hsl("+(210-170*k/20)+",75%,55%)";c.fillRect(W-300+k*10,150,10,12);}c.fillStyle="#5b6475";c.font="11px JetBrains Mono";c.fillText("weak E·n",W-300,178);c.fillText("strong",W-110,178);
   c.fillText("r = "+r2(r,2)+" m, q = "+MT.q+" nC",16,24);
+  if(MT.guess&&!MT.run){var ok=MT.guess==="same";$("#mGfb").innerHTML=pen(ok?"Right: still 113 N m²/C. Tiles near the charge carry more, tiles far away carry less, and it evens out exactly.":"Watch the sum: it lands on 113 N m²/C again. Near tiles gain what far tiles lose; only the charge inside matters.",ok);MT.guess=null;}
   $("#mRead").textContent=MT.run?"sweeping…":"Φ = "+sf(res.phi,4)+" N m²/C   ·   E at top point = "+sf(res.Etop,3)+" N/C";}
 /* ---------- plate ---------- */
 var PL={cam:new Cam($("#plate"),190,{yaw:-0.75,pitch:0.32,cx:300,cy:200,spin:0}),t:0};
@@ -1093,9 +1100,10 @@ function plateDraw(dt){var cam=PL.cam,c=cam.c,W=620,H=380,th=+$("#pth").value*Ma
   lines.forEach(function(L){if(!L.hit)return;seg3(cam,[L.X,L.y,L.z],[1.1,L.y,L.z],"#c0312b",1.6,1.5);var ph=((PL.t*0.6+L.y*3+L.z*7)%1+1)%1,P=cam.p([-1.1+2.2*ph,L.y,L.z]);c.fillStyle="#c0312b";c.beginPath();c.arc(P[0],P[1],2.6,0,7);c.fill();});
   arrow3(cam,[0,0,0],[n[0]*0.55,n[1]*0.55,0],"#2f7d43",2.5,1.5);var Pn=cam.p([n[0]*0.62,n[1]*0.62,0]);c.fillStyle="#2f7d43";c.font="600 14px JetBrains Mono";c.fillText("n̂",Pn[0],Pn[1]);
   arrow3(cam,[-1.05,0.75,0],[-0.55,0.75,0],"#1d2433",2,1.5);var Pe=cam.p([-1.05,0.85,0]);c.fillStyle="#1d2433";c.fillText("E",Pe[0],Pe[1]);
-  c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.textAlign="left";c.fillText("lines threading the plate: "+thr,12,20);c.textAlign="start";
+  c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.textAlign="left";c.fillText("lines threading the plate: "+thr,12,20);var dg=Math.round(th*180/Math.PI);PL.chips=chipRow(c,["face-on 0°","30°","60°","edge-on 90°"],12,H-38,[0,30,60,90].indexOf(dg));c.textAlign="start";
   $("#pthO").textContent=Math.round(th*180/Math.PI)+"°";$("#pRead").textContent="Φ = E A cos θ = 100 × 0.5 × "+r2(Math.cos(th),3)+" = "+r2(50*Math.cos(th),1)+" N m²/C";}
 
+onTap($("#plate"),function(x,y){var i=hitChip(PL.chips,x,y);if(i>=0)$("#pth").value=[0,30,60,90][i];});
 /* ---------- cover ---------- */
 var cover=new Lab($("#coverCv"),{sc:150,loop:true,L:2.7});cover.charges=[{p:[0,0,0],q:2,seed:0.7}];cover.size=1.05;cover.noHud=true;cover.speed=0.9;cover.cam.spin=0.25;cover.cam.idle=5;
 
@@ -1115,8 +1123,9 @@ function coneDraw(dt){var cam=CO.cam,c=cam.c,W=760,H=440,R=+$("#cR").value,l=CO.
   c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.textAlign="left";c.fillText("disc radius R = "+r2(R,1)+" l   ·   cone half-angle φ = "+r2(phi,1)+"°",14,22);
   c.textAlign="left";c.font="600 13px JetBrains Mono";c.fillText("lines through disc",W-230,40);c.font="700 40px Caveat";c.fillStyle="#c0312b";c.fillText(hits+" / 600",W-230,82);
   c.font="600 13px JetBrains Mono";c.fillStyle="#5b6475";c.fillText("counted fraction  "+r2(hits/600,3),W-230,112);c.fillText("½(1 − cos φ)      "+r2(form,3),W-230,134);
-  $("#cRO").textContent=r2(R,1)+" l";$("#cRead").textContent="φ_disc = (q/ε₀) × "+r2(form,3)+"   (½(1 − l/√(l²+R²)))";}
+  CO.chips=chipRow(c,["R = l","R ≈ √3 l","very wide disc"],14,H-38,[1,1.7,3].indexOf(Math.round(R*10)/10));$("#cRO").textContent=r2(R,1)+" l";$("#cRead").textContent="φ_disc = (q/ε₀) × "+r2(form,3)+"   (½(1 − l/√(l²+R²)))";}
 
+onTap($("#coneCv"),function(x,y){var i=hitChip(CO.chips,x,y);if(i>=0)$("#cR").value=[1,1.7,3][i];});
 /* ---------- PAGE 3: Gauss lab ---------- */
 var POS=[0,0.4,0.8,1.1,1.5,1.8,2.2,2.6];
 var lab3=new Lab($("#lab3"),{sc:95,L:4.1});lab3.size=1.3;lab3.cam.cx=430;lab3.cam.yaw=0.25;
@@ -1126,39 +1135,63 @@ function lab3Set(){var x=POS[+$("#pos3").value],q=+$("#q3").value;if(q===0){q=1;
 $$("#shape3 [data-sh]").forEach(function(b){b.onclick=function(){$$("#shape3 [data-sh]").forEach(function(x){x.classList.toggle("sel",x===b);});lab3.shape=b.dataset.sh;lab3Set();};});
 ["pos3","q3"].forEach(function(id){$("#"+id).oninput=lab3Set;});$("#two3").onchange=lab3Set;
 $("#shoot3").onclick=function(){lab3.restart();};
+(function(){var f0=lab3.frame;lab3.frame=function(dt){f0.call(this,dt);var cam=this.cam,c=cam.c,cur=+$("#pos3").value;POS.forEach(function(x,i){var P=cam.p([x,0,0]);c.strokeStyle=i===cur?"#2a4fb8":"#8a93a3";c.lineWidth=1.6;c.beginPath();c.arc(P[0],P[1],7,0,7);c.stroke();});};
+  onTap($("#lab3"),function(x,y){var best=-1,bd=40;POS.forEach(function(px,i){var P=lab3.cam.p([px,0,0]),d=Math.hypot(P[0]-x,P[1]-y);if(d<bd){bd=d;best=i;}});if(best>=0){$("#pos3").value=best;lab3Set();}});})();
 lab3Set();meterSet();
 
 /* ---------- PAGE 4: corner + cube ---------- */
-var CR={cam:new Cam($("#cornerCv"),470,{yaw:0.7,pitch:0.45,cx:350,cy:225}),a:0.3,build:0,go:false};
-$("#buildCubes").onclick=function(){CR.go=true;CR.build=0;};
+var CR={cam:new Cam($("#cornerCv"),470,{yaw:0.7,pitch:0.45,cx:350,cy:225}),a:0.3,build:0,go:false,n:1,ap:[1,0,0,0,0,0,0,0]};
+function addCube(){if(CR.n>=8){CR.n=1;CR.ap=[1,0,0,0,0,0,0,0];}else CR.n++;$("#buildCubes").textContent=CR.n>=8?"Start again":"Add one more cube";}
+$("#buildCubes").onclick=addCube;onTap($("#cornerCv"),addCube);
 function farFace(){var a=CR.a,N=200,cell=a/N,tot=0;for(var i=0;i<N;i++)for(var j=0;j<N;j++){var y=(i+0.5)*cell,z=(j+0.5)*cell,d=Math.hypot(a,y,z);tot+=K*1e-9*a/(d*d*d)*cell*cell;}return tot;}
 var FAR=farFace();
-function cornerDraw(dt){var cam=CR.cam,c=cam.c,a=CR.a,i;cam.tick(dt);if(CR.go)CR.build=Math.min(1,CR.build+dt*0.5);paper(c,700,440,20);
+function cornerDraw(dt){var cam=CR.cam,c=cam.c,a=CR.a,i;cam.tick(dt);for(var q0=1;q0<8;q0++)CR.ap[q0]=q0<CR.n?Math.min(1,CR.ap[q0]+dt*1.6):0;CR.build=CR.n>=8?Math.min(1,CR.ap[7]):(CR.n>1?0.5:0);paper(c,700,440,20);
   var cubes=[];for(i=0;i<8;i++)cubes.push([i&1?-1:0,i&2?-1:0,i&4?-1:0]);
-  cubes.forEach(function(o,k){var main=k===0;if(!main&&CR.build<=0)return;var fly=main?0:(1-Math.min(1,Math.max(0,CR.build*1.6-(k*0.08))))*1.2,dir=[o[0]?-1:0.0,o[1]?-1:0,o[2]?-1:0];
+  cubes.forEach(function(o,k){var main=k===0;if(!main&&CR.ap[k]<=0)return;var fly=main?0:(1-CR.ap[k])*1.2,dir=[o[0]?-1:0.0,o[1]?-1:0,o[2]?-1:0];
     var off=[o[0]*a+dir[0]*fly*a,o[1]*a+dir[1]*fly*a,o[2]*a+dir[2]*fly*a],V=[];for(var v=0;v<8;v++)V.push([off[0]+(v&1?a:0),off[1]+(v&2?a:0),off[2]+(v&4?a:0)]);
     [[0,1],[2,3],[4,5],[6,7],[0,2],[1,3],[4,6],[5,7],[0,4],[1,5],[2,6],[3,7]].forEach(function(e){seg3(cam,V[e[0]],V[e[1]],main?"#2a4fb8":"#9aa8c4",main?2.4:1.2,0.6);});});
   // far faces of the main cube
   [[0],[1],[2]].forEach(function(ax){var q=[[0,0],[a,0],[a,a],[0,a]].map(function(w){var p=[0,0,0];p[ax[0]]=a;p[(ax[0]+1)%3]=w[0];p[(ax[0]+2)%3]=w[1];return cam.p(p);});c.beginPath();c.moveTo(q[0][0],q[0][1]);for(var k=1;k<4;k++)c.lineTo(q[k][0],q[k][1]);c.closePath();c.fillStyle="rgba(42,79,184,.10)";c.fill();});
   fib(80,0.9).forEach(function(d){seg3(cam,[0,0,0],add([0,0,0],d,a*(CR.build>0.95?1.9:1.6)),"#c0312b",1,0.6,0.5);});
   ball(cam,[0,0,0],12,1);var Po=cam.p([0,0,0]);c.fillStyle="#1d2433";c.font="600 14px JetBrains Mono";c.fillText("O",Po[0]-22,Po[1]+20);
-  c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.textAlign="left";c.fillText(CR.build>=1?"8 cubes: O is now the centre of a cube of side 2a":"one cube, charge at corner O",12,20);
+  c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.textAlign="left";c.fillText(CR.build>=1?"8 cubes: O is now the centre of a cube of side 2a":(CR.n===1?"one cube, charge at corner O: tap to add a cube":CR.n+" of 8 cubes: each one catches the same share, 1/8"),12,20);
   if(CR.build>=1){c.fillText("numerical check, far face: "+sf(FAR,4)+" N m²/C;  q/24ε₀ = "+sf(1e-9/(24*EPS),4),12,430);}}
-var CB={cam:new Cam($("#cubeCv"),720,{yaw:0.55,pitch:0.4,cx:350,cy:215}),h:0.2,faces:null,heat:null};
-function faceFlux(c,h,axis,sgn,N){var q=1e-9,tot=0,cell=2*h/N,heat=[];for(var a=0;a<N;a++){heat.push([]);for(var b=0;b<N;b++){var u=-h+(a+0.5)*cell,v=-h+(b+0.5)*cell,p=[0,0,0];p[axis]=sgn*h;p[(axis+1)%3]=u;p[(axis+2)%3]=v;
-  var d=[p[0]-c[0],p[1]-c[1],p[2]-c[2]],dd=Math.hypot(d[0],d[1],d[2]),en=K*q*sgn*d[axis]/(dd*dd*dd);tot+=en*cell*cell;heat[a].push(en);}}return {f:tot,heat:heat};}
-function cubeSet(){var x=+$("#cx").value,z=+$("#cz").value;CB.c=[x,0,z];$("#cxO").textContent=r2(x,2)+" m";$("#czO").textContent=r2(z,2)+" m";
-  var names=["right (+x)","left (−x)","top (+y)","bottom (−y)","front (+z)","back (−z)"],F=[],tot=0;[[0,1],[0,-1],[1,1],[1,-1],[2,1],[2,-1]].forEach(function(f,k){var r=faceFlux(CB.c,CB.h,f[0],f[1],k===4?40:120);F.push(r.f);tot+=r.f;if(k===4)CB.heat=r.heat;});
-  CB.faces=F;$("#faceTab").innerHTML="<tr><th>face</th><th>Φ (N m²/C)</th></tr>"+F.map(function(f,k){return "<tr><td class='l'>"+names[k]+"</td><td>"+sf(f,3)+"</td></tr>";}).join("")+"<tr><td class='l'><b>total</b></td><td><b>"+sf(tot,4)+"</b></td></tr><tr><td class='l calc'>q/ε₀</td><td class='calc'>"+sf(1e-9/EPS,4)+"</td></tr>";}
-$("#cx").oninput=cubeSet;$("#cz").oninput=cubeSet;cubeSet();
-function cubeDraw(dt){var cam=CB.cam,c=cam.c,h=CB.h,N=CB.heat.length,cell=2*h/N,mx=0,i,j;cam.tick(dt);paper(c,700,420,20);
-  CB.heat.forEach(function(row){row.forEach(function(v){mx=Math.max(mx,v);});});
+var CB={cam:new Cam($("#cubeCv"),640,{yaw:0.55,pitch:0.4,cx:350,cy:225,spin:0.05}),h:0.2,k:3,grab:false,
+  pos:[[0,0,0],[0,1,0],[1,1,0],[1,1,1],[0.5,-0.4,0.45],[-1.55,0,0]],
+  name:["at the body centre","at the centre of the top face","at the middle of an edge","at a corner","inside, but off-centre","just outside, near the left face"],
+  say:["Right in the middle. From the charge all six faces look the same, so they share the flux equally: 1/6 each. All of q/ε₀ goes through the cube.",
+   "On the top face. Half of the field lines go upward and never meet the cube. The other half pass through the five other faces. The top face itself gets nothing: the field only skims along it.",
+   "On an edge. Four cubes could meet at this edge, so this cube gets 1/4. The two faces that touch the edge get nothing.",
+   "At a corner. Eight cubes could meet at this corner, so this cube gets 1/8. The three faces touching the corner get nothing; the three far faces share it: 1/24 each.",
+   "Inside, off-centre. The faces no longer share equally: the near faces get more, the far ones less. But the total is still all of q/ε₀.",
+   "Outside. Lines enter through the near face (red, negative) and leave through the others (blue). What goes in comes out, so the total is 0."],
+  fn:["right","left","top","bottom","front","back"],F:null};
+function solidFrac(c,h,ax,sg){var u=(ax+1)%3,v=(ax+2)%3,d=(sg*h-c[ax])*sg;if(Math.abs(d)<1e-9)return 0;var ad=Math.abs(d),G=function(x,y){return Math.atan(x*y/(ad*Math.sqrt(x*x+y*y+ad*ad)));},
+  u1=-h-c[u],u2=h-c[u],v1=-h-c[v],v2=h-c[v],O=G(u2,v2)-G(u1,v2)-G(u2,v1)+G(u1,v1);return Math.sign(d)*O/(4*Math.PI);}
+function fracTxt(x){if(Math.abs(x)<5e-4)return "0";var D=[1,2,3,4,6,8,12,16,24,48];for(var i=0;i<D.length;i++){var n=x*D[i];if(Math.abs(n-Math.round(n))<2e-3&&Math.round(n)!==0){var m=Math.round(n);return D[i]===1?String(m).replace("-","−"):(m<0?"−":"")+Math.abs(m)+"/"+D[i];}}return (x<0?"−":"")+Math.abs(x).toFixed(2);}
+var FACES=[[0,1],[0,-1],[1,1],[1,-1],[2,1],[2,-1]];
+function cubeSet(k){CB.k=k;var h=CB.h,c=CB.pos[k].map(function(t){return t*h;});CB.c=c;CB.F=FACES.map(function(f){return solidFrac(c,h,f[0],f[1]);});
+  $$("#cubePos [data-k]").forEach(function(b){b.classList.toggle("sel",+b.dataset.k===k);});$("#cubeSay").textContent=CB.say[k];}
+$$("#cubePos [data-k]").forEach(function(b){b.onclick=function(){cubeSet(+b.dataset.k);};});
+function cubeNear(x,y,lim){var best=-1,bd=lim;CB.pos.forEach(function(p,i){var P=CB.cam.p(p.map(function(t){return t*CB.h;})),d=Math.hypot(P[0]-x,P[1]-y);if(d<bd){bd=d;best=i;}});return best;}
+(function(){var cv=$("#cubeCv");
+  cv.addEventListener("pointerdown",function(e){var p=cvXY(cv,e),P=CB.cam.p(CB.c);if(Math.hypot(P[0]-p[0],P[1]-p[1])<26){CB.grab=true;CB.cam.drag=null;}});
+  cv.addEventListener("pointermove",function(e){if(!CB.grab)return;CB.cam.drag=null;CB.cam.idle=0;var p=cvXY(cv,e),k=cubeNear(p[0],p[1],1e9);if(k!==CB.k)cubeSet(k);});
+  var up=function(){CB.grab=false;};cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
+  onTap(cv,function(x,y){var k=cubeNear(x,y,30);if(k>=0)cubeSet(k);});})();
+cubeSet(3);
+function cubeDraw(dt){var cam=CB.cam,c=cam.c,h=CB.h,W=700,H=460,i;cam.tick(dt);paper(c,W,H,20);
   var V=[];for(i=0;i<8;i++)V.push([(i&1?h:-h),(i&2?h:-h),(i&4?h:-h)]);
+  var fl=FACES.map(function(f,k){var cen=[0,0,0];cen[f[0]]=f[1]*h;var u=(f[0]+1)%3,v=(f[0]+2)%3,pts=[[-1,-1],[1,-1],[1,1],[-1,1]].map(function(w){var p=cen.slice();p[u]=w[0]*h;p[v]=w[1]*h;return p;});return {k:k,cen:cen,pts:pts,z:cam.p(cen)[2]};}).sort(function(a,b){return b.z-a.z;});
+  fl.forEach(function(f){var x=CB.F[f.k];if(Math.abs(x)<5e-4)return;var P=f.pts.map(function(p){return cam.p(p);}),a=clamp(0.10+Math.abs(x)*1.6,0.1,0.45);c.beginPath();c.moveTo(P[0][0],P[0][1]);for(var j=1;j<4;j++)c.lineTo(P[j][0],P[j][1]);c.closePath();c.fillStyle=x>0?"rgba(42,79,184,"+a+")":"rgba(192,49,43,"+a+")";c.fill();});
   [[0,1],[2,3],[4,5],[6,7],[0,2],[1,3],[4,6],[5,7],[0,4],[1,5],[2,6],[3,7]].forEach(function(e){seg3(cam,V[e[0]],V[e[1]],"#2a4fb8",2,0.5);});
-  fib(40,0.4).forEach(function(d){var t=0;for(var k=0;k<3;k++){if(Math.abs(d[k])>1e-9){var tk=(Math.sign(d[k])*h-CB.c[k])/d[k];t=t===0?tk:Math.min(t,tk);}}seg3(cam,CB.c,add(CB.c,d,t),"#c0312b",1,0.5,0.55);});
-  for(i=0;i<N;i++)for(j=0;j<N;j++){var u0=-h+i*cell,v0=-h+j*cell,q=[[u0,v0],[u0+cell,v0],[u0+cell,v0+cell],[u0,v0+cell]].map(function(w){return cam.p([w[1],w[0],h]);});
-    c.beginPath();c.moveTo(q[0][0],q[0][1]);for(var k2=1;k2<4;k2++)c.lineTo(q[k2][0],q[k2][1]);c.closePath();var f=clamp(CB.heat[i][j]/mx,0,1);c.fillStyle="hsla("+(210-170*f)+",80%,55%,.62)";c.fill();}
-  ball(cam,CB.c,14,1);c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.textAlign="left";c.fillText("front face coloured by E·n (blue weak → red strong)",12,20);}
+  var out=CB.k===5;fib(48,0.4).forEach(function(d){var t=1e9;for(var k=0;k<3;k++){if(Math.abs(d[k])>1e-9){var tk=(Math.sign(d[k])*h-CB.c[k])/d[k];if(tk>1e-6)t=Math.min(t,tk);}}if(out||t>1e8||t<1e-6)t=0.12;seg3(cam,add(CB.c,d,0.02),add(CB.c,d,Math.min(t,0.35)),"#c0312b",1,0.5,0.5);});
+  CB.pos.forEach(function(p,i){if(i===CB.k)return;var P=cam.p(p.map(function(t){return t*h;}));c.strokeStyle="#8a93a3";c.lineWidth=1.6;c.fillStyle="rgba(255,255,255,.8)";c.beginPath();c.arc(P[0],P[1],8,0,7);c.fill();c.stroke();});
+  ball(cam,CB.c,15,1);
+  fl.slice().reverse().forEach(function(f){var x=CB.F[f.k],P=cam.p([f.cen[0]*1.12,f.cen[1]*1.12,f.cen[2]*1.12]),front=f.z<0.02,t=fracTxt(x);c.textAlign="center";c.font="700 "+(front?26:20)+"px Caveat";
+    var w=c.measureText(t).width+10;c.fillStyle="rgba(255,255,255,"+(front?0.85:0.6)+")";c.fillRect(P[0]-w/2,P[1]-17,w,24);c.fillStyle=Math.abs(x)<5e-4?"#8a93a3":(x>0?"#2a4fb8":"#c0312b");c.globalAlpha=front?1:0.55;c.fillText(t,P[0],P[1]+2);c.globalAlpha=1;});
+  var tot=CB.F.reduce(function(a,b){return a+b;},0);c.textAlign="left";c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.fillText("charge "+CB.name[CB.k]+" · numbers are fractions of q/ε₀",12,20);
+  c.fillStyle="#1d2433";c.font="700 30px Caveat";c.fillText("whole cube: "+(Math.abs(tot)<5e-4?"0":(Math.abs(tot-1)<5e-4?"all of q/ε₀":fracTxt(tot)+" of q/ε₀")),14,H-16);c.textAlign="start";}
 
 /* page 5 viewer removed */
 var LAM=1e-9,SIG=1e-9,QS=1e-9,RS=0.2,LCYL=0.4;
@@ -1178,11 +1211,15 @@ function cavDraw(){var cv=$("#cavCv"),c=cv.getContext("2d"),W=760,H=460,cx=380,c
   c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.textAlign="left";c.fillStyle="rgba(255,255,255,.85)";c.fillRect(6,H-26,330,20);c.fillStyle="#5b6475";c.fillText("uniform ρ, ball radius R, cavity radius 0.45R",12,H-11);
   var aR=a/Rb;$("#cavAO").textContent="a = "+r2(aR,2)+" R";$("#cavRead").textContent="E in cavity = ρa/3ε₀ = "+r2(aR,2)+" × ρR/3ε₀, same at every red arrow";}
 $("#cavA").oninput=cavDraw;
+(function(){var cv=$("#cavCv"),dn=false;function mv(e){var p=cvXY(cv,e),Rb=185,rc=0.45*Rb,v=clamp((p[0]-380)/(Rb-rc-4),0,1);$("#cavA").value=Math.round(v*20)/20;cavDraw();}
+  cv.addEventListener("pointerdown",function(e){dn=true;try{cv.setPointerCapture(e.pointerId);}catch(_){}mv(e);});cv.addEventListener("pointermove",function(e){if(dn)mv(e);});cv.addEventListener("pointerup",function(){dn=false;});cv.addEventListener("pointercancel",function(){dn=false;});})();
 
 /* ---------- PAGE 7: conductor ---------- */
-var CD={s:0,on:false,el:[]};(function(){for(var i=0;i<70;i++)CD.el.push({x:Math.random(),y:Math.random(),ph:Math.random()*6.28});})();
-$("#condGo").onclick=function(){CD.on=true;CD.s=0;};
-function condDraw(dt){var cv=$("#condCv"),c=cv.getContext("2d"),W=1000,H=330,x0=330,x1=670,y0=40,y1=290,E0=100;if(CD.on)CD.s=Math.min(1,CD.s+(1-CD.s)*Math.min(1,dt*1.6)+dt*0.004);
+var CD={s:0,on:false,el:[],st:0,tg:0};(function(){for(var i=0;i<70;i++)CD.el.push({x:Math.random(),y:Math.random(),ph:Math.random()*6.28});})();
+var CSAY=["No outside field. The free electrons wander about at random; no net drift.","Field switched on. Inside the metal it pushes every electron to the left (against the field).","Electrons pile up on the left face and leave + charge on the right face. Their own field points the other way, so the inside field gets weaker.","Balance. The piled-up charges cancel the outside field exactly: inside the metal E = 0 and nothing moves any more."];
+function condStage(){CD.st=(CD.st+1)%4;CD.on=CD.st>0;CD.tg=[0,0,0.55,1][CD.st];if(CD.st<=1)CD.s=0;$("#condSay").textContent=CSAY[CD.st];$("#condGo").textContent=CD.st===3?"Start again":"Next stage";}
+$("#condGo").onclick=condStage;onTap($("#condCv"),condStage);$("#condSay").textContent=CSAY[0];
+function condDraw(dt){var cv=$("#condCv"),c=cv.getContext("2d"),W=1000,H=330,x0=330,x1=670,y0=40,y1=290,E0=100;if(CD.on){CD.s+=(CD.tg-CD.s)*Math.min(1,dt*1.6)+Math.sign(CD.tg-CD.s)*dt*0.004;if(Math.abs(CD.tg-CD.s)<0.004)CD.s=CD.tg;}
   paper(c,W,H,20);c.fillStyle="#eceff4";c.fillRect(x0,y0,x1-x0,y1-y0);c.strokeStyle="#5b6475";c.lineWidth=2;c.strokeRect(x0,y0,x1-x0,y1-y0);
   var Ein=CD.on?E0*(1-CD.s):0;
   for(var k=0;k<5;k++){var y=y0+25+k*50;if(CD.on){[[30,x0-10],[x1+10,W-30]].forEach(function(s){c.strokeStyle="#c0312b";c.lineWidth=2;c.beginPath();c.moveTo(s[0],y);c.lineTo(s[1],y);c.stroke();head2(c,s[0],y,s[1],y,"#c0312b",10);});
@@ -1249,7 +1286,7 @@ else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.
 /* ---------- recall links under photos ---------- */
 $$(".recall").forEach(function(a){a.onclick=function(e){e.preventDefault();show(+a.dataset.page);var t=document.getElementById(a.dataset.to);if(t){setTimeout(function(){t.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"});t.classList.remove("flash");t.getBoundingClientRect();t.classList.add("flash");},60);}};});
 
-window.GAU={S:function(){return S;},show:show,coneCount:coneCount,lab3:lab3,fluxTiles:fluxTiles,FAR:FAR,faceFlux:faceFlux,CB:CB,SY:SY,YCFG:YCFG,
+window.GAU={S:function(){return S;},show:show,coneCount:coneCount,lab3:lab3,fluxTiles:fluxTiles,FAR:FAR,CB:CB,cubeSet:cubeSet,solidFrac:solidFrac,SY:SY,YCFG:YCFG,
   frame:function(dt){cover.frame(dt);plateDraw(dt);coneDraw(dt);lab3.frame(dt);meterDraw(dt);cornerDraw(dt);cubeDraw(dt);symDraw(dt);cavDraw();condDraw(dt);}};
 var hm=/#p(\d+)/.exec(location.hash);show(hm?+hm[1]:(S.page||0));requestAnimationFrame(frame);
 })();
