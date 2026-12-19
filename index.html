@@ -220,7 +220,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <p style="margin:6px 0">The chapter has seven short sections, read in order; each one uses the one before. In every section you first see the idea move on screen, then read the theory with each derivation written out, then solve problems on it, from JEE Main level up to JEE Advanced, each with a full solution.</p>
   </div>
   <ol class="toc"><li><button data-go="1">Area vector and electric flux</button></li><li><button data-go="2">Solid angle; flux of a point charge</button></li><li><button data-go="3">Gauss's law</button></li><li><button data-go="4">Complete the solid: cube tricks</button></li><li><button data-go="5">Fields from Gauss's law</button></li><li><button data-go="6">Non-uniform density; cavities</button></li><li><button data-go="7">Conductors</button></li><li><button data-go="8">Summary sheet</button></li></ol>
-  <button class="btn pri" data-go="1">Begin with section 1: Area vector and electric flux →</button>
+  <button class="btn pri" data-go="1">Begin with section 1: Area vector and electric flux</button>
   <button class="btn noprint" id="resetAll">Clear my answers</button>
   <div class="small" id="saveNote"></div>
 </section>
@@ -294,7 +294,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       \[\phi = (2)(1)^2(6) + (-4)(2)(3) = 12-24 = -12\ \mathrm{N\,m^2\,C^{-1}}.\]
       \(q = \varepsilon_0\phi = -12\varepsilon_0\), so \(n = \mathbf{12}\).</div></div>
   <p class="bridge">Next: Solid angle. For a point charge, the flux through a surface depends only on how large the surface looks from the charge. Solid angle measures exactly that.</p>
-  <div class="next"><button class="btn" data-go="0">← Back: Start here</button><button class="btn pri" data-go="2">Next: Solid angle →</button></div>
+  <div class="next"><button class="btn" data-go="0">Back: Start here</button><button class="btn pri" data-go="2">Next: Solid angle</button></div>
 </section>
 
 <!-- 2 SOLID ANGLE -->
@@ -400,7 +400,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>A flat patch gives a normal component \(\sigma\,\Omega/4\pi\varepsilon_0\). Seen from \(l/2\) above the centre the whole board is one face of a cube centred there, \(\Omega = 4\pi/6\): normal field \(\sigma/6\varepsilon_0\) for a fully charged board. A 90° turn swaps black and white without changing the normal component, so the black tiles give half, \(\sigma/12\varepsilon_0\); a 180° turn maps black onto black and reverses in-plane components, so those cancel ⇒ <b>(B)</b>.</div></div>
   <p class="bridge">Next: Gauss's law. A closed surface round a charge fills the full solid angle 4π, so its flux is q/ε₀ whatever its shape. That is Gauss's law.</p>
-  <div class="next"><button class="btn" data-go="1">← Back: Area vector and electric flux</button><button class="btn pri" data-go="3">Next: Gauss's law →</button></div>
+  <div class="next"><button class="btn" data-go="1">Back: Area vector and electric flux</button><button class="btn pri" data-go="3">Next: Gauss's law</button></div>
 </section>
 
 <!-- 3 GAUSS -->
@@ -416,7 +416,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="col">
       <div class="slider"><label for="q3">charge</label><input type="range" id="q3" min="-2" max="3" step="1" value="2"><output id="q3O"></output></div>
       <label class="small"><input type="checkbox" id="two3"> add a +3 charge fixed outside at x = −2.4</label><br>
-      <button class="btn pri" id="shoot3">▶ Replay the field lines</button>
+      <button class="btn pri" id="shoot3">Replay the field lines</button>
     </div>
   </div>
   <div class="theory">
@@ -503,7 +503,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="sol hide">Only enclosed charge counts: \(\phi = 2q/\varepsilon_0\). The \(+3q\) changes \(\vec E\) at every point of the surface, but every line of it that enters also leaves. In the animation: charge +2 at x = 0 with the +3 switched on still gives net 20.</div>
   </div>
   <p class="bridge">Next: Cube tricks. Gauss's law gives the total flux; symmetry then splits it among the faces of a cube, with no integral.</p>
-  <div class="next"><button class="btn" data-go="2">← Back: Solid angle</button><button class="btn pri" data-go="4">Next: Cube tricks →</button></div>
+  <div class="next"><button class="btn" data-go="2">Back: Solid angle</button><button class="btn pri" data-go="4">Next: Cube tricks</button></div>
 </section>
 
 <!-- 4 CUBE TRICKS -->
@@ -521,8 +521,18 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
   <div class="row"><div class="col" style="flex:1.4 1 420px"><div class="pinned"><canvas id="cubeCv" width="700" height="460" aria-label="cube with a charge that snaps to standard positions; flux share shown on each face"></canvas><span class="hint">drag the charge · drag elsewhere to turn</span></div></div>
     <div class="col">
       <div class="chips" id="cubePos"><button class="btn" data-k="0">Body centre</button><button class="btn" data-k="1">Face centre</button><button class="btn" data-k="2">Edge middle</button><button class="btn" data-k="3">Corner</button><button class="btn" data-k="4">Off-centre inside</button><button class="btn" data-k="5">Outside, near a face</button></div>
-      <p id="cubeSay" style="font-size:17px"></p>
+      <p id="cubeSay" style="font-size:17px"></p><button class="btn" id="cubeWhy">Show me why</button>
       <p class="small">Blue face: flux goes out. Red face: flux comes in. No colour: the field only skims that face, so it carries nothing. The numbers are fractions of \(q/\varepsilon_0\).</p>
+    </div></div>
+  <h3 id="tutBox" style="font:600 20px 'Source Serif 4';margin:22px 0 4px">Show me why: build it on the board</h3>
+  <p class="lead">Pick a case. Each step adds one thing to the figure. Press Next step, or tap the picture.</p>
+  <div class="row"><div class="col" style="flex:1.4 1 420px"><div class="pinned"><canvas id="tutCv" width="700" height="440" aria-label="step-by-step symmetry argument for a charge on a cube"></canvas><span class="hint">drag to turn</span></div>
+      <button class="btn" id="tutBack">Back</button><button class="btn pri" id="tutNext">Next step</button></div>
+    <div class="col">
+      <div class="chips" id="tutPick"><button class="btn" data-t="0">Body centre</button><button class="btn" data-t="1">Face centre</button><button class="btn" data-t="2">Edge middle</button><button class="btn" data-t="3">Corner</button><button class="btn" data-t="4">Square plate</button></div>
+      <p class="small" id="tutN" style="margin-bottom:0"></p>
+      <p id="tutTxt" style="font-size:17px;margin-top:4px"></p>
+      <div id="tutTry" style="display:none"><b>Now you try.</b> <span id="tutQ"></span> <span class="small">Tap your answer on the picture.</span><p id="tutFb" style="font-size:17px"></p></div>
     </div></div>
   <div class="theory">
 <div data-call="Asked very often: charge at a corner, flux through a far face">    <table class="sum">
@@ -589,13 +599,13 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="sol hide">Eight cubes surround the corner, so this cube gets \(q/8\varepsilon_0\). The three faces at the corner pass nothing (\(\vec E\) lies in them), so the three far faces share it: \(q/24\varepsilon_0\) each. Add all 8 cubes in the picture above: the readout at the bottom checks it numerically, and the cube below shows it on the faces.</div>
   </div>
   <p class="bridge">Next: Fields from Gauss's law. When symmetry fixes the direction of E, the flux equation gives E itself: wire, sheet, shell, sphere.</p>
-  <div class="next"><button class="btn" data-go="3">← Back: Gauss's law</button><button class="btn pri" data-go="5">Next: Fields from Gauss's law →</button></div>
+  <div class="next"><button class="btn" data-go="3">Back: Gauss's law</button><button class="btn pri" data-go="5">Next: Fields from Gauss's law</button></div>
 </section>
 
 <!-- 5 FIELDS FROM GAUSS -->
 <section class="page" id="p5"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 5</span>
   <div class="kicker">3.4</div><h2>Fields from Gauss's law</h2>
-  <p class="lead">Gauss's law gives a flux. It gives \(E\) only when symmetry lets \(E\) come out of the integral. Each card below has its own figure: point at a step of the derivation (or press ▶ Show each step on the figure) to see the part of the figure it uses.</p>
+  <p class="lead">Gauss's law gives a flux. It gives \(E\) only when symmetry lets \(E\) come out of the integral. Each card below has its own figure: point at a step of the derivation (or press Show each step on the figure) to see the part of the figure it uses.</p>
   <div class="theory">
     <h3>The recipe</h3>
     <p>(a) From the symmetry of the charge decide the direction of \(\vec E\) and the variables it can depend on. (b) Choose a Gaussian surface on whose parts \(\vec E\) is either normal and constant in size, or tangential. (c) Find \(q_{\text{enc}}\). (d) Solve \(\oint\vec E\cdot d\vec S = q_{\text{enc}}/\varepsilon_0\). Spherical symmetry takes a concentric sphere; a line or cylinder a coaxial cylinder; a plane a "pill box" straddling it.</p>
@@ -713,7 +723,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <br><b>On the far side of the small sphere</b>, \(2R\) from its centre and \(5R\) from the large centre: both fields point along the same line in the same sense for like signs, so they cancel only for unlike signs: \(\rho_1R^3/(2R)^2 = -\rho_2(2R)^3/(5R)^2\), \(\rho_1/\rho_2 = -32/25\).
       <br>(A) and (C) have the right sizes but the wrong signs. Answer: <b>(B), (D)</b>.</div></div>
   <p class="bridge">Next: Non-uniform ρ and cavities. The same Gaussian surfaces still work when ρ varies with r, or when a hole is cut out of the body.</p>
-  <div class="next"><button class="btn" data-go="4">← Back: Cube tricks</button><button class="btn pri" data-go="6">Next: Non-uniform ρ and cavities →</button></div>
+  <div class="next"><button class="btn" data-go="4">Back: Cube tricks</button><button class="btn pri" data-go="6">Next: Non-uniform ρ and cavities</button></div>
 </section>
 
 <!-- 6 NON-UNIFORM, CAVITIES -->
@@ -872,7 +882,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="sol hide">\(\vec E = \rho(\vec r - \vec r_1)/3\varepsilon_0 = \rho\vec a/3\varepsilon_0\): the same everywhere in the cavity. It is zero only if the cavity is concentric (\(\vec a = 0\)); set the slider to 0 and the red arrows vanish.</div>
   </div>
   <p class="bridge">Next: Conductors. In a conductor charges move until E = 0 inside. Gauss's law then tells where the charge must sit.</p>
-  <div class="next"><button class="btn" data-go="5">← Back: Fields from Gauss's law</button><button class="btn pri" data-go="7">Next: Conductors →</button></div>
+  <div class="next"><button class="btn" data-go="5">Back: Fields from Gauss's law</button><button class="btn pri" data-go="7">Next: Conductors</button></div>
 </section>
 
 <!-- 7 CONDUCTORS -->
@@ -926,7 +936,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>The wall carries \(-q\) arranged so that \(q\) and \(-q\) together give zero field in the metal and beyond. The outer surface carries \(+q\), spread uniformly (it does not see the inside). Outside, only that uniform shell acts: \(E = kq/x^2\) radially from \(C\), whatever the position of \(q\) ⇒ <b>(A)</b>.</div></div>
   <p class="bridge">Next: Summary sheet. Every result of the chapter on one page, to revise from.</p>
-  <div class="next"><button class="btn" data-go="6">← Back: Non-uniform ρ and cavities</button><button class="btn pri" data-go="8">Next: Summary sheet →</button></div>
+  <div class="next"><button class="btn" data-go="6">Back: Non-uniform ρ and cavities</button><button class="btn pri" data-go="8">Next: Summary sheet</button></div>
 </section>
 <!-- 8 SUMMARY -->
 <section class="page" id="p8"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 8</span>
@@ -950,7 +960,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <tr><td>Spherical cavity</td><td>\(\vec E = \rho\vec a/3\varepsilon_0\) (uniform)</td><td>Cylindrical cavity \(\rho\vec a/2\varepsilon_0\); full body + negative body</td></tr>
     <tr><td>Conductor</td><td>\(E = 0\) inside; charge on the surface; \(E = \sigma/\varepsilon_0\) just outside, normal</td><td>Empty cavity: \(E = 0\) (shielding)</td></tr>
   </table>
-  <div class="next"><button class="btn" data-go="7">← Back: Conductors</button><button class="btn" data-go="0">Back to the start</button></div>
+  <div class="next"><button class="btn" data-go="7">Back: Conductors</button><button class="btn" data-go="0">Back to the start</button></div>
 </section>
 </main>
 </div>
@@ -1171,7 +1181,7 @@ function solidFrac(c,h,ax,sg){var u=(ax+1)%3,v=(ax+2)%3,d=(sg*h-c[ax])*sg;if(Mat
 function fracTxt(x){if(Math.abs(x)<5e-4)return "0";var D=[1,2,3,4,6,8,12,16,24,48];for(var i=0;i<D.length;i++){var n=x*D[i];if(Math.abs(n-Math.round(n))<2e-3&&Math.round(n)!==0){var m=Math.round(n);return D[i]===1?String(m).replace("-","−"):(m<0?"−":"")+Math.abs(m)+"/"+D[i];}}return (x<0?"−":"")+Math.abs(x).toFixed(2);}
 var FACES=[[0,1],[0,-1],[1,1],[1,-1],[2,1],[2,-1]];
 function cubeSet(k){CB.k=k;var h=CB.h,c=CB.pos[k].map(function(t){return t*h;});CB.c=c;CB.F=FACES.map(function(f){return solidFrac(c,h,f[0],f[1]);});
-  $$("#cubePos [data-k]").forEach(function(b){b.classList.toggle("sel",+b.dataset.k===k);});$("#cubeSay").textContent=CB.say[k];}
+  $$("#cubePos [data-k]").forEach(function(b){b.classList.toggle("sel",+b.dataset.k===k);});$("#cubeSay").textContent=CB.say[k];var w=$("#cubeWhy");if(w)w.style.display=k>3?"none":"";}
 $$("#cubePos [data-k]").forEach(function(b){b.onclick=function(){cubeSet(+b.dataset.k);};});
 function cubeNear(x,y,lim){var best=-1,bd=lim;CB.pos.forEach(function(p,i){var P=CB.cam.p(p.map(function(t){return t*CB.h;})),d=Math.hypot(P[0]-x,P[1]-y);if(d<bd){bd=d;best=i;}});return best;}
 (function(){var cv=$("#cubeCv");
@@ -1192,6 +1202,103 @@ function cubeDraw(dt){var cam=CB.cam,c=cam.c,h=CB.h,W=700,H=460,i;cam.tick(dt);p
     var w=c.measureText(t).width+10;c.fillStyle="rgba(255,255,255,"+(front?0.85:0.6)+")";c.fillRect(P[0]-w/2,P[1]-17,w,24);c.fillStyle=Math.abs(x)<5e-4?"#8a93a3":(x>0?"#2a4fb8":"#c0312b");c.globalAlpha=front?1:0.55;c.fillText(t,P[0],P[1]+2);c.globalAlpha=1;});
   var tot=CB.F.reduce(function(a,b){return a+b;},0);c.textAlign="left";c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.fillText("charge "+CB.name[CB.k]+" · numbers are fractions of q/ε₀",12,20);
   c.fillStyle="#1d2433";c.font="700 30px Caveat";c.fillText("whole cube: "+(Math.abs(tot)<5e-4?"0":(Math.abs(tot-1)<5e-4?"all of q/ε₀":fracTxt(tot)+" of q/ε₀")),14,H-16);c.textAlign="start";}
+
+/* ---------- PAGE 4: build-it tutorials ---------- */
+var TU={cam:new Cam($("#tutCv"),600,{yaw:0.62,pitch:0.42,cx:350,cy:200,spin:0.04}),h:0.2,t:0,i:0,al:{},pick:-1,chips:null,
+ list:[
+ {name:"Body centre",q:[0,0,0],sc:540,fin:1/6,steps:[
+  {add:["c0","rays"],s:"The charge sits at the very centre of the cube."},
+  {add:["Lw"],s:"Gauss's law: the closed cube holds all of q, so the total flux out of it is q/ε₀."},
+  {add:["spk"],s:"Look out from the charge: all six faces are the same size, at the same distance, and face it the same way."},
+  {add:["f0+","f0-","f1+","f1-","f2+","f2-","l0+","l0-","l1+","l1-","l2+","l2-"],s:"So the six faces share the flux equally. Each face gets q/6ε₀."}],
+  T:{s:"Same charge at the centre. What flux passes through two opposite faces together?",o:["q/6ε₀","q/3ε₀","q/2ε₀","q/ε₀"],a:1,why:"Each face takes q/6ε₀, so two faces take q/3ε₀."}},
+ {name:"Face centre",q:[0,1,0],sc:400,fin:1/2,steps:[
+  {add:["c0","rays"],s:"The charge sits at the centre of the top face, on the cube's boundary. Half of its lines go upward and never enter this cube."},
+  {add:["cU"],s:"Slide an identical cube on top. Now the charge sits at the centre of the face the two cubes share."},
+  {add:["bxU","LbU"],s:"The tall box made of both cubes closes all round the charge. Gauss's law: q/ε₀ leaves this box."},
+  {add:["Lh0","Lh1"],s:"The two cubes are mirror images of each other about the charge, so each gets half: q/2ε₀."},
+  {add:["z1+","Lz"],s:"The face carrying the charge gets nothing: the field only runs along it."}],
+  T:{s:"Now the charge is at the centre of one face of a box a × a × 2a (twice as tall). What flux leaves the box?",o:["q/6ε₀","q/4ε₀","q/2ε₀","q/ε₀"],a:2,why:"Put an identical box on the other side of that face. The pair encloses q and the two boxes are mirror images, so each gets q/2ε₀."}},
+ {name:"Edge middle",q:[1,1,0],sc:360,fin:1/4,steps:[
+  {add:["c0","rays"],s:"The charge sits at the middle of an edge. Most of its lines miss this cube."},
+  {add:["cX"],s:"Add a second cube beside it, sharing a face."},
+  {add:["cY"],s:"Add a third cube on top."},
+  {add:["cXY","bxE"],s:"A fourth fills the gap. The four cubes make one block, and the charge now sits inside it, on its middle line."},
+  {add:["Lq0","LqX","LqY","LqXY"],s:"The four cubes sit alike round the edge, so each gets a quarter: q/4ε₀."},
+  {add:["z0+","z1+","Lz0","Lz1"],s:"The two faces that meet at that edge get nothing: the field lies along them."}],
+  T:{s:"Charge at the middle of an edge. What total flux passes through the two faces that meet at that edge?",o:["0","q/8ε₀","q/4ε₀","q/2ε₀"],a:0,why:"The field only runs along both of those faces, so each carries 0."}},
+ {name:"Corner",q:[1,1,1],sc:340,fin:1/24,steps:[
+  {add:["c0","rays"],s:"The charge sits at a corner. Only a small part of its lines enter this cube."},
+  {add:["cX"],s:"Add a second cube beside it."},
+  {add:["cY","cXY"],s:"Two more finish a layer of four cubes round the charge."},
+  {add:["cZ","cXZ","cYZ","cXYZ","bxC"],s:"A second layer of four on the other side. Eight cubes now make one big cube with the charge at its centre."},
+  {add:["L8"],s:"The eight cubes sit alike round the charge, so each gets an eighth: q/8ε₀."},
+  {add:["z0+","z1+","z2+","Lz0","Lz1","Lz2"],del:["cX","cY","cXY","cZ","cXZ","cYZ","cXYZ","bxC"],ctr:[0,0,0],sc:520,s:"Back to our cube. The three faces that touch the corner get nothing: the field runs along them."},
+  {add:["f0-","f1-","f2-","k0","k1","k2"],del:["L8"],s:"The three far faces look the same from the charge, so they split q/8ε₀ three ways: q/24ε₀ each."}],
+  T:{s:"The charge is at a corner of a cube of side 2a instead of a. What flux passes through one far face?",o:["q/96ε₀","q/48ε₀","q/24ε₀","q/8ε₀"],a:2,why:"The size never entered the argument: still eight cubes, still three far faces. q/24ε₀."}},
+ {name:"Square plate",q:[0,0,0],sc:520,fin:1/6,steps:[
+  {add:["f1-","rays","dn","Ld"],s:"A square plate of side a, with the charge a/2 above its centre. Only some of the lines hit the plate."},
+  {add:["c0"],s:"Build a cube of side a with the plate as its bottom face. The charge is then exactly at the cube's centre."},
+  {add:["Lw"],s:"Gauss's law: the closed cube lets out q/ε₀."},
+  {add:["l1-"],s:"The plate is one of six identical faces round the charge, so it gets q/6ε₀."}],
+  T:{s:"Now the charge is a distance a above the centre of a square plate of side 2a. What flux passes through the plate?",o:["q/24ε₀","q/12ε₀","q/6ε₀","q/3ε₀"],a:2,why:"Build a cube of side 2a on the plate: the charge is at its centre again, so the plate gets q/6ε₀."}}]};
+function tutItems(T){var I={},o3=function(k,o){I[k]={t:"cube",o:o};};
+  o3("c0",[0,0,0]);o3("cU",[0,1,0]);o3("cX",[1,0,0]);o3("cY",[0,1,0]);o3("cXY",[1,1,0]);o3("cZ",[0,0,1]);o3("cXZ",[1,0,1]);o3("cYZ",[0,1,1]);o3("cXYZ",[1,1,1]);
+  [0,1,2].forEach(function(ax){[1,-1].forEach(function(sg){var k=ax+(sg>0?"+":"-"),p=[0,0,0];p[ax]=sg*1.35;I["f"+k]={t:"face",ax:ax,sg:sg,col:"#2a4fb8"};I["z"+k]={t:"face",ax:ax,sg:sg,col:"#8a93a3"};
+    I["l"+k]={t:"lab",p:p,s:"q/6ε₀",col:"#2a4fb8"};});});
+  I.rays={t:"rays"};I.spk={t:"spk"};
+  I.Lw={t:"lab",p:[0,-2.0,0],s:"whole cube: q/ε₀",col:"#1d2433",big:1};
+  I.bxU={t:"box",lo:[-1,-1,-1],hi:[1,3,1]};I.LbU={t:"lab",p:[0,-1.9,0],s:"both cubes: q/ε₀",col:"#1d2433",big:1};
+  I.Lh0={t:"lab",p:[1.9,0,0],s:"q/2ε₀",col:"#2a4fb8"};I.Lh1={t:"lab",p:[1.9,2,0],s:"q/2ε₀",col:"#2a4fb8"};
+  I.Lz={t:"lab",p:[0.6,1.1,0.6],s:"0",col:"#5b6475"};
+  I.bxE={t:"box",lo:[-1,-1,-1],hi:[3,3,1]};
+  [["Lq0",[0,0]],["LqX",[2,0]],["LqY",[0,2]],["LqXY",[2,2]]].forEach(function(e){I[e[0]]={t:"lab",p:[e[1][0],e[1][1],0],s:"q/4ε₀",col:"#2a4fb8"};});
+  I.bxC={t:"box",lo:[-1,-1,-1],hi:[3,3,3]};I.L8={t:"lab",p:[-0.2,-0.2,-0.2],s:"q/8ε₀",col:"#2a4fb8",big:1};
+  var zp=T.q.slice();I.Lz0={t:"lab",p:T.name==="Corner"?[1.25,0,0]:[1.3,0,-0.2],s:"0",col:"#5b6475"};I.Lz1={t:"lab",p:T.name==="Corner"?[0,1.25,0]:[0,1.3,-0.2],s:"0",col:"#5b6475"};I.Lz2={t:"lab",p:[0,0,1.25],s:"0",col:"#5b6475"};
+  I.k0={t:"lab",p:[-1.4,0,0],s:"q/24ε₀",col:"#2a4fb8"};I.k1={t:"lab",p:[0,-1.4,0],s:"q/24ε₀",col:"#2a4fb8"};I.k2={t:"lab",p:[0,0,-1.4],s:"q/24ε₀",col:"#2a4fb8"};
+  I.dn={t:"dash",a:[0,0,0],b:[0,-1,0]};I.Ld={t:"lab",p:[0.45,-0.5,0],s:"a/2",col:"#1d2433"};
+  return I;}
+function tutShow(T,i){var on={};for(var j=0;j<=i;j++){(T.steps[j].add||[]).forEach(function(k){on[k]=1;});(T.steps[j].del||[]).forEach(function(k){delete on[k];});}return on;}
+function tutSet(t,i){var T=TU.list[t];if(t!==TU.t||!TU.I){TU.al={};TU.cam.sc=T.sc;TU.C=T.q.slice();}TU.t=t;TU.I=tutItems(T);TU.i=clamp(i,0,T.steps.length-1);TU.on=tutShow(T,TU.i);TU.pick=-1;
+  var last=TU.i===T.steps.length-1;
+  $("#tutN").textContent="Step "+(TU.i+1)+" of "+T.steps.length;$("#tutTxt").textContent=T.steps[TU.i].s;
+  $("#tutBack").disabled=TU.i===0;$("#tutBack").style.opacity=TU.i===0?0.4:1;$("#tutNext").textContent=last?"Start again":"Next step";
+  $("#tutTry").style.display=last?"":"none";$("#tutQ").textContent=T.T.s;$("#tutFb").textContent="";
+  $$("#tutPick [data-t]").forEach(function(b){b.classList.toggle("sel",+b.dataset.t===t);});}
+function tutNext(){var T=TU.list[TU.t];if(TU.i>=T.steps.length-1)tutSet(TU.t,0);else tutSet(TU.t,TU.i+1);}
+$("#tutNext").onclick=tutNext;$("#tutBack").onclick=function(){tutSet(TU.t,TU.i-1);};
+$$("#tutPick [data-t]").forEach(function(b){b.onclick=function(){tutSet(+b.dataset.t,0);};});
+function tutAnswer(k){var T=TU.list[TU.t];TU.pick=k;$("#tutFb").textContent=(k===T.T.a?"Right. ":"Not quite. ")+(k===T.T.a?T.T.why:"Try again: use the same trick as above.");}
+onTap($("#tutCv"),function(x,y){var T=TU.list[TU.t],last=TU.i===T.steps.length-1;if(last){var k=hitChip(TU.chips,x,y);if(k>=0){tutAnswer(k);return;}if(y>TU.cv_h-56)return;}if(!last)tutNext();});
+TU.cv_h=440;
+function tutDraw(dt){var cam=TU.cam,c=cam.c,W=700,H=440,h=TU.h,T=TU.list[TU.t],I=TU.I,on=TU.on;cam.tick(dt);paper(c,W,H,20);
+  var tc=T.q,tsc=T.sc;for(var j=0;j<=TU.i;j++){if(T.steps[j].ctr)tc=T.steps[j].ctr;if(T.steps[j].sc)tsc=T.steps[j].sc;}if(!TU.C)TU.C=tc.slice();var kk=Math.min(1,dt*4);TU.C=TU.C.map(function(v,m){return v+(tc[m]-v)*kk;});cam.sc+=(tsc-cam.sc)*kk;
+  var C=TU.C.map(function(v){return v*h;}),P=function(u){return [u[0]*h-C[0],u[1]*h-C[1],u[2]*h-C[2]];},Q0=P(T.q);
+  Object.keys(I).forEach(function(k){var a=TU.al[k]||0,tg=on[k]?1:0;a+=(tg-a)*Math.min(1,dt*5);if(Math.abs(a-tg)<0.01)a=tg;TU.al[k]=a;});
+  var A=function(k){return TU.al[k]||0;},keys=Object.keys(I);
+  // faces
+  keys.filter(function(k){return I[k].t==="face"&&A(k)>0;}).map(function(k){var f=I[k],cen=[0,0,0];cen[f.ax]=f.sg;var u=(f.ax+1)%3,v=(f.ax+2)%3,pts=[[-1,-1],[1,-1],[1,1],[-1,1]].map(function(w){var p=cen.slice();p[u]=w[0];p[v]=w[1];return cam.p(P(p));});return {f:f,k:k,pts:pts,z:cam.p(P(cen))[2]};})
+   .sort(function(a,b){return b.z-a.z;}).forEach(function(F){c.beginPath();c.moveTo(F.pts[0][0],F.pts[0][1]);for(var j=1;j<4;j++)c.lineTo(F.pts[j][0],F.pts[j][1]);c.closePath();c.fillStyle=rgba(F.f.col,0.26*A(F.k));c.fill();
+     if(F.f.col==="#8a93a3"){c.save();c.clip();c.strokeStyle=rgba("#8a93a3",0.6*A(F.k));c.lineWidth=1;for(var s=-700;s<700;s+=9){c.beginPath();c.moveTo(s,0);c.lineTo(s+440,440);c.stroke();}c.restore();}});
+  // cubes
+  var E=[[0,1],[2,3],[4,5],[6,7],[0,2],[1,3],[4,6],[5,7],[0,4],[1,5],[2,6],[3,7]];
+  keys.filter(function(k){return I[k].t==="cube"&&A(k)>0;}).forEach(function(k){var o=I[k].o,a=A(k),main=k==="c0",sl=1+(1-a)*1.4,V=[];
+    for(var v=0;v<8;v++)V.push(P([o[0]*2*sl+(v&1?1:-1),o[1]*2*sl+(v&2?1:-1),o[2]*2*sl+(v&4?1:-1)]));
+    E.forEach(function(e){seg3(cam,V[e[0]],V[e[1]],main?"#2a4fb8":"#7d8db0",main?2.4:1.4,0.8,a);});});
+  // big boxes
+  keys.filter(function(k){return I[k].t==="box"&&A(k)>0;}).forEach(function(k){var b=I[k],V=[];for(var v=0;v<8;v++)V.push(cam.p(P([v&1?b.hi[0]+0.08:b.lo[0]-0.08,v&2?b.hi[1]+0.08:b.lo[1]-0.08,v&4?b.hi[2]+0.08:b.lo[2]-0.08])));
+    c.save();c.setLineDash([7,5]);c.strokeStyle=rgba("#2f7d43",0.9*A(k));c.lineWidth=2;E.forEach(function(e){c.beginPath();c.moveTo(V[e[0]][0],V[e[0]][1]);c.lineTo(V[e[1]][0],V[e[1]][1]);c.stroke();});c.restore();});
+  if(A("dn")>0){var d0=cam.p(P(I.dn.a)),d1=cam.p(P(I.dn.b));c.save();c.setLineDash([4,4]);c.strokeStyle=rgba("#1d2433",A("dn"));c.lineWidth=1.4;c.beginPath();c.moveTo(d0[0],d0[1]);c.lineTo(d1[0],d1[1]);c.stroke();c.restore();}
+  if(A("rays")>0)fib(60,0.7).forEach(function(d){seg3(cam,add(Q0,d,0.03),add(Q0,d,h*1.5),"#c0312b",1,0.8,0.5*A("rays"));});
+  if(A("spk")>0)[0,1,2].forEach(function(ax){[1,-1].forEach(function(sg){var p=[0,0,0];p[ax]=sg*h*0.92;arrow3(cam,Q0,add(Q0,p),"#c0312b",2*A("spk"),0.8);});});
+  ball(cam,Q0,13,1);
+  keys.filter(function(k){return I[k].t==="lab"&&A(k)>0;}).forEach(function(k){var L=I[k],Q=cam.p(P(L.p));c.globalAlpha=A(k);c.textAlign="center";c.font="700 "+(L.big?28:24)+"px Caveat";var w=c.measureText(L.s).width+10;
+    c.fillStyle="rgba(255,255,255,.85)";c.fillRect(Q[0]-w/2,Q[1]-18,w,25);c.fillStyle=L.col;c.fillText(L.s,Q[0],Q[1]+2);c.globalAlpha=1;});
+  c.textAlign="left";c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.fillText(T.name.toLowerCase()+" · step "+(TU.i+1)+" of "+T.steps.length+(TU.i<T.steps.length-1?" · tap the picture for the next step":" · now you try: tap an answer below"),12,20);
+  TU.chips=null;if(TU.i===T.steps.length-1){TU.chips=chipRow(c,T.T.o,12,H-38,TU.pick);if(TU.pick>=0){c.font="700 24px Caveat";c.fillStyle=TU.pick===T.T.a?"#2f7d43":"#c0312b";var r=TU.chips[TU.pick];c.fillText(TU.pick===T.T.a?"✓":"✗",r[0]+r[2]/2-5,r[1]-6);}}
+  c.textAlign="start";}
+tutSet(0,0);
+$("#cubeWhy").onclick=function(){var k=CB.k;if(k>3)return;tutSet(k,0);$("#tutBox").scrollIntoView({behavior:(typeof RM!=="undefined"&&RM)?"auto":"smooth",block:"start"});};
 
 /* page 5 viewer removed */
 var LAM=1e-9,SIG=1e-9,QS=1e-9,RS=0.2,LCYL=0.4;
@@ -1259,7 +1366,7 @@ function frame(now){var dt=Math.min(0.05,(now-last)/1000);last=now;
   if(p===1)plateDraw(dt);
   if(p===2)coneDraw(dt);
   if(p===3){lab3.frame(dt);meterDraw(dt);}
-  if(p===4){cornerDraw(dt);cubeDraw(dt);}
+  if(p===4){cornerDraw(dt);cubeDraw(dt);tutDraw(dt);}
   if(p===5)symDraw(dt);
   if(p===7)condDraw(dt);
   }catch(e){if(window.console)console.error(e);}
@@ -1270,9 +1377,9 @@ $$(".dfig").forEach(function(f){var sc=f.parentElement,names={};
   var steps=Array.prototype.filter.call(sc.querySelectorAll("[data-part]"),function(e){return e.dataset.part.split(" ").some(function(n){return names[n];});});
   function hl(e){var ps=e?e.dataset.part.split(" "):[];Array.prototype.forEach.call(f.querySelectorAll("[data-p]"),function(g){var on=ps.indexOf(g.getAttribute("data-p"))>=0;g.classList.toggle("hl",on);g.classList.toggle("dim",!!e&&!on);});steps.forEach(function(s){s.classList.toggle("stephl",s===e);});}
   steps.forEach(function(s){s.classList.add("steplink");s.addEventListener("mouseenter",function(){hl(s);});s.addEventListener("mouseleave",function(){hl(null);});});
-  if(steps.length){var b=document.createElement("button");b.className="btn stepfig";b.textContent="▶ Show each step on the figure";var i=-1,tm=null;
-    var stop=function(){clearInterval(tm);tm=null;hl(null);b.textContent="▶ Show each step on the figure";};
-    b.onclick=function(){if(tm){stop();return;}i=-1;b.textContent="■ Stop";var nx=function(){i++;if(i>=steps.length){stop();return;}hl(steps[i]);};nx();tm=setInterval(nx,1900);};f.appendChild(b);}
+  if(steps.length){var b=document.createElement("button");b.className="btn stepfig";b.textContent="Show each step on the figure";var i=-1,tm=null;
+    var stop=function(){clearInterval(tm);tm=null;hl(null);b.textContent="Show each step on the figure";};
+    b.onclick=function(){if(tm){stop();return;}i=-1;b.textContent="Stop";var nx=function(){i++;if(i>=steps.length){stop();return;}hl(steps[i]);};nx();tm=setInterval(nx,1900);};f.appendChild(b);}
 });
 /* ---------- callout arrows ---------- */
 var RM=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -1286,8 +1393,8 @@ else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.
 /* ---------- recall links under photos ---------- */
 $$(".recall").forEach(function(a){a.onclick=function(e){e.preventDefault();show(+a.dataset.page);var t=document.getElementById(a.dataset.to);if(t){setTimeout(function(){t.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"});t.classList.remove("flash");t.getBoundingClientRect();t.classList.add("flash");},60);}};});
 
-window.GAU={S:function(){return S;},show:show,coneCount:coneCount,lab3:lab3,fluxTiles:fluxTiles,FAR:FAR,CB:CB,cubeSet:cubeSet,solidFrac:solidFrac,SY:SY,YCFG:YCFG,
-  frame:function(dt){cover.frame(dt);plateDraw(dt);coneDraw(dt);lab3.frame(dt);meterDraw(dt);cornerDraw(dt);cubeDraw(dt);symDraw(dt);cavDraw();condDraw(dt);}};
+window.GAU={S:function(){return S;},show:show,coneCount:coneCount,lab3:lab3,fluxTiles:fluxTiles,FAR:FAR,CB:CB,cubeSet:cubeSet,TU:TU,tutSet:tutSet,tutNext:tutNext,tutAnswer:tutAnswer,solidFrac:solidFrac,SY:SY,YCFG:YCFG,
+  frame:function(dt){cover.frame(dt);plateDraw(dt);coneDraw(dt);lab3.frame(dt);meterDraw(dt);cornerDraw(dt);cubeDraw(dt);tutDraw(dt);symDraw(dt);cavDraw();condDraw(dt);}};
 var hm=/#p(\d+)/.exec(location.hash);show(hm?+hm[1]:(S.page||0));requestAnimationFrame(frame);
 })();
 
