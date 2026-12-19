@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Electric Flux and Gauss's Law · Canvas Classes Live Book</title>
+<title>Electric Flux and Gauss's Law | Canvas Classes</title>
 <meta name="claude:search" content="Gauss's law, electric flux, solid angle, Gaussian surface, infinite line sheet shell solid sphere field derivation, cube corner charge flux q/24, cavity field rho a/3 epsilon, conductors, JEE Main JEE Advanced problems, Canvas Classes live book">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
@@ -15,13 +15,13 @@
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--desk);color:var(--ink);font:17px/1.55 "Source Serif 4",Georgia,serif}
-.hand{font-family:Caveat,cursive;color:var(--pen);font-size:1.35em;line-height:1.2}
+.hand{font-family:"Source Serif 4",serif;color:var(--pen);font-size:1.35em;line-height:1.2}
 .mono{font-family:"JetBrains Mono",monospace;font-size:.86em}
 .wrap{display:flex;gap:18px;max-width:1280px;margin:0 auto;padding:22px 18px 60px}
 nav.tabs{flex:0 0 160px;position:sticky;top:18px;align-self:flex-start;display:flex;flex-direction:column;gap:6px}
 nav.tabs .brand{font:600 13px/1.3 "Source Serif 4";color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
 nav.tabs button{all:unset;cursor:pointer;background:#f4f1e8;border:1px solid #cfc7b3;border-left:6px solid #cfc7b3;padding:7px 10px;font:15px/1.2 "Source Serif 4";border-radius:0 6px 6px 0}
-nav.tabs button .n{font-family:Caveat;font-size:20px;color:var(--pen);margin-right:6px}
+nav.tabs button .n{font-family:"Source Serif 4";font-size:20px;color:var(--pen);margin-right:6px}
 nav.tabs button.on{background:var(--paper);border-left-color:var(--red);font-weight:600}
 nav.tabs button.done::after{content:" ✓";color:#2f7d43;font-weight:700}
 main{flex:1;min-width:0}
@@ -41,7 +41,7 @@ h2{font:600 26px/1.2 "Source Serif 4";margin:0 0 2px}
 .task b.do{font:600 12px "JetBrains Mono";letter-spacing:.1em;color:var(--pen);text-transform:uppercase;display:block}
 .book{background:rgba(255,255,255,.92);border:1px solid #d8d2c2;padding:12px 16px;margin:14px 0;max-width:76ch}
 .book .kicker{color:var(--ink)}
-.redpen{font-family:Caveat,cursive;color:var(--red);font-size:21px;line-height:1.15;border-left:2px solid var(--red);padding:2px 0 2px 10px;margin:10px 0;max-width:66ch}
+.redpen{font-family:"Source Serif 4",serif;color:var(--red);font-size:21px;line-height:1.15;border-left:2px solid var(--red);padding:2px 0 2px 10px;margin:10px 0;max-width:66ch}
 .redpen.ok{color:#2f7d43;border-color:#2f7d43}
 .pinned{position:relative;background:#fff;border:1px solid #d6d0c0;padding:10px;box-shadow:0 6px 14px rgba(0,0,0,.12);margin:16px 0}
 .pinned::before{content:"";position:absolute;top:-10px;left:40%;width:90px;height:22px;background:var(--tape);transform:rotate(-3deg);z-index:2}
@@ -53,7 +53,7 @@ figure.photo img{display:block;width:100%;height:auto}
 figure.photo figcaption{font:15px/1.3 "Source Serif 4";margin-top:6px}
 figure.photo .cr{display:block;font:11px "JetBrains Mono";color:#8a93a3;margin-top:2px}
 canvas{display:block;width:100%;background:#fff;touch-action:none}
-textarea,input[type=text],input[type=number]{font-family:Caveat,cursive;font-size:22px;color:var(--pen);background:transparent;border:none;border-bottom:1.5px dashed #9fb2cc;outline:none;width:100%;padding:2px 4px}
+textarea,input[type=text],input[type=number]{font-family:"Source Serif 4",serif;font-size:22px;color:var(--pen);background:transparent;border:none;border-bottom:1.5px dashed #9fb2cc;outline:none;width:100%;padding:2px 4px}
 textarea{background-image:linear-gradient(transparent 31px,#b9c9dd 32px);background-size:100% 32px;line-height:32px;min-height:100px;resize:vertical;border:none}
 input[type=number]{width:120px}
 .btn{all:unset;cursor:pointer;display:inline-block;font:600 15px "Source Serif 4";padding:6px 14px;border:1.5px solid var(--ink);border-radius:4px;background:#fff;margin:4px 6px 4px 0}
@@ -62,7 +62,7 @@ input[type=number]{width:120px}
 .btn.sel{background:#e8eefb;border-color:var(--pen);color:var(--pen)}
 table.data{border-collapse:collapse;margin:8px 0;background:#fff;font-size:15px}
 table.data th{font:600 12px "JetBrains Mono";text-transform:uppercase;letter-spacing:.05em;border-bottom:2px solid var(--ink);padding:5px 10px;text-align:right}
-table.data td{padding:3px 10px;border-bottom:1px solid #e2e6ee;text-align:right;font-family:Caveat;font-size:22px;color:var(--pen)}
+table.data td{padding:3px 10px;border-bottom:1px solid #e2e6ee;text-align:right;font-family:"Source Serif 4";font-size:22px;color:var(--pen)}
 table.data td.calc{font-family:"JetBrains Mono";font-size:13px;color:var(--muted)}
 table.data td.bad{color:var(--red)}
 table.data td.l{text-align:left}
@@ -74,7 +74,7 @@ table.data td.l{text-align:left}
 .formula{font:24px "Source Serif 4";display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}
 .frac{display:inline-flex;flex-direction:column;align-items:center}
 .frac>span:first-child{border-bottom:1.5px solid var(--ink);padding:0 6px}
-.slot{all:unset;cursor:pointer;min-width:60px;text-align:center;padding:2px 10px;border:1.5px dashed var(--pen);border-radius:6px;font:700 24px Caveat;color:var(--pen);margin:3px}
+.slot{all:unset;cursor:pointer;min-width:60px;text-align:center;padding:2px 10px;border:1.5px dashed var(--pen);border-radius:6px;font:600 20px "Source Serif 4";color:var(--pen);margin:3px}
 .slot.r{border-color:var(--red);color:var(--red)}.slot.g{border-style:solid;border-color:#2f7d43;color:#2f7d43}
 .cands{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 .cand{all:unset;cursor:pointer;border:1px solid #c9c2b0;background:#fff;padding:6px 12px;font:17px "Source Serif 4";border-radius:4px}
@@ -87,7 +87,7 @@ table.data td.l{text-align:left}
 .src{font:13px "JetBrains Mono";color:var(--muted)}
 .nb h3{font:600 20px "Source Serif 4";margin:22px 0 4px;border-bottom:1px solid #cfd8e4}
 .nbgrid{display:grid;grid-template-columns:1fr 230px;gap:18px}
-.nbgrid .margin{font-family:Caveat;color:var(--red);font-size:19px;line-height:1.15}
+.nbgrid .margin{font-family:"Source Serif 4";color:var(--red);font-size:19px;line-height:1.15}
 .small{font-size:14px;color:var(--muted)}
 .big{font:600 30px "Source Serif 4"}
 .law{font:600 30px "Source Serif 4";text-align:center;padding:14px;border:2px solid var(--ink);background:#fff;margin:14px auto;max-width:520px}
@@ -138,7 +138,7 @@ input.numin[type=number]{font-family:"JetBrains Mono";font-size:16px;color:var(-
 .deriv,.theory{display:flow-root}
 .dfig{float:right;width:330px;max-width:48%;margin:2px 0 10px 16px;background:#fff;border:1px solid #d8d2c2;padding:6px 8px 8px;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .dfig svg{width:100%;height:auto;display:block}
-.dfig svg .hw{font-family:Caveat,cursive;font-weight:700}
+.dfig svg .hw{font-family:"Source Serif 4",serif;font-weight:700}
 .dfig figcaption{font-size:13px;color:var(--muted);line-height:1.3;margin-top:2px}
 .grid2 .dfig{float:none;width:auto;max-width:360px;margin:6px auto 10px}
 .dfig [data-p]{transition:opacity .35s}
@@ -154,7 +154,7 @@ input.numin[type=number]{font-family:"JetBrains Mono";font-size:16px;color:var(-
 @keyframes gsgrow{from{opacity:0;transform:scale(.35)}}
 .callme{position:relative;background-image:linear-gradient(rgba(255,214,64,.42),rgba(255,214,64,.42));background-repeat:no-repeat;background-size:0% 100%;transition:background-size 1.2s .45s ease}
 .callme.lit{background-size:100% 100%}
-.cnote{display:block;text-align:right;font:700 21px/1 Caveat,cursive;color:#c0312b;opacity:0;transform:translateX(40px);transition:opacity .6s,transform .6s cubic-bezier(.2,1.4,.4,1);pointer-events:none}
+.cnote{display:block;text-align:right;font:700 21px/1 "Source Serif 4",serif;color:#c0312b;opacity:0;transform:translateX(40px);transition:opacity .6s,transform .6s cubic-bezier(.2,1.4,.4,1);pointer-events:none}
 .cnote svg{vertical-align:top;display:inline-block}
 .callme.lit .cnote{opacity:1;transform:none}
 td.callme .cnote{font-size:18px}
@@ -175,7 +175,7 @@ details.opt summary{cursor:pointer;font:600 13px "JetBrains Mono";color:var(--mu
 details.opt[open] summary{margin-bottom:6px}
 details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 .why{background:#fffdf3;border-left:4px solid #e0a800;padding:8px 14px;margin:6px 0 14px;font-size:15.5px;line-height:1.6;max-width:62ch}
-.why .wk{font:700 21px/1.1 Caveat,cursive;color:#b07800;display:block}
+.why .wk{font:700 21px/1.1 "Source Serif 4",serif;color:#b07800;display:block}
 .why p{margin:4px 0}
 .why .rl{margin-top:6px;display:flex;flex-wrap:wrap;gap:6px 10px}
 .recall{font:600 12.5px "JetBrains Mono";color:var(--pen);text-decoration:none;border:1px dashed var(--pen);padding:2px 8px;border-radius:3px;background:#fff}
@@ -184,6 +184,51 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 @keyframes flash{0%,30%{box-shadow:0 0 0 4px rgba(240,164,0,.75)}100%{box-shadow:0 0 0 4px rgba(240,164,0,0)}}
 
 .katex{font-size:1.06em}.katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
+
+/* ---- plain textbook theme ---- */
+:root{--paper:#fff;--desk:#f4f5f7;--pen:#1f4fa3;--blue:#1f3f8f}
+body{background:var(--desk);font:17px/1.6 "Source Serif 4",Georgia,serif}
+.hand,.redpen,.nbgrid .margin,textarea,input[type=text],input[type=number],table.data td,.slot,.why .wk,.cnote,nav.tabs button .n{font-family:"Source Serif 4",Georgia,serif!important}
+.hand{font-size:1em}
+.dfig svg .hw{font-family:"Source Serif 4",serif;font-weight:600;font-size:13px}
+nav.tabs .brand{text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink)}
+nav.tabs button{background:transparent;border:0;border-radius:0;padding:6px 8px;color:var(--muted)}
+nav.tabs button .n{font-size:15px;color:inherit;margin-right:8px}
+nav.tabs button.on{background:transparent;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.page{background:#fff!important;box-shadow:none!important;border:1px solid #e3e5ea;padding:44px 56px 50px!important}
+.page::before,.holes{display:none}
+h1{font-size:36px;margin-bottom:10px}h2{font-size:28px;margin-bottom:8px}
+.kicker,.ptag,.deriv .dk,.lawbox b.t,.task b.do,table.data th,table.sum th{text-transform:none!important;letter-spacing:0!important;font-family:"Source Serif 4",Georgia,serif!important;font-size:16px!important;font-weight:600}
+.kicker{color:var(--ink)}
+.ptag,.prob.adv .ptag,.prob.qk .ptag{color:var(--ink)}
+.ptag .lv{font-size:14px;color:var(--muted)}
+.pinned,figure.photo{box-shadow:none;transform:none!important;border:1px solid #e3e5ea}
+.pinned::before,figure.photo::before{display:none}
+.theory{background:none;border:0;padding:0;max-width:76ch}
+.theory h3{color:var(--ink)}
+.book{background:none;border:0;border-top:1px solid #d5d8de;border-bottom:1px solid #d5d8de;padding:12px 0;max-width:76ch}
+.prob,.prob.adv,.prob.qk{background:none;border:0;border-top:1px solid #e1e3e8;padding:14px 0 10px;max-width:76ch}
+.group{background:none;border:0;padding:0}
+.deriv{border:1px solid #cfd3da;background:#fff;padding:14px 18px}
+.deriv .dk{color:var(--ink)}
+.lawbox{border:1.5px solid var(--ink)}
+.lawbox b.t{color:var(--ink)}
+.why{background:none;border:0;border-top:1px solid #d5d8de;padding:8px 0;font-size:15.5px}
+.why .wk{font:600 16px "Source Serif 4",serif;color:var(--ink)}
+.recall{border:0;background:none;padding:0;border-radius:0;font:15px "Source Serif 4",serif;text-decoration:underline;text-underline-offset:3px}
+.redpen{font-size:16px;border:1px solid var(--red);padding:6px 10px}
+.redpen.ok{border-color:#2f7d43}
+.sol{background:#fff;border:0;border-top:1px dashed #cfd3da;padding:8px 0}
+details.opt{background:#fff;border:1px solid #d5d8de}
+.btn:hover{background:#f1f2f4}
+.readout,.fig,.dfig{border-color:#e1e3e8;box-shadow:none}
+.dfig .hl{filter:none}
+.dfig.seen .gs{animation:none}
+.callme{background:none!important;transition:none}
+.cnote{opacity:1!important;transform:none!important;transition:none!important;font:italic 14px/1.3 "Source Serif 4",serif!important;color:var(--red);text-align:right}
+.flash{animation:none;outline:2px solid #e0a800;outline-offset:4px}
+.bridge{font-style:normal}
+.cnote svg{display:none!important}
 </style>
 </head>
 <body>
@@ -203,8 +248,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 <main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><marker id="ahr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 7 7"><path d="M0,0 L7,3.5 L0,7 Z" fill="#c0312b"/></marker><marker id="ahb" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 7 7"><path d="M0,0 L7,3.5 L0,7 Z" fill="#2a4fb8"/></marker><marker id="ahk" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 7 7"><path d="M0,0 L7,3.5 L0,7 Z" fill="#1d2433"/></marker><marker id="ahg" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 7 7"><path d="M0,0 L7,3.5 L0,7 Z" fill="#2f7d43"/></marker></defs></svg>
 
 <!-- 0 COVER -->
-<section class="page" id="p0"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Electrostatics · Chapter 3</span>
-  <div class="kicker">Electrostatics · Chapter 3</div>
+<section class="page" id="p0">
   <h1>Electric Flux and Gauss's Law</h1>
   <p class="lead">Coulomb's law finds any field by adding up point charges, element by element. That always works, but for a sphere or a long cylinder the integrals are heavier than the answer deserves. This chapter defines a quantity that counts field lines, the <b>electric flux</b>, and proves that the flux out of any closed surface depends only on the charge inside it. That statement, <b>Gauss's law</b>, turns the field of every symmetric body into a one-line calculation.</p>
   <div class="row">
@@ -212,7 +256,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <div class="pinned"><canvas id="coverCv" width="760" height="460" aria-label="a charge wrapped in a rotating Gaussian sphere, field lines piercing it"></canvas><span class="hint">drag to turn</span></div><p class="small">A charge inside a closed sphere: every field line it sends out crosses the sphere once. Counting those crossings is what this chapter is about.</p>
     </div>
     <div class="col" style="flex:.8 1 240px">
-      <figure class="photo r"><img src="img/gauss.jpg" alt="Portrait of Carl Friedrich Gauss, 1840" loading="lazy"><figcaption>C. F. Gauss (1777–1855). He stated the law for gravity and electricity in 1835–1839.</figcaption><span class="cr">Portrait by C. A. Jensen, 1840 · public domain · Wikimedia Commons</span></figure><div class="why"><b class="wk">Why did he see it? Why does it work?</b><p>Gauss saw that a field falling as \(1/r^2\) sends the same flux through every sphere round a charge: the \(r^2\) of the area cancels the \(1/r^2\). So the flux counts only the charge inside. Gravity also falls as \(1/r^2\), so the same law holds for it.</p><div class="rl"><a class="recall" href="#p3" data-page="3" data-to="r-sphere">Proved in section 3: flux through a sphere round q is q/ε₀ →</a> <a class="recall" href="#p3" data-page="3" data-to="r-gauss">Gauss's law, section 3 →</a></div></div>
+      <figure class="photo r"><img src="img/gauss.jpg" alt="Portrait of Carl Friedrich Gauss, 1840" loading="lazy"><figcaption>C. F. Gauss (1777–1855). He stated the law for gravity and electricity in 1835–1839.</figcaption><span class="cr">Portrait by C. A. Jensen, 1840, public domain, Wikimedia Commons</span></figure><div class="why"><b class="wk">Why did he see it? Why does it work?</b><p>Gauss saw that a field falling as \(1/r^2\) sends the same flux through every sphere round a charge: the \(r^2\) of the area cancels the \(1/r^2\). So the flux counts only the charge inside. Gravity also falls as \(1/r^2\), so the same law holds for it.</p><div class="rl"><a class="recall" href="#p3" data-page="3" data-to="r-sphere">Proved in section 3: flux through a sphere round q is q/ε₀</a> <a class="recall" href="#p3" data-page="3" data-to="r-gauss">Gauss's law, section 3</a></div></div>
     </div>
   </div>
   <div class="book"><div class="kicker">Before you start</div>
@@ -220,14 +264,14 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <p style="margin:6px 0">The chapter has seven short sections, read in order; each one uses the one before. In every section you first see the idea move on screen, then read the theory with each derivation written out, then solve problems on it, from JEE Main level up to JEE Advanced, each with a full solution.</p>
   </div>
   <ol class="toc"><li><button data-go="1">Area vector and electric flux</button></li><li><button data-go="2">Solid angle; flux of a point charge</button></li><li><button data-go="3">Gauss's law</button></li><li><button data-go="4">Complete the solid: cube tricks</button></li><li><button data-go="5">Fields from Gauss's law</button></li><li><button data-go="6">Non-uniform density; cavities</button></li><li><button data-go="7">Conductors</button></li><li><button data-go="8">Summary sheet</button></li></ol>
-  <button class="btn pri" data-go="1">Begin with section 1: Area vector and electric flux →</button>
+  <button class="btn pri" data-go="1">Begin with section 1: Area vector and electric flux</button>
   <button class="btn noprint" id="resetAll">Clear my answers</button>
   <div class="small" id="saveNote"></div>
 </section>
 
 <!-- 1 FLUX -->
-<section class="page" id="p1"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 1</span>
-  <div class="kicker">3.1</div><h2>Area vector and electric flux</h2>
+<section class="page" id="p1">
+  <h2>Area vector and electric flux</h2>
   <p class="lead">A flat plate of area 0.5 m² sits in a uniform field \(E = 100\ \mathrm{N/C}\). Tilt it and count the lines that thread it.</p>
   <div class="row">
     <div class="col"><div class="pinned"><canvas id="plate" width="620" height="380" aria-label="tilting plate in uniform field"></canvas><span class="hint">drag to turn</span></div></div>
@@ -264,7 +308,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 
   <h3 style="font:600 20px 'Source Serif 4';margin:26px 0 4px">Problems on flux</h3>
   <p class="small">Worked examples first, then problems from easiest to hardest.</p>
-  <div class="book we"><div class="kicker">Example 1 · Flux of a non-uniform field through a box</div>
+  <div class="book we"><div class="kicker">Example 1: Flux of a non-uniform field through a box</div>
     <p>A closed box has faces of area \(ab\) normal to \(x\), with \(a = b = 0.4\ \mathrm m\) and length \(c = 0.6\ \mathrm m\) along \(x\); its left face is at \(x = a\). The field throughout the region is \(\vec E = (3+2x^2)\,\hat i\ \mathrm{N\,C^{-1}}\), \(x\) in metre. (a) Find the net flux leaving the box. (b) What charge does it enclose?</p>
     <ol class="steps">
       <li>\(\vec E\) is along \(x\), so only the two faces normal to \(x\) (area \(ab\) each) carry flux; the other four are parallel to \(\vec E\).</li>
@@ -283,23 +327,23 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <p>For the same cube and field, the net flux through all six faces is ____ (in units of \(L^2\) N C⁻¹).</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>Opposite faces have opposite normals and the same \(\vec E\), so they pass \(\pm CL^2\), \(\pm DL^2\), \(\pm BL^2\). Total \(= \mathbf 0\): a uniform field encloses no charge.</div></div>
-  <div class="prob" data-type="num" data-ans="12" data-tol="0.01" id="m1"><div class="ptag">JEE Main 2024 · 8 Apr Shift 1<span class="lv">Level 1</span></div>
+  <div class="prob" data-type="num" data-ans="12" data-tol="0.01" id="m1"><div class="ptag">JEE Main 2024, 8 Apr Shift 1<span class="lv">Level 1</span></div>
     <p>An electric field \(\vec E = \dfrac{2\hat i+6\hat j+8\hat k}{\sqrt6}\) (SI units) passes through a flat surface of area 4 m² whose unit normal is \(\hat n = \dfrac{2\hat i+\hat j+\hat k}{\sqrt6}\). The electric flux through the surface is ____ V m.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>\(\phi = (\vec E\cdot\hat n)A\), with \(\vec E\cdot\hat n = \dfrac{(2)(2)+(6)(1)+(8)(1)}{6} = 3\ \mathrm{N/C}\). So \(\phi = 3\times4 = \mathbf{12}\ \mathrm{N\,m^2\,C^{-1}} = 12\ \mathrm{V\,m}\).</div></div>
-  <div class="prob" data-type="num" data-ans="12" data-tol="0.01" id="m8"><div class="ptag">JEE Main 2023 · 30 Jan Shift 2<span class="lv">Level 2</span></div>
+  <div class="prob" data-type="num" data-ans="12" data-tol="0.01" id="m8"><div class="ptag">JEE Main 2023, 30 Jan Shift 2<span class="lv">Level 2</span></div>
     <p>A cuboid occupies \(0\le x\le1,\ 0\le y\le2,\ 0\le z\le3\) (metres) in a region with electric field \(\vec E = 2x^2\hat i - 4y\hat j + 6\hat k\ \mathrm{N\,C^{-1}}\). The magnitude of the charge within the cuboid is \(n\varepsilon_0\) C. The value of \(n\) is ____.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>\(E_x\) passes flux only through the faces \(x = 0\) (where \(E_x = 0\)) and \(x = 1\) (area \(2\times3\)); \(E_y\) only through \(y = 0\) (\(E_y = 0\)) and \(y = 2\) (area \(1\times3\)); the uniform \(E_z\) gives zero net flux:
       \[\phi = (2)(1)^2(6) + (-4)(2)(3) = 12-24 = -12\ \mathrm{N\,m^2\,C^{-1}}.\]
       \(q = \varepsilon_0\phi = -12\varepsilon_0\), so \(n = \mathbf{12}\).</div></div>
   <p class="bridge">Next: Solid angle. For a point charge, the flux through a surface depends only on how large the surface looks from the charge. Solid angle measures exactly that.</p>
-  <div class="next"><button class="btn" data-go="0">← Back: Start here</button><button class="btn pri" data-go="2">Next: Solid angle →</button></div>
+  <div class="next"><button class="btn" data-go="0">Back: Start here</button><button class="btn pri" data-go="2">Next: Solid angle</button></div>
 </section>
 
 <!-- 2 SOLID ANGLE -->
-<section class="page" id="p2"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 2</span>
-  <div class="kicker">3.2</div><h2>Solid angle and the flux of a point charge</h2>
+<section class="page" id="p2">
+  <h2>Solid angle and the flux of a point charge</h2>
   <p class="lead">Lines leave a point charge evenly in every direction. A disc on the axis catches exactly the lines inside the cone drawn from the charge to its rim. Widen the disc and compare the count with the formula.</p>
   <div class="row">
     <div class="col" style="flex:1.4 1 460px"><div class="pinned"><canvas id="coneCv" width="760" height="440" aria-label="cone of field lines from a point charge to a disc"></canvas><span class="hint">drag to turn</span></div></div>
@@ -314,7 +358,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <p>A surface element \(dA\) at distance \(r\) from a point \(P\), tilted so that its normal makes an angle \(\theta\) with the line from \(P\), subtends at \(P\) the solid angle</p>
     \[d\Omega = \frac{dA\cos\theta}{r^2}\qquad(\text{unit: steradian, sr}).\]
     <p>It is the area cut out on a sphere of unit radius by the cone of lines from \(P\) to the rim of \(dA\). A whole sphere seen from its centre, and indeed <b>any closed surface seen from a point inside it, subtends \(\Omega = 4\pi\)</b>.</p>
-    <div class="deriv"><span class="dk">Derivation · the cone of half-angle φ</span><figure class="dfig"><svg viewBox="0 0 320 235" role="img" aria-label="cap of half-angle phi on a sphere"><circle cx="150" cy="125" r="90" fill="none" stroke="#1d2433" stroke-width="1.5"/><g data-p="cap"><path d="M150,125 L207.9,56.1 A90 90 0 0 0 92.1,56.1 Z" fill="rgba(42,79,184,.12)" stroke="#2a4fb8" stroke-width="1.6"/><path d="M150,90 A35 35 0 0 1 172.5,98.2" fill="none" stroke="#2a4fb8"/><text x="164" y="82" fill="#2a4fb8" font-size="15" text-anchor="middle" class="gk">φ</text></g><g data-p="ring"><ellipse cx="150" cy="43.4" rx="38.0" ry="5" fill="none" stroke="#c0312b" stroke-width="5"/><line x1="150" y1="125" x2="188.0" y2="43.4" stroke="#c0312b" stroke-dasharray="3 3"/><text x="232" y="30" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">ring: 2πR sinθ · R dθ</text></g><line x1="150" y1="125" x2="150" y2="20" stroke="#1d2433" stroke-dasharray="4 3"/><text x="150" y="14" fill="#1d2433" font-size="14" text-anchor="middle" class="hw">axis</text><text x="140" y="140" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">P</text><line x1="150" y1="125" x2="227.9" y2="170.0" stroke="#1d2433"/><text x="205" y="165" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">R</text><g data-p="unit"><text x="160" y="230" fill="#2a4fb8" font-size="13" text-anchor="middle" class="gk">Ω = cap area / R² = 2π(1 − cos φ)</text></g></svg><figcaption>Cap of half-angle φ built from rings at angle θ.</figcaption></figure>
+    <div class="deriv"><span class="dk">Derivation, the cone of half-angle φ</span><figure class="dfig"><svg viewBox="0 0 320 235" role="img" aria-label="cap of half-angle phi on a sphere"><circle cx="150" cy="125" r="90" fill="none" stroke="#1d2433" stroke-width="1.5"/><g data-p="cap"><path d="M150,125 L207.9,56.1 A90 90 0 0 0 92.1,56.1 Z" fill="rgba(42,79,184,.12)" stroke="#2a4fb8" stroke-width="1.6"/><path d="M150,90 A35 35 0 0 1 172.5,98.2" fill="none" stroke="#2a4fb8"/><text x="164" y="82" fill="#2a4fb8" font-size="15" text-anchor="middle" class="gk">φ</text></g><g data-p="ring"><ellipse cx="150" cy="43.4" rx="38.0" ry="5" fill="none" stroke="#c0312b" stroke-width="5"/><line x1="150" y1="125" x2="188.0" y2="43.4" stroke="#c0312b" stroke-dasharray="3 3"/><text x="232" y="30" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">ring: 2πR sinθ, R dθ</text></g><line x1="150" y1="125" x2="150" y2="20" stroke="#1d2433" stroke-dasharray="4 3"/><text x="150" y="14" fill="#1d2433" font-size="14" text-anchor="middle" class="hw">axis</text><text x="140" y="140" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">P</text><line x1="150" y1="125" x2="227.9" y2="170.0" stroke="#1d2433"/><text x="205" y="165" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">R</text><g data-p="unit"><text x="160" y="230" fill="#2a4fb8" font-size="13" text-anchor="middle" class="gk">Ω = cap area / R² = 2π(1 − cos φ)</text></g></svg><figcaption>Cap of half-angle φ built from rings at angle θ.</figcaption></figure>
       <ol>
         <li data-part="ring">Cut a sphere of radius \(R\) into rings of angular width \(d\theta\). A ring at angle \(\theta\) from the axis has radius \(R\sin\theta\) and width \(R\,d\theta\), so its area is \((2\pi R\sin\theta)(R\,d\theta)\).</li>
         <li data-part="cap">From \(\theta = 0\) to \(\varphi\) the cap has area \(\displaystyle\int_0^{\varphi}2\pi R^2\sin\theta\,d\theta = 2\pi R^2(1-\cos\varphi)\).</li>
@@ -331,7 +375,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       </ol></div>
     <figure class="dfig"><svg viewBox="0 0 300 190" role="img" aria-label="point charge facing an infinite plane"><circle cx="60" cy="95" r="6" fill="#c0312b"/><text x="50" y="80" fill="#c0312b" font-size="17" text-anchor="middle" class="hw">q</text><line x1="180" y1="10" x2="180" y2="180" stroke="#2a4fb8" stroke-width="3"/><text x="200" y="24" fill="#2a4fb8" font-size="14" text-anchor="start" class="hw">infinite plane</text><line x1="60" y1="95" x2="180" y2="95" stroke="#1d2433" stroke-dasharray="4 3"/><text x="120" y="88" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">a</text><line x1="60" y1="95" x2="178" y2="9.26798169536741" stroke="#c0312b" stroke-width="1.3" marker-end="url(#ahr)" class=""/><line x1="60" y1="95" x2="178" y2="52.05151235658813" stroke="#c0312b" stroke-width="1.3" marker-end="url(#ahr)" class=""/><line x1="60" y1="95" x2="178" y2="78.4161815051178" stroke="#c0312b" stroke-width="1.3" marker-end="url(#ahr)" class=""/><line x1="60" y1="95" x2="178" y2="111.5838184948822" stroke="#c0312b" stroke-width="1.3" marker-end="url(#ahr)" class=""/><line x1="60" y1="95" x2="178" y2="137.94848764341188" stroke="#c0312b" stroke-width="1.3" marker-end="url(#ahr)" class=""/><line x1="60" y1="95" x2="178" y2="180.7320183046326" stroke="#c0312b" stroke-width="1.3" marker-end="url(#ahr)" class=""/><line x1="60" y1="95" x2="46.319194266973255" y2="132.58770483143633" stroke="#1d2433" stroke-width="1" marker-end="url(#ahk)" class=""/><line x1="60" y1="95" x2="25.35898384862245" y2="115.0" stroke="#1d2433" stroke-width="1" marker-end="url(#ahk)" class=""/><line x1="60" y1="95" x2="20.0" y2="95.0" stroke="#1d2433" stroke-width="1" marker-end="url(#ahk)" class=""/><line x1="60" y1="95" x2="25.358983848622458" y2="75.0" stroke="#1d2433" stroke-width="1" marker-end="url(#ahk)" class=""/><line x1="60" y1="95" x2="46.319194266973255" y2="57.41229516856366" stroke="#1d2433" stroke-width="1" marker-end="url(#ahk)" class=""/><text x="110" y="184" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">half the lines cross: q/2ε₀</text></svg><figcaption>The plane fills a hemisphere as seen from q.</figcaption></figure>
     <p><b>An infinite plane</b> at distance \(a\) from \(q\) subtends a hemisphere, \(2\pi\), so it takes half the flux: \(\phi = q/2\varepsilon_0\), whatever \(a\) is.</p>
-    <details class="opt"><summary>Optional, for the curious · not needed for JEE: the same result by integration</summary><p>Integrating rings of radius \(r\) on the plane, \(d\phi = \dfrac{qa}{2\varepsilon_0}\dfrac{r\,dr}{(r^2+a^2)^{3/2}}\) and \(\int_0^\infty \dfrac{r\,dr}{(r^2+a^2)^{3/2}} = \dfrac1a\), gives the same.</p></details>
+    <details class="opt"><summary>Optional, for the curious, not needed for JEE: the same result by integration</summary><p>Integrating rings of radius \(r\) on the plane, \(d\phi = \dfrac{qa}{2\varepsilon_0}\dfrac{r\,dr}{(r^2+a^2)^{3/2}}\) and \(\int_0^\infty \dfrac{r\,dr}{(r^2+a^2)^{3/2}} = \dfrac1a\), gives the same.</p></details>
     <figure class="dfig"><svg viewBox="0 0 320 170" role="img" aria-label="field line from +q1 to -q2"><circle cx="60" cy="110" r="7" fill="#c0312b"/><text x="60" y="135" fill="#c0312b" font-size="15" text-anchor="middle" class="hw">+q₁</text><circle cx="260" cy="110" r="7" fill="#2a4fb8"/><text x="260" y="135" fill="#2a4fb8" font-size="15" text-anchor="middle" class="hw">−q₂</text><line x1="60" y1="110" x2="260" y2="110" stroke="#1d2433" stroke-dasharray="4 3"/><path d="M60,110 C100,20 220,20 260,110" fill="none" stroke="#c0312b" stroke-width="2.2" marker-end="url(#ahr)"/><path d="M60,110 L95,55 M260,110 L225,60" stroke="#1d2433" stroke-dasharray="2 3"/><text x="92" y="98" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">α</text><text x="228" y="98" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">β</text><text x="160" y="160" fill="#1d2433" font-size="14" text-anchor="middle" class="hw">q₁(1 − cos α) = q₂(1 − cos β)</text></svg><figcaption>The surface swept by one field line: no line crosses it.</figcaption></figure>
     <p><b>Field lines in a tube.</b> Spin a field line about the line joining two charges: it sweeps a surface no line crosses. So the flux leaving \(+q_1\) inside a cone of half-angle \(\alpha\) all ends on \(-q_2\) inside a cone of half-angle \(\beta\): \(q_1(1-\cos\alpha) = q_2(1-\cos\beta)\), i.e. \(q_1\sin^2\frac{\alpha}{2} = q_2\sin^2\frac{\beta}{2}\).</p>
   </div>
@@ -344,7 +388,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 
   <h3 style="font:600 20px 'Source Serif 4';margin:26px 0 4px">Problems on solid angle</h3>
   <p class="small">Worked examples first, then problems from easiest to hardest; JEE Advanced ones have a red edge.</p>
-  <div class="book we"><div class="kicker">Example 2 · A quarter of the flux through a disc</div>
+  <div class="book we"><div class="kicker">Example 2: A quarter of the flux through a disc</div>
     <p>A point charge \(Q\) is on the axis of a disc of radius \(R\), at distance \(b\) from the plane of the disc. Show that if one fourth of the electric flux from the charge passes through the disc, then \(R = \sqrt3\,b\).</p>
     <ol class="steps">
       <li>The disc subtends a cone of half-angle \(\varphi\) with \(\cos\varphi = b/\sqrt{R^2+b^2}\), so \(\phi_{\text{disc}} = \dfrac{Q}{2\varepsilon_0}\left(1-\dfrac{b}{\sqrt{R^2+b^2}}\right)\).</li>
@@ -352,7 +396,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <li>So \(R^2+b^2 = 4b^2\), \(R = \sqrt3\,b\). (The cone's half-angle is 60°.)</li>
     </ol>
     <button class="btn stepb">Show next step</button><button class="btn allb">Show all</button></div>
-  <div class="book we"><div class="kicker">Example 5 · Flux through an off-centre hemisphere</div>
+  <div class="book we"><div class="kicker">Example 5: Flux through an off-centre hemisphere</div>
     <p>A point charge \(q\) is at the origin. Find the electric flux through the open hemispherical surface \((x-a)^2+y^2+z^2 = a^2,\ x\ge a\).</p>
     <ol class="steps">
       <li>The hemisphere is the far half of a sphere of radius \(a\) centred at \((a,0,0)\). Its rim is the circle \(x = a,\ y^2+z^2 = a^2\).</li>
@@ -360,7 +404,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <li>\(\phi = \dfrac{q}{2\varepsilon_0}(1-\cos45^\circ) = \dfrac{q}{2\varepsilon_0}\left(1-\dfrac{1}{\sqrt2}\right)\approx 0.146\,\dfrac{q}{\varepsilon_0}\).</li>
     </ol>
     <button class="btn stepb">Show next step</button><button class="btn allb">Show all</button></div>
-  <div class="book we"><div class="kicker">Example 4 · Where does a field line end?</div>
+  <div class="book we"><div class="kicker">Example 4: Where does a field line end?</div>
     <p>Two charges \(+q_1\) and \(-q_2\) are at \(A\) and \(B\). A line of force leaves \(q_1\) at an angle \(\alpha\) with \(AB\). At what angle \(\beta\) does it end on \(-q_2\)? Then: if a line leaving at \(\alpha = 60^\circ\) ends at \(90^\circ\), find \(|q_1/q_2|\), and the largest \(\alpha\) at which a line from \(q_1\) can still end on \(q_2\).</p>
     <ol class="steps">
       <li>Spin the line about \(AB\): it sweeps a surface that no field line crosses. Every line leaving \(q_1\) inside the cone of half-angle \(\alpha\) stays inside it and ends on \(-q_2\) inside the cone of half-angle \(\beta\).</li>
@@ -378,34 +422,34 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <p>A frustum of a right circular cone has circular faces of radii \(R\) (centre \(O_1\)) and \(2R\) (centre \(O_2\)), height \(3R\). With a point charge \(Q\) at \(O_1\) the flux through the face of radius \(2R\) is \(\phi_1\); with \(Q\) at \(O_2\) the flux through the face of radius \(R\) is \(\phi_2\). Find \(\phi_1/\phi_2\) (two decimals).</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>Each is a disc on the axis at distance \(3R\): \(\phi = \dfrac{Q}{2\varepsilon_0}(1-\cos\varphi)\). From \(O_1\): \(\cos\varphi_1 = 3/\sqrt{13}\); from \(O_2\): \(\cos\varphi_2 = 3/\sqrt{10}\). \[\frac{\phi_1}{\phi_2} = \frac{1-3/\sqrt{13}}{1-3/\sqrt{10}} \approx \mathbf{3.27}.\]</div></div>
-  <div class="prob adv" data-type="num" data-ans="6" data-tol="0.01" id="a4"><div class="ptag">JEE Advanced 2015 · Paper 1<span class="lv">Advanced 2</span></div>
+  <div class="prob adv" data-type="num" data-ans="6" data-tol="0.01" id="a4"><div class="ptag">JEE Advanced 2015, Paper 1<span class="lv">Advanced 2</span></div>
     <p>An infinitely long uniform line charge of charge per unit length \(\lambda\) lies parallel to the \(y\)-axis in the \(yz\)-plane at \(z = \tfrac{\sqrt3}{2}a\). If the magnitude of the flux of the electric field through the rectangular surface \(ABCD\) (sides \(a\) along \(x\) and \(L\) along \(y\)) lying in the \(xy\)-plane with its centre at the origin is \(\dfrac{\lambda L}{n\varepsilon_0}\), the value of \(n\) is ____.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>The field of the line is radial in planes normal to it, so every field line stays at constant \(y\). Surround a length \(L\) of the line by a coaxial cylinder: its flux \(\lambda L/\varepsilon_0\) is shared uniformly by angle round the line. Seen from the line, the strip \(|x|\le a/2\) at depth \(\tfrac{\sqrt3}{2}a\) spans \(2\tan^{-1}\!\left(\dfrac{a/2}{\sqrt3a/2}\right) = 60^\circ\), and every line in that wedge crosses \(ABCD\) once:
       \[\phi = \frac{60^\circ}{360^\circ}\cdot\frac{\lambda L}{\varepsilon_0} = \frac{\lambda L}{6\varepsilon_0},\qquad n = \mathbf 6.\]</div></div>
-  <div class="prob adv" data-type="num" data-ans="3" data-tol="0.01" id="a5"><div class="ptag">JEE Advanced 2022 · Paper 2<span class="lv">Advanced 2</span></div>
+  <div class="prob adv" data-type="num" data-ans="3" data-tol="0.01" id="a5"><div class="ptag">JEE Advanced 2022, Paper 2<span class="lv">Advanced 2</span></div>
     <p>A charge \(q\) is surrounded by a closed surface consisting of an inverted cone of height \(h\) and base radius \(R\), and a hemisphere of radius \(R\) (the charge is at the centre of the common circular rim). The electric flux through the conical surface is \(\dfrac{nq}{6\varepsilon_0}\) (in SI units). The value of \(n\) is ____.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>The hemisphere is centred on \(q\) and subtends \(2\pi\), so it passes \(q/2\varepsilon_0\). The closed surface passes \(q/\varepsilon_0\) in all, so the cone passes the rest:
       \[\phi_{\text{cone}} = \frac{q}{\varepsilon_0}-\frac{q}{2\varepsilon_0} = \frac{q}{2\varepsilon_0} = \frac{3q}{6\varepsilon_0},\qquad n = \mathbf 3.\]</div></div>
-  <div class="prob adv" data-type="num" data-ans="3" data-tol="0.01" id="a6"><div class="ptag">JEE Advanced 2024 · Paper 2<span class="lv">Advanced 2</span></div>
+  <div class="prob adv" data-type="num" data-ans="3" data-tol="0.01" id="a6"><div class="ptag">JEE Advanced 2024, Paper 2<span class="lv">Advanced 2</span></div>
     <p>A charge is kept at the central point \(P\) of a closed cylindrical surface. The rim of each flat face subtends a half-angle \(\theta\) at \(P\), measured from the axis. When \(\theta = 30^\circ\), the electric flux through the curved surface of the cylinder is \(\Phi\). If \(\theta = 60^\circ\), the flux through the curved surface becomes \(\Phi/\sqrt n\), where the value of \(n\) is ____.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>Each flat face is a disc seen from \(P\) in a cone of half-angle \(\theta\): \(\phi_f = \dfrac{q}{2\varepsilon_0}(1-\cos\theta)\). The curved face passes the rest:
       \[\phi_c = \frac{q}{\varepsilon_0}-2\phi_f = \frac{q}{\varepsilon_0}\cos\theta .\]
       So \(\Phi = \dfrac{q}{\varepsilon_0}\cdot\dfrac{\sqrt3}{2}\), and the new flux is \(\dfrac{q}{\varepsilon_0}\cdot\dfrac12 = \dfrac{\Phi}{\sqrt3}\): \(n = \mathbf 3\).</div></div>
-  <div class="prob adv" data-type="mcq" data-ans="1" id="x2c"><div class="ptag">Practice · single correct<span class="lv">Advanced 2</span></div>
+  <div class="prob adv" data-type="mcq" data-ans="1" id="x2c"><div class="ptag">Practice, single correct<span class="lv">Advanced 2</span></div>
     <p>Every black tile of an insulating chessboard (8 × 8 tiles, overall size \(l\times l\)) carries uniform surface density \(\sigma\); white tiles are neutral. The field at a point \(l/2\) above the centre of the board is</p>
     <div class="opts row2"><button class="opt">(A) \(\sigma/6\varepsilon_0\)</button><button class="opt">(B) \(\sigma/12\varepsilon_0\)</button><button class="opt">(C) \(\sigma/24\varepsilon_0\)</button><button class="opt">(D) \(\sigma/4\varepsilon_0\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>A flat patch gives a normal component \(\sigma\,\Omega/4\pi\varepsilon_0\). Seen from \(l/2\) above the centre the whole board is one face of a cube centred there, \(\Omega = 4\pi/6\): normal field \(\sigma/6\varepsilon_0\) for a fully charged board. A 90° turn swaps black and white without changing the normal component, so the black tiles give half, \(\sigma/12\varepsilon_0\); a 180° turn maps black onto black and reverses in-plane components, so those cancel ⇒ <b>(B)</b>.</div></div>
   <p class="bridge">Next: Gauss's law. A closed surface round a charge fills the full solid angle 4π, so its flux is q/ε₀ whatever its shape. That is Gauss's law.</p>
-  <div class="next"><button class="btn" data-go="1">← Back: Area vector and electric flux</button><button class="btn pri" data-go="3">Next: Gauss's law →</button></div>
+  <div class="next"><button class="btn" data-go="1">Back: Area vector and electric flux</button><button class="btn pri" data-go="3">Next: Gauss's law</button></div>
 </section>
 
 <!-- 3 GAUSS -->
-<section class="page" id="p3"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 3</span>
-  <div class="kicker">3.3</div><h2>Gauss's law</h2>
+<section class="page" id="p3">
+  <h2>Gauss's law</h2>
   <p class="lead">Each unit of charge sends out 10 lines. Every crossing going <span style="color:#2f7d43">out</span> scores +1, going <span style="color:var(--red)">in</span> scores −1. Change the surface, move the charge out through the wall, add a second charge outside: watch the <b>net</b>.</p>
   <div class="pinned"><canvas id="lab3" width="1000" height="440" aria-label="3D surface around a charge with field lines being counted"></canvas><span class="hint">drag to turn</span></div>
   <div class="row">
@@ -420,7 +464,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     </div>
   </div>
   <div class="theory">
-    <div id="r-sphere" class="deriv"><span class="dk">Derivation · point charge at the centre of a sphere</span><figure class="dfig"><svg viewBox="0 0 300 230" role="img" aria-label="point charge inside a Gaussian sphere"><circle cx="140" cy="115" r="7" fill="#c0312b"/><text x="124" y="110" fill="#c0312b" font-size="17" text-anchor="middle" class="hw">q</text><g data-p="sphere"><circle cx="140" cy="115" r="85" stroke="#2a4fb8" stroke-width="2" stroke-dasharray="6 4" fill="rgba(42,79,184,.06)" class="gs"/><text x="60" y="40" fill="#2a4fb8" font-size="15" text-anchor="middle" class="hw">Gaussian sphere</text><line x1="140" y1="115" x2="80" y2="175" stroke="#1d2433" stroke-dasharray="3 3"/><text x="100" y="160" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">r</text></g><g data-p="elem"><path d="M210.2,67.0 l10,12" stroke="#2f7d43" stroke-width="7"/><line x1="212.464584375058" y1="70.57158554089396" x2="250.82818786773572" y2="47.050660239014306" stroke="#c0312b" stroke-width="2.2" marker-end="url(#ahr)" class=""/><line x1="206.09368109382888" y1="61.55259295843017" x2="231.7535808126095" y2="40.80242316582071" stroke="#2f7d43" stroke-width="2.2" marker-end="url(#ahg)" class=""/><text x="262" y="40" fill="#c0312b" font-size="13" text-anchor="middle" class="gk">E ∥ ΔS</text></g><g data-p="sum"><line x1="179.6575101730011" y1="39.818340754687284" x2="190.38836586687196" y2="19.47506825301444" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="114.88048415647188" y1="33.79649069290946" x2="108.08343869292898" y2="11.823776409814371" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="64.81819508502574" y1="75.34276598492085" x2="44.474883166856216" y2="64.61198501613472" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="58.79658296259106" y1="140.11981412050343" x2="36.8238936465863" y2="146.91694029428672" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="100.34304214337793" y1="190.18195058362147" x2="89.61233589982137" y2="210.52530191801316" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="165.12011239713982" y1="196.20332476663168" x2="171.9173192810718" y2="218.1759891152497" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="215.18209625125422" y1="154.65668169763" x2="235.5254870015936" y2="165.38731321581227" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><text x="150" y="226" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">same E all over: φ = E·4πr²</text></g></svg><figcaption>Gaussian sphere of radius r round q: E and ΔS are parallel everywhere.</figcaption></figure>
+    <div id="r-sphere" class="deriv"><span class="dk">Derivation, point charge at the centre of a sphere</span><figure class="dfig"><svg viewBox="0 0 300 230" role="img" aria-label="point charge inside a Gaussian sphere"><circle cx="140" cy="115" r="7" fill="#c0312b"/><text x="124" y="110" fill="#c0312b" font-size="17" text-anchor="middle" class="hw">q</text><g data-p="sphere"><circle cx="140" cy="115" r="85" stroke="#2a4fb8" stroke-width="2" stroke-dasharray="6 4" fill="rgba(42,79,184,.06)" class="gs"/><text x="60" y="40" fill="#2a4fb8" font-size="15" text-anchor="middle" class="hw">Gaussian sphere</text><line x1="140" y1="115" x2="80" y2="175" stroke="#1d2433" stroke-dasharray="3 3"/><text x="100" y="160" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">r</text></g><g data-p="elem"><path d="M210.2,67.0 l10,12" stroke="#2f7d43" stroke-width="7"/><line x1="212.464584375058" y1="70.57158554089396" x2="250.82818786773572" y2="47.050660239014306" stroke="#c0312b" stroke-width="2.2" marker-end="url(#ahr)" class=""/><line x1="206.09368109382888" y1="61.55259295843017" x2="231.7535808126095" y2="40.80242316582071" stroke="#2f7d43" stroke-width="2.2" marker-end="url(#ahg)" class=""/><text x="262" y="40" fill="#c0312b" font-size="13" text-anchor="middle" class="gk">E ∥ ΔS</text></g><g data-p="sum"><line x1="179.6575101730011" y1="39.818340754687284" x2="190.38836586687196" y2="19.47506825301444" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="114.88048415647188" y1="33.79649069290946" x2="108.08343869292898" y2="11.823776409814371" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="64.81819508502574" y1="75.34276598492085" x2="44.474883166856216" y2="64.61198501613472" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="58.79658296259106" y1="140.11981412050343" x2="36.8238936465863" y2="146.91694029428672" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="100.34304214337793" y1="190.18195058362147" x2="89.61233589982137" y2="210.52530191801316" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="165.12011239713982" y1="196.20332476663168" x2="171.9173192810718" y2="218.1759891152497" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><line x1="215.18209625125422" y1="154.65668169763" x2="235.5254870015936" y2="165.38731321581227" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/><text x="150" y="226" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">same E all over: φ = E·4πr²</text></g></svg><figcaption>Gaussian sphere of radius r round q: E and ΔS are parallel everywhere.</figcaption></figure>
       <ol>
         <li data-part="sphere">Surround \(q\) by a sphere \(S\) of radius \(r\) centred on it and divide the sphere into small elements \(\Delta\vec S\).</li>
         <li data-part="elem">By Coulomb's law the field on an element is \(\vec E = \dfrac{q}{4\pi\varepsilon_0r^2}\hat r\), and the outward normal of a sphere is along \(\hat r\), so
@@ -448,12 +492,12 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="opts row2"><button class="opt">(A) \(q_0/2\varepsilon_0\)</button><button class="opt">(B) \(q_0/4\varepsilon_0\)</button><button class="opt">(C) \(q_0/3\varepsilon_0\)</button><button class="opt">(D) \(q_0/6\varepsilon_0\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>A ring point at angle \(\theta\) (at the ring's centre) from the sphere's centre is \(2R\sin(\theta/2)\) away; it is inside when this is \(&lt;R\), i.e. \(|\theta|&lt;60^\circ\). An arc of 120°, one third of the ring, is enclosed: \(\phi = q_0/3\varepsilon_0\) ⇒ <b>(C)</b>.</div></div>
-  <div class="prob" data-type="mcq" data-ans="2" id="m2"><div class="ptag">JEE Main 2026 · 2 Apr Shift 2<span class="lv">Level 1</span></div>
+  <div class="prob" data-type="mcq" data-ans="2" id="m2"><div class="ptag">JEE Main 2026, 2 Apr Shift 2<span class="lv">Level 1</span></div>
     <p>Two point charges 8 μC and −2 μC are located at \(x = 2\) cm and \(x = 4\) cm on the \(x\)-axis. The ratio of the electric fluxes due to these charges through two spheres of radii 3 cm and 5 cm, both centred at the origin, is</p>
     <div class="opts row2"><button class="opt">(A) 4 : 1</button><button class="opt">(B) 3 : 4</button><button class="opt">(C) 4 : 3</button><button class="opt">(D) 4 : 5</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>The 3 cm sphere encloses only the 8 μC charge; the 5 cm sphere encloses both, \(8-2 = 6\) μC. Flux is \(q_{\text{enc}}/\varepsilon_0\): \(\phi_1:\phi_2 = 8:6 = 4:3\) ⇒ <b>(C)</b>.</div></div>
-  <div class="prob" data-type="mcq" data-ans="3" id="m7"><div class="ptag">JEE Main 2025 · 8 Apr Shift 2<span class="lv">Level 2</span></div>
+  <div class="prob" data-type="mcq" data-ans="3" id="m7"><div class="ptag">JEE Main 2025, 8 Apr Shift 2<span class="lv">Level 2</span></div>
     <p>An infinitely long wire has uniform linear charge density \(\lambda = 2\ \mathrm{nC\,m^{-1}}\). The net flux through a Gaussian cube of side \(\sqrt3\) cm, if the wire passes through two corners of the cube that are as far apart as possible, is \(x\ \mathrm{N\,m^2\,C^{-1}}\), where \(x\) is (neglect edge effects; \(1/4\pi\varepsilon_0 = 9\times10^9\) SI units)</p>
     <div class="opts row2"><button class="opt">(A) \(6.48\pi\)</button><button class="opt">(B) \(0.72\pi\)</button><button class="opt">(C) \(1.44\pi\)</button><button class="opt">(D) \(2.16\pi\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
@@ -468,17 +512,17 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="opts row2"><button class="opt">(A) \(q_0 = 4\pi\varepsilon_0a,\ q = -4\pi\varepsilon_0a\)</button><button class="opt">(B) \(q_0 = 4\pi\varepsilon_0a,\ q = 0\)</button><button class="opt">(C) \(q_0 = 0,\ q = 4\pi\varepsilon_0a\)</button><button class="opt">(D) \(q_0 = 4\pi\varepsilon_0ab,\ q = -4\pi\varepsilon_0ab\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>A sphere of radius \(r\) passes \(E\cdot4\pi r^2 = 4\pi a\,e^{-r/b}\), so it encloses \(q(r) = 4\pi\varepsilon_0a\,e^{-r/b}\). As \(r\to0\) only the point charge is inside: \(q_0 = 4\pi\varepsilon_0a\). As \(r\to\infty\), \(q(r)\to0\), so the spread charge is \(-4\pi\varepsilon_0a\) ⇒ <b>(A)</b>.</div></div>
-  <div class="prob adv" data-type="multi" data-ans="0,1,2" id="a1"><div class="ptag">Practice · more than one correct<span class="lv">Advanced 1</span></div>
+  <div class="prob adv" data-type="multi" data-ans="0,1,2" id="a1"><div class="ptag">Practice, more than one correct<span class="lv">Advanced 1</span></div>
     <p>Charges \(Q_1\) and \(Q_2\) lie inside and outside, respectively, of a closed surface \(S\). Let \(E\) be the field at any point on \(S\) and \(\phi\) the flux of \(E\) over \(S\).</p>
     <div class="opts"><button class="opt">(A) If \(Q_1\) changes, both \(E\) and \(\phi\) will change</button><button class="opt">(B) If \(Q_2\) changes, \(E\) will change but \(\phi\) will not change</button><button class="opt">(C) If \(Q_1 = 0\) and \(Q_2\ne0\), then \(E\ne0\) but \(\phi = 0\)</button><button class="opt">(D) If \(Q_1\ne0\) and \(Q_2 = 0\), then \(E = 0\) but \(\phi\ne0\)</button></div>
     <div class="ctl"><button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>\(E\) on \(S\) is made by both charges; \(\phi\) by \(Q_1\) alone. (A) true. (B) true. (C) true: the outside charge still makes a field on \(S\), with zero net flux. (D) false: \(Q_1\) alone makes a non-zero field on \(S\). Answer: <b>(A), (B), (C)</b>.</div></div>
-  <div class="prob adv" data-type="multi" data-ans="0,1" id="a2"><div class="ptag">JEE Advanced 2018 · Paper 2<span class="lv">Advanced 1</span></div>
+  <div class="prob adv" data-type="multi" data-ans="0,1" id="a2"><div class="ptag">JEE Advanced 2018, Paper 2<span class="lv">Advanced 1</span></div>
     <p>An infinitely long thin non-conducting wire is parallel to the \(z\)-axis and carries a uniform line charge density \(\lambda\). It pierces a thin non-conducting spherical shell of radius \(R\) so that the arc \(PQ\) (between the two piercing points) subtends an angle of 120° at the centre \(O\) of the shell. Which of the following is (are) true?</p>
     <div class="opts"><button class="opt">(A) The electric flux through the shell is \(\sqrt3R\lambda/\varepsilon_0\)</button><button class="opt">(B) The \(z\)-component of the electric field is zero at all points on the surface of the shell</button><button class="opt">(C) The electric flux through the shell is \(\sqrt2R\lambda/\varepsilon_0\)</button><button class="opt">(D) The electric field is normal to the surface of the shell at all points</button></div>
     <div class="ctl"><button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>The enclosed charge is \(\lambda\cdot PQ\), with the chord \(PQ = 2R\sin60^\circ = \sqrt3R\): (A) true, (C) false. The wire's field is radial from the wire, perpendicular to \(z\) everywhere: (B) true. Its lines spread out from the wire, not from \(O\), so they are not normal to the shell: (D) false. Answer: <b>(A), (B)</b>.</div></div>
-  <div class="prob adv" data-type="multi" data-ans="1,2,3" id="a3"><div class="ptag">JEE Advanced 2019 · Paper 1<span class="lv">Advanced 2</span></div>
+  <div class="prob adv" data-type="multi" data-ans="1,2,3" id="a3"><div class="ptag">JEE Advanced 2019, Paper 1<span class="lv">Advanced 2</span></div>
     <p>A charged shell of radius \(R\) carries a total charge \(Q\). Let \(\phi\) be the flux of the electric field through a closed cylindrical surface of height \(h\) and radius \(r\) whose centre (the point on its axis midway between its top and bottom faces) is the centre of the shell. Which of the following is (are) correct?</p>
     <div class="opts"><button class="opt">(A) If \(h&gt;2R\) and \(r = 4R/5\), then \(\phi = Q/5\varepsilon_0\)</button><button class="opt">(B) If \(h&gt;2R\) and \(r = 3R/5\), then \(\phi = Q/5\varepsilon_0\)</button><button class="opt">(C) If \(h&lt;8R/5\) and \(r = 3R/5\), then \(\phi = 0\)</button><button class="opt">(D) If \(h&gt;2R\) and \(r&gt;R\), then \(\phi = Q/\varepsilon_0\)</button></div>
     <div class="ctl"><button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
@@ -487,7 +531,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <br>(B) \(\cos\varphi = 4/5\): two caps hold \(2\cdot\tfrac1{10}Q = \tfrac15Q\). True.
       <br>(C) At radius \(3R/5\) the shell is at height \(\pm4R/5\); a cylinder with \(h/2&lt;4R/5\) lies wholly inside the shell and encloses no charge. True.
       <br>(D) The whole shell is enclosed. True. Answer: <b>(B), (C), (D)</b>.</div></div>
-  <h3 style="font:600 20px 'Source Serif 4';margin:22px 0 4px">See it with real numbers</h3>
+  <h3 style="font:600 20px 'Source Serif 4';margin:22px 0 4px">See it with numbers</h3>
   <p class="lead">A 1 nC charge inside a sphere cut into 288 tiles. The meter adds \(E\,\Delta S\cos\theta\) tile by tile. Change r, q, or push the charge off-centre: the sum stays \(q/\varepsilon_0 = 113\ \mathrm{N\,m^2/C}\) per nC, though each tile's share changes.</p>
   <div class="pinned"><canvas id="meter" width="1000" height="430" aria-label="sphere cut into tiles, flux summed tile by tile"></canvas><span class="hint">drag to turn</span></div>
   <div class="row"><div class="col">
@@ -502,12 +546,12 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="sol hide">Only enclosed charge counts: \(\phi = 2q/\varepsilon_0\). The \(+3q\) changes \(\vec E\) at every point of the surface, but every line of it that enters also leaves. In the animation: charge +2 at x = 0 with the +3 switched on still gives net 20.</div>
   </div>
   <p class="bridge">Next: Cube tricks. Gauss's law gives the total flux; symmetry then splits it among the faces of a cube, with no integral.</p>
-  <div class="next"><button class="btn" data-go="2">← Back: Solid angle</button><button class="btn pri" data-go="4">Next: Cube tricks →</button></div>
+  <div class="next"><button class="btn" data-go="2">Back: Solid angle</button><button class="btn pri" data-go="4">Next: Cube tricks</button></div>
 </section>
 
 <!-- 4 CUBE TRICKS -->
-<section class="page" id="p4"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 4</span>
-  <div class="kicker">3.2–3.3 · Symmetry</div><h2>Complete the solid: charges on cubes</h2>
+<section class="page" id="p4">
+  <h2>Complete the solid: charges on cubes</h2>
   <p class="lead">A charge at corner O of a cube: most of its lines miss the cube. Build seven more cubes around it and O becomes the centre of one big cube.</p>
   <div class="row"><div class="col" style="flex:1.4 1 420px"><div class="pinned"><canvas id="cornerCv" width="700" height="440" aria-label="eight cubes around a corner charge"></canvas><span class="hint">drag to turn</span></div>
       <button class="btn pri" id="buildCubes">▶ Add the 7 cubes that complete the solid</button></div>
@@ -523,9 +567,9 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <tr><td>Middle of an edge</td><td>4</td><td>\(q/4\varepsilon_0\)</td><td>the 2 faces through the edge 0; the other four are not all alike</td></tr>
       <tr><td>Corner</td><td>8</td><td>\(q/8\varepsilon_0\)</td><td>3 faces at the corner 0; 3 far faces \(q/24\varepsilon_0\) each</td></tr>
     </table></div>
-    <div class="deriv"><span class="dk">Why q/6ε₀ per face · no integration needed</span><figure class="dfig"><svg viewBox="0 0 340 215" role="img" aria-label="cube with charge at centre, and at a corner"><path d="M40,70 L140,70 L140,170 L40,170 Z M40,70 L80,40 L180,40 L140,70 M180,40 L180,140 L140,170" fill="rgba(42,79,184,.07)" stroke="#2a4fb8" stroke-width="1.6"/><path d="M40,170 L80,140 L180,140 M80,140 L80,40" fill="none" stroke="#2a4fb8" stroke-dasharray="3 3"/><circle cx="110" cy="105" r="6" fill="#c0312b"/><g data-p="all"><text x="110" y="205" fill="#c0312b" font-size="13" text-anchor="middle" class="gk">whole cube: q/ε₀</text></g><g data-p="six"><line x1="110" y1="105" x2="158" y2="105" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="62" y2="105" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="110" y2="60" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="110" y2="150" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="88" y2="127" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="132" y2="83" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><text x="110" y="22" fill="#2a4fb8" font-size="12" text-anchor="middle" class="gk">6 alike faces → q/6ε₀ each</text></g><g data-p="corner"><path d="M240,50 L320,50 L320,130 L240,130 Z" fill="rgba(192,49,43,.25)" stroke="#c0312b"/><path d="M280,80 L320,50 L320,130 L280,160 Z" fill="rgba(192,49,43,.25)" stroke="#c0312b"/><path d="M200,80 L240,50 L320,50 L280,80 Z" fill="rgba(192,49,43,.25)" stroke="#c0312b"/><path d="M200,80 L280,80 L280,160 L200,160 Z" fill="none" stroke="#1d2433"/><circle cx="200" cy="160" r="6" fill="#c0312b"/><text x="268" y="190" fill="#c0312b" font-size="14" text-anchor="middle" class="hw">corner: 3 far faces</text><text x="268" y="207" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">q/24ε₀ each</text></g></svg><figcaption>Left: charge at the centre. Right: charge at a corner; the shaded faces are the far ones.</figcaption></figure><ol><li data-part="all">Gauss's law: the whole closed cube passes \(q/\varepsilon_0\), whatever its size.</li><li data-part="six">The six faces are identical and sit alike around \(q\), so they share it equally: \(q/6\varepsilon_0\) each.</li><li data-part="corner">Charge at a corner: 8 cubes fill the space round it, so one cube gets \(q/8\varepsilon_0\). The 3 faces touching the corner contain the field lines (\(\vec E\) lies in them): flux 0. The 3 far faces are alike: \(q/24\varepsilon_0\) each.</li></ol></div>
-    <details class="opt"><summary>Optional, for the curious · not needed for JEE: check \(q/6\varepsilon_0\) by direct integration</summary>
-    <div class="deriv"><span class="dk">Check by integration · charge at the centre</span><figure class="dfig"><svg viewBox="0 0 320 220" role="img" aria-label="square face of a cube with charge at the centre"><circle cx="60" cy="130" r="6" fill="#c0312b"/><text x="50" y="150" fill="#c0312b" font-size="17" text-anchor="middle" class="hw">Q</text><g data-p="face"><path d="M170,40 L250,20 L250,180 L170,200 Z" fill="rgba(42,79,184,.10)" stroke="#2a4fb8" stroke-width="2"/><text x="278" y="30" fill="#2a4fb8" font-size="14" text-anchor="middle" class="hw">face x = l</text><text x="268" y="110" fill="#2a4fb8" font-size="15" text-anchor="middle" class="hw">2l</text></g><line x1="60" y1="130" x2="210" y2="110" stroke="#1d2433" stroke-dasharray="4 3"/><text x="135" y="112" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">l</text><g data-p="strip"><path d="M170,92 L250,72 L250,82 L170,102 Z" fill="rgba(192,49,43,.35)"/><text x="290" y="82" fill="#c0312b" font-size="14" text-anchor="middle" class="hw">strip dz</text><line x1="60" y1="130" x2="206" y2="90" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/></g><text x="160" y="216" fill="#2a4fb8" font-size="13" text-anchor="middle" class="gk">6 faces × Q/6ε₀ = Q/ε₀</text></svg><figcaption>One face (x = l, side 2l) cut into strips dz.</figcaption></figure>
+    <div class="deriv"><span class="dk">Why q/6ε₀ per face, no integration needed</span><figure class="dfig"><svg viewBox="0 0 340 215" role="img" aria-label="cube with charge at centre, and at a corner"><path d="M40,70 L140,70 L140,170 L40,170 Z M40,70 L80,40 L180,40 L140,70 M180,40 L180,140 L140,170" fill="rgba(42,79,184,.07)" stroke="#2a4fb8" stroke-width="1.6"/><path d="M40,170 L80,140 L180,140 M80,140 L80,40" fill="none" stroke="#2a4fb8" stroke-dasharray="3 3"/><circle cx="110" cy="105" r="6" fill="#c0312b"/><g data-p="all"><text x="110" y="205" fill="#c0312b" font-size="13" text-anchor="middle" class="gk">whole cube: q/ε₀</text></g><g data-p="six"><line x1="110" y1="105" x2="158" y2="105" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="62" y2="105" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="110" y2="60" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="110" y2="150" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="88" y2="127" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="110" y1="105" x2="132" y2="83" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><text x="110" y="22" fill="#2a4fb8" font-size="12" text-anchor="middle" class="gk">6 alike faces → q/6ε₀ each</text></g><g data-p="corner"><path d="M240,50 L320,50 L320,130 L240,130 Z" fill="rgba(192,49,43,.25)" stroke="#c0312b"/><path d="M280,80 L320,50 L320,130 L280,160 Z" fill="rgba(192,49,43,.25)" stroke="#c0312b"/><path d="M200,80 L240,50 L320,50 L280,80 Z" fill="rgba(192,49,43,.25)" stroke="#c0312b"/><path d="M200,80 L280,80 L280,160 L200,160 Z" fill="none" stroke="#1d2433"/><circle cx="200" cy="160" r="6" fill="#c0312b"/><text x="268" y="190" fill="#c0312b" font-size="14" text-anchor="middle" class="hw">corner: 3 far faces</text><text x="268" y="207" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">q/24ε₀ each</text></g></svg><figcaption>Left: charge at the centre. Right: charge at a corner; the shaded faces are the far ones.</figcaption></figure><ol><li data-part="all">Gauss's law: the whole closed cube passes \(q/\varepsilon_0\), whatever its size.</li><li data-part="six">The six faces are identical and sit alike around \(q\), so they share it equally: \(q/6\varepsilon_0\) each.</li><li data-part="corner">Charge at a corner: 8 cubes fill the space round it, so one cube gets \(q/8\varepsilon_0\). The 3 faces touching the corner contain the field lines (\(\vec E\) lies in them): flux 0. The 3 far faces are alike: \(q/24\varepsilon_0\) each.</li></ol></div>
+    <details class="opt"><summary>Optional, for the curious, not needed for JEE: check \(q/6\varepsilon_0\) by direct integration</summary>
+    <div class="deriv"><span class="dk">Check by integration, charge at the centre</span><figure class="dfig"><svg viewBox="0 0 320 220" role="img" aria-label="square face of a cube with charge at the centre"><circle cx="60" cy="130" r="6" fill="#c0312b"/><text x="50" y="150" fill="#c0312b" font-size="17" text-anchor="middle" class="hw">Q</text><g data-p="face"><path d="M170,40 L250,20 L250,180 L170,200 Z" fill="rgba(42,79,184,.10)" stroke="#2a4fb8" stroke-width="2"/><text x="278" y="30" fill="#2a4fb8" font-size="14" text-anchor="middle" class="hw">face x = l</text><text x="268" y="110" fill="#2a4fb8" font-size="15" text-anchor="middle" class="hw">2l</text></g><line x1="60" y1="130" x2="210" y2="110" stroke="#1d2433" stroke-dasharray="4 3"/><text x="135" y="112" fill="#1d2433" font-size="16" text-anchor="middle" class="hw">l</text><g data-p="strip"><path d="M170,92 L250,72 L250,82 L170,102 Z" fill="rgba(192,49,43,.35)"/><text x="290" y="82" fill="#c0312b" font-size="14" text-anchor="middle" class="hw">strip dz</text><line x1="60" y1="130" x2="206" y2="90" stroke="#c0312b" stroke-width="1.4" marker-end="url(#ahr)" class=""/></g><text x="160" y="216" fill="#2a4fb8" font-size="13" text-anchor="middle" class="gk">6 faces × Q/6ε₀ = Q/ε₀</text></svg><figcaption>One face (x = l, side 2l) cut into strips dz.</figcaption></figure>
       Put a square of edge \(2l\) in the plane \(x = l\) with \(Q\) at the origin. On the square \(\vec E\cdot d\vec S = \dfrac{Q}{4\pi\varepsilon_0}\dfrac{l\,dy\,dz}{(l^2+y^2+z^2)^{3/2}}\). Using \(\displaystyle\int\frac{dy}{(y^2+c^2)^{3/2}} = \frac{y}{c^2\sqrt{y^2+c^2}}\) with \(c^2 = l^2+z^2\), and then
       \(\displaystyle\int_{-l}^{l}\frac{2l\,dz}{(l^2+z^2)\sqrt{2l^2+z^2}} = \frac{2}{l}\Big[\tan^{-1}\frac{z}{\sqrt{2l^2+z^2}}\Big]_{-l}^{l} = \frac{2}{l}\cdot\frac{\pi}{3},\)
       \[\phi = \frac{Ql}{4\pi\varepsilon_0}\cdot\frac{2\pi}{3l} = \frac{Q}{6\varepsilon_0}, \qquad 6\times\frac{Q}{6\varepsilon_0} = \frac{Q}{\varepsilon_0}.\]
@@ -541,32 +585,32 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="opts row2"><button class="opt">(A) \(Q/4\varepsilon_0\)</button><button class="opt">(B) \(Q/3\varepsilon_0\)</button><button class="opt">(C) \(Q/12\varepsilon_0\)</button><button class="opt">(D) \(Q/6\varepsilon_0\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>The charge lies on a face, so half its flux, \(Q/2\varepsilon_0\), goes into the pyramid's side and none crosses its own face. The other three faces are placed alike about the axis through \(Q\): each gets \(\tfrac13\cdot\dfrac{Q}{2\varepsilon_0} = \dfrac{Q}{6\varepsilon_0}\) ⇒ <b>(D)</b>.</div></div>
-  <div class="prob" data-type="num" data-ans="226" data-tol="1" id="m3"><div class="ptag">JEE Main 2021 · 24 Feb Shift 2<span class="lv">Level 1</span></div>
+  <div class="prob" data-type="num" data-ans="226" data-tol="1" id="m3"><div class="ptag">JEE Main 2021, 24 Feb Shift 2<span class="lv">Level 1</span></div>
     <p>A point charge of +12 μC is at a distance 6 cm vertically above the centre of a square of side 12 cm. The magnitude of the electric flux through the square will be ____ × 10³ N m² C⁻¹.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>The square is one face of a cube of side 12 cm with the charge at its centre (6 cm from every face). The six faces are alike, so each passes a sixth of \(q/\varepsilon_0\):
       \[\phi = \frac{q}{6\varepsilon_0} = \frac{12\times10^{-6}}{6(8.85\times10^{-12})} = 2.26\times10^5\ \mathrm{N\,m^2\,C^{-1}} = \mathbf{226}\times10^3.\]</div></div>
-  <div class="prob" data-type="mcq" data-ans="3" id="m4"><div class="ptag">JEE Main 2023 · 29 Jan Shift 1<span class="lv">Level 1</span></div>
+  <div class="prob" data-type="mcq" data-ans="3" id="m4"><div class="ptag">JEE Main 2023, 29 Jan Shift 1<span class="lv">Level 1</span></div>
     <p>In a cuboid of dimensions \(2L\times2L\times L\), a charge \(q\) is placed at the centre of the surface \(S\), of area \(4L^2\). The flux through the surface opposite to \(S\) is</p>
     <div class="opts row2"><button class="opt">(A) \(q/2\varepsilon_0\)</button><button class="opt">(B) \(q/3\varepsilon_0\)</button><button class="opt">(C) \(q/12\varepsilon_0\)</button><button class="opt">(D) \(q/6\varepsilon_0\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>Place an identical cuboid on the other side of \(S\). Together they make a cube of side \(2L\) with \(q\) at its centre, and the face opposite \(S\) is one of that cube's six faces: \(\phi = q/6\varepsilon_0\) ⇒ <b>(D)</b>.</div></div>
-  <div class="prob" data-type="mcq" data-ans="1" id="m5"><div class="ptag">JEE Main 2025 · 22 Jan Shift 1<span class="lv">Level 1</span></div>
+  <div class="prob" data-type="mcq" data-ans="1" id="m5"><div class="ptag">JEE Main 2025, 22 Jan Shift 1<span class="lv">Level 1</span></div>
     <p>A line charge of length \(a/2\) is kept at the centre of the edge \(BC\) of a cube \(ABCDEFGH\) of edge length \(a\), along the edge. If the line charge density is \(\lambda\), the total electric flux through all the faces of the cube is</p>
     <div class="opts row2"><button class="opt">(A) \(\lambda a/2\varepsilon_0\)</button><button class="opt">(B) \(\lambda a/8\varepsilon_0\)</button><button class="opt">(C) \(\lambda a/4\varepsilon_0\)</button><button class="opt">(D) \(\lambda a/16\varepsilon_0\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>A charge lying on an edge is surrounded by four cubes that meet along that edge; by symmetry each receives a quarter of \(q/\varepsilon_0\), with \(q = \lambda a/2\): \(\phi = \dfrac14\cdot\dfrac{\lambda a}{2\varepsilon_0} = \dfrac{\lambda a}{8\varepsilon_0}\) ⇒ <b>(B)</b>.</div></div>
-  <div class="prob" data-type="mcq" data-ans="1" id="m6"><div class="ptag">JEE Main 2026 · 23 Jan Shift 1<span class="lv">Level 2</span></div>
+  <div class="prob" data-type="mcq" data-ans="1" id="m6"><div class="ptag">JEE Main 2026, 23 Jan Shift 1<span class="lv">Level 2</span></div>
     <p>Two point charges \(2q\) and \(q\) are placed at the vertex \(A\) of a cube and at the centre of the face \(CDEF\) of the cube (a face that does not contain \(A\)). The electric flux passing through the cube is</p>
     <div class="opts row2"><button class="opt">(A) \(3q/2\varepsilon_0\)</button><button class="opt">(B) \(3q/4\varepsilon_0\)</button><button class="opt">(C) \(q/\varepsilon_0\)</button><button class="opt">(D) \(3q/\varepsilon_0\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>A charge at a vertex is surrounded by 8 such cubes, so this cube receives \(\tfrac18\) of its flux; a charge at the centre of a face is shared by 2 cubes:
       \[\phi = \frac18\cdot\frac{2q}{\varepsilon_0}+\frac12\cdot\frac{q}{\varepsilon_0} = \frac{q}{4\varepsilon_0}+\frac{q}{2\varepsilon_0} = \frac{3q}{4\varepsilon_0}\ \Rightarrow\ \textbf{(B)}.\]</div></div>
-  <div class="prob" data-type="num" data-ans="48" data-tol="0.01" id="x4b"><div class="ptag">JEE Main 2025 · 24 Jan Shift 1<span class="lv">Level 2</span></div>
+  <div class="prob" data-type="num" data-ans="48" data-tol="0.01" id="x4b"><div class="ptag">JEE Main 2025, 24 Jan Shift 1<span class="lv">Level 2</span></div>
     <p>A square loop of side \(a = 1\) m is held normally in front of a point charge \(q = 1\) C, at distance \(a/2\) from its centre. The two diagonals and two mid-lines cut the square into 8 congruent triangles; the shaded region is the whole lower half (4 triangles) plus one triangle of the upper half. Its flux is \(\dfrac1p\cdot\dfrac{5}{\varepsilon_0}\ \mathrm{N\,m^2\,C^{-1}}\). Find \(p\).</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>The square is a face of the cube of side \(a\) centred on \(q\), so it passes \(q/6\varepsilon_0\); each of the 8 congruent triangles passes \(q/48\varepsilon_0\). Five of them: \(\phi = \dfrac{5}{48}\cdot\dfrac{1}{\varepsilon_0}\), \(p = \mathbf{48}\).</div></div>
-  <div class="prob adv" data-type="mcq" data-ans="3" id="a11"><div class="ptag">Practice · single correct<span class="lv">Advanced 3</span></div>
+  <div class="prob adv" data-type="mcq" data-ans="3" id="a11"><div class="ptag">Practice, single correct<span class="lv">Advanced 3</span></div>
     <p>A half-cylinder of radius \(R\) and length \(L\gg R\) is formed by cutting a cylindrical pipe of insulating material along a plane containing its axis. Its rectangular base is closed by a dielectric plate of length \(L\) and width \(2R\). A charge \(Q\) on the half-cylinder and a charge \(q\) on the plate are uniformly spread. The electrostatic force between the plate and the half-cylinder is closest to</p>
     <div class="opts row2"><button class="opt">(A) \(\dfrac{qQ}{2\varepsilon_0RL}\)</button><button class="opt">(B) \(\dfrac{qQ}{2\pi\varepsilon_0RL}\)</button><button class="opt">(C) \(\dfrac{qQ}{4\varepsilon_0RL}\)</button><button class="opt">(D) \(\dfrac{qQ}{8\varepsilon_0RL}\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
@@ -589,13 +633,13 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="sol hide">Eight cubes surround the corner, so this cube gets \(q/8\varepsilon_0\). The three faces at the corner pass nothing (\(\vec E\) lies in them), so the three far faces share it: \(q/24\varepsilon_0\) each. Press the build button: the readout at the bottom checks it numerically.</div>
   </div>
   <p class="bridge">Next: Fields from Gauss's law. When symmetry fixes the direction of E, the flux equation gives E itself: wire, sheet, shell, sphere.</p>
-  <div class="next"><button class="btn" data-go="3">← Back: Gauss's law</button><button class="btn pri" data-go="5">Next: Fields from Gauss's law →</button></div>
+  <div class="next"><button class="btn" data-go="3">Back: Gauss's law</button><button class="btn pri" data-go="5">Next: Fields from Gauss's law</button></div>
 </section>
 
 <!-- 5 FIELDS FROM GAUSS -->
-<section class="page" id="p5"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 5</span>
-  <div class="kicker">3.4</div><h2>Fields from Gauss's law</h2>
-  <p class="lead">Gauss's law gives a flux. It gives \(E\) only when symmetry lets \(E\) come out of the integral. Each card below has its own figure: point at a step of the derivation (or press ▶ Show each step on the figure) to see the part of the figure it uses.</p>
+<section class="page" id="p5">
+  <h2>Fields from Gauss's law</h2>
+  <p class="lead">Gauss's law gives a flux. It gives \(E\) only when symmetry lets \(E\) come out of the integral. Each case below has its own figure: point at a step of the derivation (or press Show each step on the figure) to see the part of the figure it uses.</p>
   <div class="theory">
     <h3>The recipe</h3>
     <p>(a) From the symmetry of the charge decide the direction of \(\vec E\) and the variables it can depend on. (b) Choose a Gaussian surface on whose parts \(\vec E\) is either normal and constant in size, or tangential. (c) Find \(q_{\text{enc}}\). (d) Solve \(\oint\vec E\cdot d\vec S = q_{\text{enc}}/\varepsilon_0\). Spherical symmetry takes a concentric sphere; a line or cylinder a coaxial cylinder; a plane a "pill box" straddling it.</p>
@@ -653,7 +697,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <p data-part="out" class="remark">Outside, the slab is a sheet with \(\sigma = \rho d\). Compare a long solid cylinder: at the same distance \(x\) from the centre, \(E_{\text{slab}}/E_{\text{cyl}} = (\rho x/\varepsilon_0)/(\rho x/2\varepsilon_0) = 2\).</p>
     </div>
   </div>
-  <figure class="photo" style="max-width:520px"><img src="img/vdg_kolkata.jpg" alt="Van de Graaff generator at Science City, Kolkata" loading="lazy"><figcaption>A Van de Graaff generator at Science City, Kolkata. Its dome is a charged spherical shell: outside, it acts like a point charge at the centre; inside, E = 0.</figcaption><span class="cr">Photo: Biswarup Ganguly · CC BY 3.0 · Wikimedia Commons</span></figure><div class="why"><b class="wk">Why does this happen?</b><p>The dome is a metal sphere, so its charge sits on the outer surface as a thin shell. Outside, a Gaussian sphere encloses all of it: \(E = kQ/r^2\), as if the charge were at the centre. Inside, a Gaussian sphere encloses nothing: \(E = 0\). That is why the belt can keep adding charge from inside the dome.</p><div class="rl"><a class="recall" href="#p5" data-page="5" data-to="r-shell">↩ Recall: field of a thin spherical shell (page 5)</a> <a class="recall" href="#p7" data-page="7" data-to="r-cond">↩ Recall: charge sits on a conductor's surface (page 7)</a></div></div>
+  <figure class="photo" style="max-width:520px"><img src="img/vdg_kolkata.jpg" alt="Van de Graaff generator at Science City, Kolkata" loading="lazy"><figcaption>A Van de Graaff generator at Science City, Kolkata. Its dome is a charged spherical shell: outside, it acts like a point charge at the centre; inside, E = 0.</figcaption><span class="cr">Photo: Biswarup Ganguly, CC BY 3.0, Wikimedia Commons</span></figure><div class="why"><b class="wk">Why does this happen?</b><p>The dome is a metal sphere, so its charge sits on the outer surface as a thin shell. Outside, a Gaussian sphere encloses all of it: \(E = kQ/r^2\), as if the charge were at the centre. Inside, a Gaussian sphere encloses nothing: \(E = 0\). That is why the belt can keep adding charge from inside the dome.</p><div class="rl"><a class="recall" href="#p5" data-page="5" data-to="r-shell">↩ Recall: field of a thin spherical shell (page 5)</a> <a class="recall" href="#p7" data-page="7" data-to="r-cond">↩ Recall: charge sits on a conductor's surface (page 7)</a></div></div>
   <div class="prob qk" data-type="mcq" data-ans="0" id="c5"><div class="ptag">Quick check</div>
     <p>Inside a uniformly charged solid sphere, the field at \(r = R/2\) is what fraction of the field at the surface?</p>
     <div class="opts row2"><button class="opt">\(\tfrac12\)</button><button class="opt">\(\tfrac14\)</button><button class="opt">\(4\)</button><button class="opt">\(\tfrac18\)</button></div>
@@ -663,12 +707,12 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 
   <h3 style="font:600 20px 'Source Serif 4';margin:26px 0 4px">Problems on fields from Gauss</h3>
   <p class="small">Problems from easiest to hardest; JEE Advanced ones have a red edge.</p>
-  <div class="prob" data-type="mcq" data-ans="0" id="x5a"><div class="ptag">JEE Main 2025 · 2 Apr Shift 1<span class="lv">Level 1</span></div>
+  <div class="prob" data-type="mcq" data-ans="0" id="x5a"><div class="ptag">JEE Main 2025, 2 Apr Shift 1<span class="lv">Level 1</span></div>
     <p>A small bob of mass 100 mg and charge +10 μC hangs on an insulating string of length 1 m near an infinitely long non-conducting sheet of density \(\sigma\). At equilibrium the string makes 45° with the sheet. \(\sigma\) is (\(\varepsilon_0 = 8.85\times10^{-12}\), \(g = 10\ \mathrm{m\,s^{-2}}\))</p>
     <div class="opts row2"><button class="opt">(A) 1.77 nC m⁻²</button><button class="opt">(B) 0.885 nC m⁻²</button><button class="opt">(C) 885 nC m⁻²</button><button class="opt">(D) 17.7 nC m⁻²</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>The sheet's field \(\sigma/2\varepsilon_0\) is horizontal and uniform: \(\tan45^\circ = \dfrac{q\sigma/2\varepsilon_0}{mg}\), so \(\sigma = \dfrac{2\varepsilon_0mg}{q} = \dfrac{2(8.85\times10^{-12})(10^{-4})(10)}{10^{-5}} = 1.77\times10^{-9}\ \mathrm{C\,m^{-2}}\). The string length is not needed ⇒ <b>(A)</b>.</div></div>
-  <div class="prob" data-type="mcq" data-ans="3" id="x5b"><div class="ptag">JEE Main 2024 · 30 Jan Shift 2<span class="lv">Level 1</span></div>
+  <div class="prob" data-type="mcq" data-ans="3" id="x5b"><div class="ptag">JEE Main 2024, 30 Jan Shift 2<span class="lv">Level 1</span></div>
     <p>A particle of charge \(-q\) and mass \(m\) moves in a circle of radius \(r\) around an infinitely long line charge \(+\lambda\). Its period is (\(k = 1/4\pi\varepsilon_0\))</p>
     <div class="opts row2"><button class="opt">(A) \(T^2 = \dfrac{4\pi^2m}{2k\lambda q}r^3\)</button><button class="opt">(B) \(T = \dfrac{1}{2\pi r}\sqrt{\dfrac{m}{2k\lambda q}}\)</button><button class="opt">(C) \(T = \dfrac{1}{2\pi}\sqrt{\dfrac{2k\lambda q}{m}}\)</button><button class="opt">(D) \(T = 2\pi r\sqrt{\dfrac{m}{2k\lambda q}}\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
@@ -677,24 +721,24 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <p>A large non-conducting slab of thickness \(d\) has uniform density \(\rho\). The field inside at distance \(x\) from its central plane is \(E_1\). The slab is rolled into a long solid cylinder; the field inside at distance \(x\) from its axis is \(E_2\). Find \(E_1/E_2\).</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>Slab: a box from the mid-plane to \(x\), \(E_1A = \rho Ax/\varepsilon_0\), \(E_1 = \rho x/\varepsilon_0\). Cylinder: \(E_2\,2\pi xL = \rho\pi x^2L/\varepsilon_0\), \(E_2 = \rho x/2\varepsilon_0\). \(E_1/E_2 = \mathbf 2\).</div></div>
-  <div class="prob" data-type="mcq" data-ans="2" id="m9"><div class="ptag">JEE Main 2023 · 1 Feb Shift 1<span class="lv">Level 2</span></div>
+  <div class="prob" data-type="mcq" data-ans="2" id="m9"><div class="ptag">JEE Main 2023, 1 Feb Shift 1<span class="lv">Level 2</span></div>
     <p>Two infinite thin plane sheets, parallel to each other, each carry the same uniform surface charge density \(+\sigma\). Region I is to the left of both, II between them, III to the right; \(\hat n\) is the unit normal pointing from region I towards region III. The fields \(\vec E_I, \vec E_{II}, \vec E_{III}\) are</p>
     <div class="opts"><button class="opt">(A) \(0,\ \ \dfrac{\sigma}{\varepsilon_0}\hat n,\ \ 0\)</button><button class="opt">(B) \(\dfrac{\sigma}{2\varepsilon_0}\hat n,\ \ 0,\ \ \dfrac{\sigma}{2\varepsilon_0}\hat n\)</button><button class="opt">(C) \(-\dfrac{\sigma}{\varepsilon_0}\hat n,\ \ 0,\ \ \dfrac{\sigma}{\varepsilon_0}\hat n\)</button><button class="opt">(D) \(\dfrac{2\sigma}{\varepsilon_0}\hat n,\ \ 0,\ \ \dfrac{2\sigma}{\varepsilon_0}\hat n\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>Both sheets are positive, so each gives \(\sigma/2\varepsilon_0\) pointing away from itself. In region I both point along \(-\hat n\); in III both along \(+\hat n\); between the sheets they oppose:
       \(\vec E_I = -\dfrac{\sigma}{\varepsilon_0}\hat n,\ \vec E_{II} = 0,\ \vec E_{III} = \dfrac{\sigma}{\varepsilon_0}\hat n\) ⇒ <b>(C)</b>. (A) is the pattern of \(+\sigma, -\sigma\); (B) counts one sheet only; (D) doubles each sheet.</div></div>
-  <div class="prob" data-type="num" data-ans="2" data-tol="0.01" id="m10"><div class="ptag">JEE Main 2024 · 6 Apr Shift 1<span class="lv">Level 2</span></div>
+  <div class="prob" data-type="num" data-ans="2" data-tol="0.01" id="m10"><div class="ptag">JEE Main 2024, 6 Apr Shift 1<span class="lv">Level 2</span></div>
     <p>Three infinitely large charged thin sheets are placed parallel, with surface densities \(-\sigma\) at \(x = -a\), \(-2\sigma\) at \(x = a\) and \(+\sigma\) at \(x = 3a\). The magnitude of the electric field at a point \(P\) between \(x = a\) and \(x = 3a\) is \(x\sigma/\varepsilon_0\). The value of \(x\) is ____.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>At \(P\) the two negative sheets lie to the left and pull the field towards themselves (\(-\hat i\)); the positive sheet lies to the right and pushes it away (\(-\hat i\) again):
       \[\vec E_P = -\left(\frac{\sigma}{2\varepsilon_0}+\frac{2\sigma}{2\varepsilon_0}+\frac{\sigma}{2\varepsilon_0}\right)\hat i = -\frac{2\sigma}{\varepsilon_0}\hat i\ \Rightarrow\ x = \mathbf 2.\]</div></div>
-  <div class="prob" data-type="num" data-ans="6" data-tol="0.01" id="m11"><div class="ptag">JEE Main 2023 · 13 Apr Shift 1<span class="lv">Level 2</span></div>
+  <div class="prob" data-type="num" data-ans="6" data-tol="0.01" id="m11"><div class="ptag">JEE Main 2023, 13 Apr Shift 1<span class="lv">Level 2</span></div>
     <p>A thin infinite sheet of charge and an infinite line charge, of densities \(+\sigma\) and \(+\lambda\), are placed parallel to each other 5 m apart. Points \(P\) and \(Q\) are at perpendicular distances \(\tfrac3\pi\) m and \(\tfrac4\pi\) m from the line charge, towards the sheet. \(E_P\) and \(E_Q\) are the magnitudes of the resultant fields at \(P\) and \(Q\). If \(E_P/E_Q = 4/a\) for \(2|\sigma| = |\lambda|\), the value of \(a\) is ____.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>Between them the line's field \(\dfrac{\lambda}{2\pi\varepsilon_0r}\) points towards the sheet and the sheet's field \(\dfrac{\sigma}{2\varepsilon_0}\) towards the line. With \(\lambda = 2\sigma\) the line gives \(\dfrac{\sigma}{\pi\varepsilon_0r}\): \(\dfrac{\sigma}{3\varepsilon_0}\) at \(P\) and \(\dfrac{\sigma}{4\varepsilon_0}\) at \(Q\). So
       \[E_P = \frac{\sigma}{2\varepsilon_0}-\frac{\sigma}{3\varepsilon_0} = \frac{\sigma}{6\varepsilon_0},\qquad E_Q = \frac{\sigma}{2\varepsilon_0}-\frac{\sigma}{4\varepsilon_0} = \frac{\sigma}{4\varepsilon_0},\]
       \(E_P/E_Q = 2/3 = 4/a\), so \(a = \mathbf 6\).</div></div>
-  <div class="prob" data-type="num" data-ans="8" data-tol="0.01" id="m12"><div class="ptag">JEE Main 2024 · 29 Jan Shift 1<span class="lv">Level 2</span></div>
+  <div class="prob" data-type="num" data-ans="8" data-tol="0.01" id="m12"><div class="ptag">JEE Main 2024, 29 Jan Shift 1<span class="lv">Level 2</span></div>
     <p>An electron moves under the influence of the electric field of a uniformly charged infinite plane sheet \(S\) of surface charge density \(+\sigma\). At \(t = 0\) the electron is at a distance of 1 m from \(S\) and has a speed of 1 m s⁻¹. The maximum value of \(\sigma\) if the electron strikes \(S\) at \(t = 1\) s is \(\alpha\left[\dfrac{m\varepsilon_0}{e}\right]\) C m⁻². The value of \(\alpha\) is ____.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>The sheet's field \(\sigma/2\varepsilon_0\) is uniform, so the electron has constant acceleration \(a = \dfrac{e\sigma}{2\varepsilon_0m}\) towards \(S\). The larger the initial velocity away from \(S\), the larger the acceleration needed to bring it back in 1 s; so take \(u = 1\ \mathrm{m\,s^{-1}}\) directly away. Taking "away from \(S\)" as positive, the displacement is \(-1\) m:
@@ -704,7 +748,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="opts row2"><button class="opt">(A) \(\dfrac{3q^2}{A\varepsilon_0}\)</button><button class="opt">(B) \(\dfrac{q^2}{A\varepsilon_0}\)</button><button class="opt">(C) \(\dfrac{q^2}{2A\varepsilon_0}\)</button><button class="opt">(D) \(\dfrac{2q^2}{A\varepsilon_0}\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>Treat each plate as a sheet. The \(+3q\) plate's field at the other is \(\dfrac{3q}{2A\varepsilon_0}\), so the pull is \(F = 2q\cdot\dfrac{3q}{2A\varepsilon_0} = \dfrac{3q^2}{A\varepsilon_0}\) (a plate's own field exerts no force on it). It acts at the centroid, the mean of the corners, so the three rods share it equally: \(\dfrac{q^2}{A\varepsilon_0}\) each ⇒ <b>(B)</b>.</div></div>
-  <div class="prob adv" data-type="multi" data-ans="1,3" id="a8"><div class="ptag">JEE Advanced 2013 · Paper 1<span class="lv">Advanced 3</span></div>
+  <div class="prob adv" data-type="multi" data-ans="1,3" id="a8"><div class="ptag">JEE Advanced 2013, Paper 1<span class="lv">Advanced 3</span></div>
     <p>Two non-conducting solid spheres of radii \(R\) and \(2R\), having uniform volume charge densities \(\rho_1\) and \(\rho_2\) respectively, touch each other. The net electric field at a distance \(2R\) from the centre of the smaller sphere, along the line joining the centres of the spheres, is zero. The ratio \(\rho_1/\rho_2\) can be</p>
     <div class="opts row2"><button class="opt">(A) \(-4\)</button><button class="opt">(B) \(-\dfrac{32}{25}\)</button><button class="opt">(C) \(\dfrac{32}{25}\)</button><button class="opt">(D) \(4\)</button></div>
     <div class="ctl"><button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
@@ -713,12 +757,12 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <br><b>On the far side of the small sphere</b>, \(2R\) from its centre and \(5R\) from the large centre: both fields point along the same line in the same sense for like signs, so they cancel only for unlike signs: \(\rho_1R^3/(2R)^2 = -\rho_2(2R)^3/(5R)^2\), \(\rho_1/\rho_2 = -32/25\).
       <br>(A) and (C) have the right sizes but the wrong signs. Answer: <b>(B), (D)</b>.</div></div>
   <p class="bridge">Next: Non-uniform ρ and cavities. The same Gaussian surfaces still work when ρ varies with r, or when a hole is cut out of the body.</p>
-  <div class="next"><button class="btn" data-go="4">← Back: Cube tricks</button><button class="btn pri" data-go="6">Next: Non-uniform ρ and cavities →</button></div>
+  <div class="next"><button class="btn" data-go="4">Back: Cube tricks</button><button class="btn pri" data-go="6">Next: Non-uniform ρ and cavities</button></div>
 </section>
 
 <!-- 6 NON-UNIFORM, CAVITIES -->
-<section class="page" id="p6"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 6</span>
-  <div class="kicker">3.5–3.6</div><h2>Non-uniform density; cavities</h2>
+<section class="page" id="p6">
+  <h2>Non-uniform density; cavities</h2>
   <p class="lead">A uniformly charged ball with a spherical hole in it. The arrows show the field at each point of a grid. Slide the hole off-centre: every arrow <b>inside the hole</b> is the same.</p>
   <div class="row">
     <div class="col" style="flex:1.4 1 460px"><div class="pinned"><canvas id="cavCv" width="760" height="460" aria-label="field arrows in a charged ball with a spherical cavity"></canvas></div></div>
@@ -733,7 +777,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <p data-part="shells gs">When \(\rho\) varies but keeps the symmetry, only \(q_{\text{enc}}\) changes. For \(\rho(r)\) in a sphere, cut the ball into shells of volume \(4\pi r^2dr\):</p>
     <div data-call="This is the formula">\[q_{\text{enc}}(r) = \int_0^r\rho(r')\,4\pi r'^2\,dr',\qquad E(r) = \frac{q_{\text{enc}}(r)}{4\pi\varepsilon_0r^2}.\]</div>
     <p>For a cylinder use shells \(2\pi rl\,dr\); for a slab, layers \(A\,dx\). A charge distribution may also be read backwards: given \(\vec E\), Gauss's law gives the charge inside any surface.</p>
-    <div class="deriv"><span class="dk">Example · ρ = ρ₀/x in a sphere of radius R</span>
+    <div class="deriv"><span class="dk">Example, ρ = ρ₀/x in a sphere of radius R</span>
       Total charge: \(Q = \displaystyle\int_0^R\frac{\rho_0}{x}4\pi x^2dx = 2\pi\rho_0R^2\), so outside \(E = \dfrac{Q}{4\pi\varepsilon_0r^2} = \dfrac{\rho_0R^2}{2\varepsilon_0r^2}\). Inside, the same integral up to \(r\) gives \(q_{\text{enc}} = 2\pi\rho_0r^2\), and \(E = \dfrac{2\pi\rho_0r^2}{4\pi\varepsilon_0r^2} = \dfrac{\rho_0}{2\varepsilon_0}\): <b>constant</b> inside, falling as \(1/r^2\) outside, continuous at \(r = R\).</div>
     <div class="deriv"><span class="dk">Gauss's law for a thin layer</span><figure class="dfig"><svg viewBox="0 0 300 190" role="img" aria-label="thin layer box"><rect x="20" y="20" width="260" height="140" fill="rgba(192,49,43,.08)"/><text x="150" y="14" fill="#c0312b" font-size="13" text-anchor="middle" class="gk">ρ(y)</text><g data-p="box"><rect x="110" y="70" width="80" height="40" stroke="#2a4fb8" stroke-width="2" stroke-dasharray="6 4" fill="rgba(42,79,184,.06)" class="gs"/><line x1="150" y1="70" x2="150" y2="30" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><line x1="150" y1="110" x2="150" y2="92" stroke="#c0312b" stroke-width="2" marker-end="url(#ahr)" class=""/><text x="196" y="40" fill="#c0312b" font-size="14" text-anchor="start" class="hw">E(y+dy)·A</text><text x="196" y="124" fill="#c0312b" font-size="14" text-anchor="start" class="hw">E(y)·A</text><text x="100" y="94" fill="#1d2433" font-size="15" text-anchor="end" class="hw">dy</text><text x="150" y="182" fill="#2a4fb8" font-size="12" text-anchor="middle" class="gk">[E(y+dy) − E(y)]A = ρA dy/ε₀</text></g></svg><figcaption>Thin box between y and y + dy.</figcaption></figure>
       If \(\rho\) depends on \(y\) only and \(\vec E\) is along \(y\), apply Gauss's law to a thin box of face area \(A\) between \(y\) and \(y+dy\): the flux \((E+dE)A - EA\) equals \(\rho A\,dy/\varepsilon_0\), so
@@ -743,7 +787,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 
   <h3 style="font:600 20px 'Source Serif 4';margin:26px 0 4px">Problems on non-uniform density</h3>
   <p class="small">Worked examples first, then problems from easiest to hardest; JEE Advanced ones have a red edge.</p>
-  <div class="book we"><div class="kicker">Example 3 · A cylinder with ρ = ρ₀(a − r/b)</div>
+  <div class="book we"><div class="kicker">Example 3: A cylinder with ρ = ρ₀(a − r/b)</div>
     <p>An infinitely long insulating cylinder of radius \(R\) has volume charge density \(\rho = \rho_0\left(a-\dfrac rb\right)\), where \(\rho_0, a, b\) are positive constants and \(r\) is the distance from the axis. Find \(E\) for (a) \(r&lt;R\), (b) \(r&gt;R\).</p>
     <ol class="steps">
       <li>Take a coaxial Gaussian cylinder of radius \(r\) and length \(l\); only its curved face passes flux, \(E\,2\pi rl\). A thin shell of radius \(r'\) holds \(\rho\,2\pi r'l\,dr'\).</li>
@@ -752,7 +796,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <li>(b) For \(r&gt;R\) the integral stops at \(R\): \(E = \dfrac{\rho_0R^2}{2\varepsilon_0r}\left(a-\dfrac{2R}{3b}\right)\). The two agree at \(r = R\).</li>
     </ol>
     <button class="btn stepb">Show next step</button><button class="btn allb">Show all</button></div>
-  <div class="book we"><div class="kicker">Example 6 · A charge moving in ρ = ay</div>
+  <div class="book we"><div class="kicker">Example 6: A charge moving in ρ = ay</div>
     <p>In an insulating medium (permittivity \(\varepsilon_0\)) the charge density varies as \(\rho = ay\). A particle of mass \(m\) and charge \(+q\) at \(A(0, y_0)\) is projected with velocity \(v_0\hat i\). Neglect gravity, and take the field to be zero at \(y = 0\). Find the slope of the trajectory as a function of \(y\).</p>
     <ol class="steps">
       <li>\(\rho\) depends on \(y\) only, so \(\vec E\) is along \(y\) and the thin-layer form gives \(\dfrac{dE}{dy} = \dfrac{ay}{\varepsilon_0}\). With \(E(0) = 0\): \(E = \dfrac{ay^2}{2\varepsilon_0}\).</li>
@@ -766,56 +810,56 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="opts row2"><button class="opt">(A) zero everywhere</button><button class="opt">(B) uniform, \(\rho d/\varepsilon_0\), for \(|x|&lt;d\)</button><button class="opt">(C) zero for \(|x|\ge d\); inside, a triangle of peak magnitude \(\rho d/\varepsilon_0\) at \(x = 0\)</button><button class="opt">(D) zero for \(|x|\ge d\); inside, a triangle of peak magnitude \(\rho d/2\varepsilon_0\) at \(x = 0\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>From outside the slabs are equal and opposite sheets (\(\pm\rho d\)), so \(E = 0\) for \(|x|\ge d\). Inside, \(dE/dx = \rho(x)/\varepsilon_0\) from \(E(-d) = 0\): \(E = -\dfrac{\rho}{\varepsilon_0}(d+x)\) for \(-d&lt;x\le0\) and \(E = -\dfrac{\rho}{\varepsilon_0}(d-x)\) for \(0\le x&lt;d\): magnitude rises linearly to \(\rho d/\varepsilon_0\) at \(x = 0\) and falls back, pointing from the + slab to the − slab ⇒ <b>(C)</b>.</div></div>
-  <div class="prob" data-type="mcq" data-ans="2" id="m13"><div class="ptag">JEE Main 2016 · Offline<span class="lv">Level 3</span></div>
+  <div class="prob" data-type="mcq" data-ans="2" id="m13"><div class="ptag">JEE Main 2016, Offline<span class="lv">Level 3</span></div>
     <p>The region between two concentric spheres of radii \(a\) and \(b\) (\(b&gt;a\)) has volume charge density \(\rho = A/r\), where \(A\) is a constant and \(r\) is the distance from the centre. At the centre of the spheres is a point charge \(Q\). The value of \(A\) such that the electric field in the region between the spheres is constant is</p>
     <div class="opts row2"><button class="opt">(A) \(\dfrac{2Q}{\pi(a^2-b^2)}\)</button><button class="opt">(B) \(\dfrac{2Q}{\pi a^2}\)</button><button class="opt">(C) \(\dfrac{Q}{2\pi a^2}\)</button><button class="opt">(D) \(\dfrac{Q}{2\pi(b^2-a^2)}\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>For \(a&lt;r&lt;b\) the Gaussian sphere encloses \(Q+\displaystyle\int_a^r\frac{A}{r'}4\pi r'^2dr' = Q+2\pi A(r^2-a^2)\), so
       \[E = \frac{1}{4\pi\varepsilon_0}\left[\frac{Q-2\pi Aa^2}{r^2}+2\pi A\right].\]
       \(E\) is independent of \(r\) only if the first term vanishes: \(A = \dfrac{Q}{2\pi a^2}\) ⇒ <b>(C)</b>. The field is then \(A/2\varepsilon_0\).</div></div>
-  <div class="prob" data-type="mcq" data-ans="2" id="m14"><div class="ptag">JEE Main 2022 · 29 Jul Shift 1<span class="lv">Level 3</span></div>
+  <div class="prob" data-type="mcq" data-ans="2" id="m14"><div class="ptag">JEE Main 2022, 29 Jul Shift 1<span class="lv">Level 3</span></div>
     <p>A spherically symmetric charge distribution has density \(\rho(r) = \rho_0\left(\dfrac34-\dfrac rR\right)\) for \(r\le R\) and zero for \(r&gt;R\). The electric field at a point \(P\) at distance \(r\ (&lt;R)\) from the centre is</p>
     <div class="opts row2"><button class="opt">(A) \(\dfrac{\rho_0r}{4\varepsilon_0}\left(\dfrac34-\dfrac rR\right)\)</button><button class="opt">(B) \(\dfrac{\rho_0r}{3\varepsilon_0}\left(\dfrac34-\dfrac rR\right)\)</button><button class="opt">(C) \(\dfrac{\rho_0r}{4\varepsilon_0}\left(1-\dfrac rR\right)\)</button><button class="opt">(D) \(\dfrac{\rho_0r}{5\varepsilon_0}\left(1-\dfrac rR\right)\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>
       \[q_{\text{enc}} = \int_0^r\rho_0\left(\frac34-\frac{r'}{R}\right)4\pi r'^2dr' = \pi\rho_0\left(r^3-\frac{r^4}{R}\right),\]
       and \(E\,4\pi r^2 = q_{\text{enc}}/\varepsilon_0\) gives \(E = \dfrac{\rho_0r}{4\varepsilon_0}\left(1-\dfrac rR\right)\) ⇒ <b>(C)</b>.</div></div>
-  <div class="prob" data-type="mcq" data-ans="0" id="m16"><div class="ptag">JEE Main 2019 · 12 Apr Shift 2<span class="lv">Level 3</span></div>
+  <div class="prob" data-type="mcq" data-ans="0" id="m16"><div class="ptag">JEE Main 2019, 12 Apr Shift 2<span class="lv">Level 3</span></div>
     <p>A total charge \(2Q\) is distributed in a sphere of radius \(R\) with charge density \(\rho(r) = \alpha r\). Two charges \(A\) and \(B\), of \(-Q\) each, are placed at diametrically opposite points, at equal distance \(a\) from the centre. If \(A\) and \(B\) experience no force, then</p>
     <div class="opts row2"><button class="opt">(A) \(a = 8^{-1/4}R\)</button><button class="opt">(B) \(a = 2^{-1/4}R\)</button><button class="opt">(C) \(a = 3R/2^{1/4}\)</button><button class="opt">(D) \(a = R/\sqrt3\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>\(2Q = \displaystyle\int_0^R\alpha r\,4\pi r^2dr = \pi\alpha R^4\), and inside radius \(a\) the charge is \(\pi\alpha a^4 = 2Q\,a^4/R^4\).
       On \(A\) the sphere pulls inward with \(\dfrac{Q}{4\pi\varepsilon_0a^2}\cdot\dfrac{2Qa^4}{R^4}\) (Gauss's law), and \(B\), at distance \(2a\), pushes outward with \(\dfrac{Q^2}{4\pi\varepsilon_0(2a)^2}\):
       \[\frac{2a^2}{R^4} = \frac{1}{4a^2}\ \Rightarrow\ a^4 = \frac{R^4}{8},\quad a = 8^{-1/4}R\ \Rightarrow\ \textbf{(A)}.\]</div></div>
-  <div class="prob adv" data-type="mcq" data-ans="2" id="x6b"><div class="ptag">Practice · single correct<span class="lv">Advanced 2</span></div>
+  <div class="prob adv" data-type="mcq" data-ans="2" id="x6b"><div class="ptag">Practice, single correct<span class="lv">Advanced 2</span></div>
     <p>In a hydrogen atom the proton is a point charge \(q\) at the centre and the electron's charge is smeared out as \(\rho(r) = -\dfrac{q}{\pi a_0^3}e^{-2r/a_0}\). The field at distance \(r\) is \(\dfrac{q}{4\pi\varepsilon_0r^2}\times\)</p>
     <div class="opts row2"><button class="opt">(A) \(e^{-2r/a_0}\)</button><button class="opt">(B) \(e^{-2r/a_0}\left(1+\dfrac{2r}{a_0}\right)\)</button><button class="opt">(C) \(e^{-2r/a_0}\left(1+\dfrac{2r}{a_0}+\dfrac{2r^2}{a_0^2}\right)\)</button><button class="opt">(D) \(1-e^{-2r/a_0}\)</button></div><div class="fb"></div>
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>\(q_{\text{enc}} = q+\displaystyle\int_0^r\rho\,4\pi r'^2dr' = q\,e^{-2r/a_0}\left(1+\dfrac{2r}{a_0}+\dfrac{2r^2}{a_0^2}\right)\), which tends to \(0\) as \(r\to\infty\) (the atom is neutral) and to \(q\) as \(r\to0\). Then \(E = q_{\text{enc}}/4\pi\varepsilon_0r^2\) ⇒ <b>(C)</b>.</div></div>
-  <div class="group"><span class="ptag" style="color:var(--red)">Practice · comprehension<span class="lv" style="float:none;margin-left:10px">Advanced 3</span></span>
+  <div class="group"><span class="ptag" style="color:var(--red)">Practice, comprehension<span class="lv" style="float:none;margin-left:10px">Advanced 3</span></span>
     <p><b>Passage.</b> A ball of radius \(R\) carries a positive charge whose volume charge density depends only on the distance \(r\) from its centre as \(\rho = \rho_0\left(1-\dfrac rR\right)\), where \(\rho_0\) is a constant. Take the permittivity of the ball and of the surroundings to be \(\varepsilon_0\).</p>
-    <div class="prob adv" data-type="mcq" data-ans="0" id="a9a"><div class="ptag">Q1 · Field inside the ball</div>
+    <div class="prob adv" data-type="mcq" data-ans="0" id="a9a"><div class="ptag">Q1, Field inside the ball</div>
       <p>The magnitude of the electric field inside the ball, as a function of \(r\), is</p>
       <div class="opts row2"><button class="opt">(A) \(\dfrac{\rho_0}{\varepsilon_0}\left[\dfrac r3-\dfrac{r^2}{4R}\right]\)</button><button class="opt">(B) \(\dfrac{\rho_0}{\varepsilon_0}\left[\dfrac r4-\dfrac{r^2}{3R}\right]\)</button><button class="opt">(C) \(\dfrac{\rho_0}{\varepsilon_0}\left[\dfrac r3+\dfrac{r^2}{4R}\right]\)</button><button class="opt">(D) \(\dfrac{\rho_0}{\varepsilon_0}\left[\dfrac r4+\dfrac{r^2}{3R}\right]\)</button></div><div class="fb"></div>
       <div class="ctl"><button class="btn solb">Show solution</button></div>
       <div class="sol hide">\(q(r) = \displaystyle\int_0^r\rho_0\left(1-\frac{r'}{R}\right)4\pi r'^2dr' = 4\pi\rho_0\left(\frac{r^3}{3}-\frac{r^4}{4R}\right)\), and \(E = q/4\pi\varepsilon_0r^2 = \dfrac{\rho_0}{\varepsilon_0}\left(\dfrac r3-\dfrac{r^2}{4R}\right)\) ⇒ <b>(A)</b>.</div></div>
-    <div class="prob adv" data-type="mcq" data-ans="1" id="a9b"><div class="ptag">Q2 · Field outside</div>
+    <div class="prob adv" data-type="mcq" data-ans="1" id="a9b"><div class="ptag">Q2, Field outside</div>
       <p>The magnitude of the field outside the ball is</p>
       <div class="opts row2"><button class="opt">(A) \(\dfrac{\rho_0R^3}{8\varepsilon_0r^2}\)</button><button class="opt">(B) \(\dfrac{\rho_0R^3}{12\varepsilon_0r^2}\)</button><button class="opt">(C) \(\dfrac{\rho_0R^2}{8\varepsilon_0r^3}\)</button><button class="opt">(D) \(\dfrac{\rho_0R^2}{12\varepsilon_0r^3}\)</button></div><div class="fb"></div>
       <div class="ctl"><button class="btn solb">Show solution</button></div>
       <div class="sol hide">\(q(R) = 4\pi\rho_0R^3\left(\tfrac13-\tfrac14\right) = \pi\rho_0R^3/3\), so outside \(E = \dfrac{\pi\rho_0R^3/3}{4\pi\varepsilon_0r^2} = \dfrac{\rho_0R^3}{12\varepsilon_0r^2}\) ⇒ <b>(B)</b>.</div></div>
-    <div class="prob adv" data-type="mcq" data-ans="2" id="a9c"><div class="ptag">Q3 · Where is E largest?</div>
+    <div class="prob adv" data-type="mcq" data-ans="2" id="a9c"><div class="ptag">Q3, Where is E largest?</div>
       <p>The field is largest at \(r_m =\)</p>
       <div class="opts row2"><button class="opt">(A) \(R/3\)</button><button class="opt">(B) \(3R/2\)</button><button class="opt">(C) \(2R/3\)</button><button class="opt">(D) \(4R/3\)</button></div><div class="fb"></div>
       <div class="ctl"><button class="btn solb">Show solution</button></div>
       <div class="sol hide">Outside, \(E\) only falls, so the maximum is inside: \(\dfrac{dE}{dr} = \dfrac{\rho_0}{\varepsilon_0}\left(\dfrac13-\dfrac{r}{2R}\right) = 0\ \Rightarrow\ r_m = \dfrac{2R}{3}\) ⇒ <b>(C)</b>.</div></div>
-    <div class="prob adv" data-type="mcq" data-ans="0" id="a9d"><div class="ptag">Q4 · The largest field</div>
+    <div class="prob adv" data-type="mcq" data-ans="0" id="a9d"><div class="ptag">Q4, The largest field</div>
       <p>The largest field is</p>
       <div class="opts row2"><button class="opt">(A) \(\dfrac{\rho_0R}{9\varepsilon_0}\)</button><button class="opt">(B) \(\dfrac{\rho_0\varepsilon_0}{9R}\)</button><button class="opt">(C) \(\dfrac{\rho_0R}{3\varepsilon_0}\)</button><button class="opt">(D) \(\dfrac{\rho_0R}{6\varepsilon_0}\)</button></div><div class="fb"></div>
       <div class="ctl"><button class="btn solb">Show solution</button></div>
       <div class="sol hide">At \(r_m = 2R/3\): \(E_m = \dfrac{\rho_0}{\varepsilon_0}\left(\dfrac{2R}{9}-\dfrac{(4R^2/9)}{4R}\right) = \dfrac{\rho_0}{\varepsilon_0}\left(\dfrac{2R}{9}-\dfrac R9\right) = \dfrac{\rho_0R}{9\varepsilon_0}\) ⇒ <b>(A)</b>. (B) does not even have the dimensions of a field.</div></div>
   </div>
-  <div class="group"><span class="ptag" style="color:var(--red)">IIT-JEE 2008 · Paper 2 · paragraph<span class="lv" style="float:none;margin-left:10px">Advanced 3</span></span>
+  <div class="group"><span class="ptag" style="color:var(--red)">IIT-JEE 2008, Paper 2, paragraph<span class="lv" style="float:none;margin-left:10px">Advanced 3</span></span>
     <p><b>Paragraph.</b> The nuclear charge \(Ze\) is non-uniformly distributed within a nucleus of radius \(R\). The charge density \(\rho(r)\) (charge per unit volume) depends only on the radial distance \(r\) from the centre of the nucleus, as shown: \(\rho = d\) (constant) for \(r\le a\), then falling linearly to zero at \(r = R\). The electric field is only along the radial direction.</p>
     <div class="fig"><svg viewBox="0 0 260 150" width="260" height="150" aria-label="graph of rho against r: flat at d up to a, then linear to zero at R"><line x1="30" y1="125" x2="245" y2="125" stroke="#1d2433" stroke-width="1.4"/><line x1="30" y1="125" x2="30" y2="12" stroke="#1d2433" stroke-width="1.4"/><polyline points="30,40 130,40 210,125" fill="none" stroke="#2a4fb8" stroke-width="2.4"/><line x1="130" y1="40" x2="130" y2="125" stroke="#5b6475" stroke-dasharray="4 3"/><text x="16" y="44" font-size="13" font-family="Source Serif 4">d</text><text x="126" y="140" font-size="13" font-family="Source Serif 4">a</text><text x="206" y="140" font-size="13" font-family="Source Serif 4">R</text><text x="236" y="140" font-size="13" font-family="Source Serif 4">r</text><text x="36" y="20" font-size="13" font-family="Source Serif 4">ρ</text></svg></div>
     <div class="prob adv" data-type="mcq" data-ans="0" id="a10a"><div class="ptag">Q1</div>
@@ -837,7 +881,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
   <div class="theory">
     <h3>3.6 Cavities: a full body plus a negative body</h3>
     <p>A body with a hole in it has no symmetry, but it is the sum of two bodies that have: the complete body with density \(\rho\), and a body the shape of the hole with density \(-\rho\). Fields add.</p>
-    <div class="deriv"><span class="dk">Derivation · spherical cavity, centre displaced by a⃗</span><figure class="dfig"><svg viewBox="0 0 320 230" role="img" aria-label="ball with an off-centre cavity"><circle cx="130" cy="115" r="100" fill="rgba(192,49,43,.15)" stroke="#c0312b" stroke-width="2"/><g data-p="two"><circle cx="175" cy="105" r="45" fill="#fbfcf8" stroke="#c0312b" stroke-dasharray="4 3"/><text x="282" y="30" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">ρ ball + (−ρ) ball</text></g><g data-p="vec"><circle cx="130" cy="115" r="3" fill="#1d2433"/><text x="118" y="128" fill="#1d2433" font-size="15" text-anchor="middle" class="hw">C</text><circle cx="175" cy="105" r="3" fill="#1d2433"/><text x="170" y="98" fill="#1d2433" font-size="14" text-anchor="middle" class="hw">C₁</text><circle cx="185" cy="135" r="4" fill="#2a4fb8"/><text x="196" y="148" fill="#2a4fb8" font-size="15" text-anchor="middle" class="hw">P</text><line x1="130" y1="115" x2="182" y2="134" stroke="#1d2433" stroke-width="1.6" marker-end="url(#ahk)" class=""/><text x="150" y="140" fill="#1d2433" font-size="15" text-anchor="middle" class="hw">r</text><line x1="175" y1="105" x2="184" y2="131" stroke="#1d2433" stroke-width="1.6" marker-end="url(#ahk)" class=""/><text x="188" y="120" fill="#1d2433" font-size="14" text-anchor="middle" class="hw">r₁</text></g><g data-p="unif"><line x1="130" y1="115" x2="172" y2="106" stroke="#2a4fb8" stroke-width="2.4" marker-end="url(#ahb)" class=""/><text x="150" y="100" fill="#2a4fb8" font-size="15" text-anchor="middle" class="hw">a</text><line x1="150" y1="80" x2="172" y2="75" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><line x1="160" y1="125" x2="182" y2="120" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><line x1="195" y1="95" x2="217" y2="90" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><line x1="150" y1="100" x2="172" y2="95" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/></g><text x="160" y="226" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">inside: E = ρa/3ε₀, uniform</text></svg><figcaption>Full ball (+ρ) plus a cavity-shaped ball (−ρ).</figcaption></figure>
+    <div class="deriv"><span class="dk">Derivation, spherical cavity, centre displaced by a⃗</span><figure class="dfig"><svg viewBox="0 0 320 230" role="img" aria-label="ball with an off-centre cavity"><circle cx="130" cy="115" r="100" fill="rgba(192,49,43,.15)" stroke="#c0312b" stroke-width="2"/><g data-p="two"><circle cx="175" cy="105" r="45" fill="#fbfcf8" stroke="#c0312b" stroke-dasharray="4 3"/><text x="282" y="30" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">ρ ball + (−ρ) ball</text></g><g data-p="vec"><circle cx="130" cy="115" r="3" fill="#1d2433"/><text x="118" y="128" fill="#1d2433" font-size="15" text-anchor="middle" class="hw">C</text><circle cx="175" cy="105" r="3" fill="#1d2433"/><text x="170" y="98" fill="#1d2433" font-size="14" text-anchor="middle" class="hw">C₁</text><circle cx="185" cy="135" r="4" fill="#2a4fb8"/><text x="196" y="148" fill="#2a4fb8" font-size="15" text-anchor="middle" class="hw">P</text><line x1="130" y1="115" x2="182" y2="134" stroke="#1d2433" stroke-width="1.6" marker-end="url(#ahk)" class=""/><text x="150" y="140" fill="#1d2433" font-size="15" text-anchor="middle" class="hw">r</text><line x1="175" y1="105" x2="184" y2="131" stroke="#1d2433" stroke-width="1.6" marker-end="url(#ahk)" class=""/><text x="188" y="120" fill="#1d2433" font-size="14" text-anchor="middle" class="hw">r₁</text></g><g data-p="unif"><line x1="130" y1="115" x2="172" y2="106" stroke="#2a4fb8" stroke-width="2.4" marker-end="url(#ahb)" class=""/><text x="150" y="100" fill="#2a4fb8" font-size="15" text-anchor="middle" class="hw">a</text><line x1="150" y1="80" x2="172" y2="75" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><line x1="160" y1="125" x2="182" y2="120" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><line x1="195" y1="95" x2="217" y2="90" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/><line x1="150" y1="100" x2="172" y2="95" stroke="#c0312b" stroke-width="1.8" marker-end="url(#ahr)" class=""/></g><text x="160" y="226" fill="#c0312b" font-size="12" text-anchor="middle" class="gk">inside: E = ρa/3ε₀, uniform</text></svg><figcaption>Full ball (+ρ) plus a cavity-shaped ball (−ρ).</figcaption></figure>
       <ol>
         <li data-part="vec">Let \(P\) in the cavity have position \(\vec r\) from the ball's centre \(C\) and \(\vec r_1\) from the cavity's centre \(C_1\), so \(\vec r = \vec a + \vec r_1\).</li>
         <li data-part="two">The full ball (density \(\rho\)) gives \(\rho\vec r/3\varepsilon_0\) at \(P\); the cavity-shaped ball of density \(-\rho\) gives \(-\rho\vec r_1/3\varepsilon_0\).</li>
@@ -851,7 +895,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
 
   <h3 style="font:600 20px 'Source Serif 4';margin:26px 0 4px">Problems on cavities</h3>
   <p class="small">Problems from easiest to hardest; JEE Advanced ones have a red edge.</p>
-  <div class="prob" data-type="mcq" data-ans="2" id="m15"><div class="ptag">JEE Main 2020 · 9 Jan Shift 1<span class="lv">Level 3</span></div>
+  <div class="prob" data-type="mcq" data-ans="2" id="m15"><div class="ptag">JEE Main 2020, 9 Jan Shift 1<span class="lv">Level 3</span></div>
     <p>A sphere of radius \(R\) carries a uniform charge density \(\rho\). A sphere of radius \(R/2\) is carved out of it, touching its surface, so that the cavity's surface passes through the centre \(A\) of the big sphere. \(B\) is the point on the big sphere's surface diametrically opposite the cavity. The ratio \(|\vec E_A|/|\vec E_B|\) of the fields at \(A\) and \(B\) due to the remaining portion is</p>
     <div class="fig"><svg viewBox="0 0 200 200" width="190" height="190" aria-label="sphere with a cavity of half radius touching its top; A at centre, B at bottom"><circle cx="100" cy="100" r="80" fill="#fbe3e0" stroke="#c0312b" stroke-width="1.5"/><circle cx="100" cy="60" r="40" fill="#fff" stroke="#c0312b" stroke-width="1.2" stroke-dasharray="4 3"/><line x1="100" y1="20" x2="100" y2="180" stroke="#5b6475" stroke-dasharray="3 3"/><circle cx="100" cy="100" r="3" fill="#1d2433"/><text x="106" y="112" font-size="13" font-family="Source Serif 4">A</text><circle cx="100" cy="180" r="3" fill="#1d2433"/><text x="106" y="194" font-size="13" font-family="Source Serif 4">B</text><text x="106" y="64" font-size="12" font-family="JetBrains Mono">R/2</text><line x1="100" y1="100" x2="157" y2="157" stroke="#1d2433"/><text x="132" y="140" font-size="12" font-family="JetBrains Mono">R</text></svg></div>
     <div class="opts row2"><button class="opt">(A) \(\dfrac{17}{54}\)</button><button class="opt">(B) \(\dfrac{18}{54}\)</button><button class="opt">(C) \(\dfrac{18}{34}\)</button><button class="opt">(D) \(\dfrac{21}{34}\)</button></div><div class="fb"></div>
@@ -860,7 +904,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <br>\(A\) is the centre of the full sphere (field 0) and lies on the surface of the cavity sphere, \(R/2\) from its centre: \(E_A = c\,\dfrac R2\).
       <br>\(B\) is on the surface of the full sphere (\(cR\), outward) and \(3R/2\) from the cavity's centre, where the \(-\rho\) sphere gives \(c\,\dfrac{(R/2)^3}{(3R/2)^2} = \dfrac{cR}{18}\), in the opposite direction: \(E_B = cR\left(1-\tfrac1{18}\right) = \tfrac{17}{18}cR\).
       \[\frac{E_A}{E_B} = \frac{1/2}{17/18} = \frac{9}{17} = \frac{18}{34}\ \Rightarrow\ \textbf{(C)}.\]</div></div>
-  <div class="prob adv" data-type="num" data-ans="6" data-tol="0.01" id="a7"><div class="ptag">IIT-JEE 2012 · Paper 1<span class="lv">Advanced 3</span></div>
+  <div class="prob adv" data-type="num" data-ans="6" data-tol="0.01" id="a7"><div class="ptag">IIT-JEE 2012, Paper 1<span class="lv">Advanced 3</span></div>
     <p>An infinitely long solid cylinder of radius \(R\) has a uniform volume charge density \(\rho\). It has a spherical cavity of radius \(R/2\) with its centre on the axis of the cylinder. The magnitude of the electric field at the point \(P\), at a distance \(2R\) from the axis in the plane through the cavity's centre perpendicular to the axis, is \(\dfrac{23\rho R}{16n\varepsilon_0}\). The value of \(n\) is ____.</p>
     <div class="ctl"><input class="numin" type="number" step="any" aria-label="answer"> <button class="btn chk">Check</button><button class="btn solb">Show solution</button></div><div class="fb"></div>
     <div class="sol hide"><div class="kicker">Solution</div>Full cylinder minus a sphere of density \(\rho\). At \(2R\) from the axis the cylinder gives \(\dfrac{\rho R^2}{2\varepsilon_0(2R)} = \dfrac{\rho R}{4\varepsilon_0}\); the sphere, whose centre is \(2R\) from \(P\), gives \(\dfrac{\rho(R/2)^3}{3\varepsilon_0(2R)^2} = \dfrac{\rho R}{96\varepsilon_0}\) along the same line, to be subtracted:
@@ -872,12 +916,12 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="sol hide">\(\vec E = \rho(\vec r - \vec r_1)/3\varepsilon_0 = \rho\vec a/3\varepsilon_0\): the same everywhere in the cavity. It is zero only if the cavity is concentric (\(\vec a = 0\)); set the slider to 0 and the red arrows vanish.</div>
   </div>
   <p class="bridge">Next: Conductors. In a conductor charges move until E = 0 inside. Gauss's law then tells where the charge must sit.</p>
-  <div class="next"><button class="btn" data-go="5">← Back: Fields from Gauss's law</button><button class="btn pri" data-go="7">Next: Conductors →</button></div>
+  <div class="next"><button class="btn" data-go="5">Back: Fields from Gauss's law</button><button class="btn pri" data-go="7">Next: Conductors</button></div>
 </section>
 
 <!-- 7 CONDUCTORS -->
-<section class="page" id="p7"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 7</span>
-  <div class="kicker">Gauss's law at work</div><h2>Conductors</h2>
+<section class="page" id="p7">
+  <h2>Conductors</h2>
   <p class="lead">A metal slab is full of free electrons. Switch on an outside field and watch them move until they cancel it inside.</p>
   <div class="pinned"><canvas id="condCv" width="1000" height="330" aria-label="electrons in a conductor rearranging"></canvas></div>
   <button class="btn pri" id="condGo">⚡ Switch on the field</button> <span class="readout" id="condRead"></span>
@@ -889,7 +933,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
       <li><b>\(\vec E\) is normal to the surface.</b> A tangential component would push the surface charges along the surface.</li>
       <li><b>One potential.</b> The whole conductor, surface included, is one equipotential (since \(\vec E = 0\) along any path inside).</li>
     </ol>
-    <div id="r-pill" class="deriv"><span class="dk">Derivation · field just outside a conductor</span><figure class="dfig"><svg viewBox="0 0 320 200" role="img" aria-label="pill box on a conductor surface"><rect x="20" y="110" width="280" height="80" fill="rgba(120,130,150,.35)"/><text x="60" y="180" fill="#1d2433" font-size="15" text-anchor="middle" class="hw">metal: E = 0</text><line x1="20" y1="110" x2="300" y2="110" stroke="#c0312b" stroke-width="3"/><text x="290" y="104" fill="#c0312b" font-size="15" text-anchor="middle" class="gk">σ</text><g data-p="box"><rect x="120" y="85" width="80" height="50" stroke="#2a4fb8" stroke-width="2" stroke-dasharray="6 4" fill="rgba(42,79,184,.06)" class="gs"/><line x1="160" y1="85" x2="160" y2="35" stroke="#c0312b" stroke-width="2.4" marker-end="url(#ahr)" class=""/><line x1="130" y1="85" x2="130" y2="45" stroke="#c0312b" stroke-width="1.6" marker-end="url(#ahr)" class=""/><line x1="190" y1="85" x2="190" y2="45" stroke="#c0312b" stroke-width="1.6" marker-end="url(#ahr)" class=""/><text x="220" y="48" fill="#c0312b" font-size="14" text-anchor="start" class="hw">E ΔS out of top only</text><text x="160" y="152" fill="#2a4fb8" font-size="14" text-anchor="middle" class="hw">ΔS</text></g></svg><figcaption>Pill box across the surface: flux leaves through the outer cap only.</figcaption></figure>
+    <div id="r-pill" class="deriv"><span class="dk">Derivation, field just outside a conductor</span><figure class="dfig"><svg viewBox="0 0 320 200" role="img" aria-label="pill box on a conductor surface"><rect x="20" y="110" width="280" height="80" fill="rgba(120,130,150,.35)"/><text x="60" y="180" fill="#1d2433" font-size="15" text-anchor="middle" class="hw">metal: E = 0</text><line x1="20" y1="110" x2="300" y2="110" stroke="#c0312b" stroke-width="3"/><text x="290" y="104" fill="#c0312b" font-size="15" text-anchor="middle" class="gk">σ</text><g data-p="box"><rect x="120" y="85" width="80" height="50" stroke="#2a4fb8" stroke-width="2" stroke-dasharray="6 4" fill="rgba(42,79,184,.06)" class="gs"/><line x1="160" y1="85" x2="160" y2="35" stroke="#c0312b" stroke-width="2.4" marker-end="url(#ahr)" class=""/><line x1="130" y1="85" x2="130" y2="45" stroke="#c0312b" stroke-width="1.6" marker-end="url(#ahr)" class=""/><line x1="190" y1="85" x2="190" y2="45" stroke="#c0312b" stroke-width="1.6" marker-end="url(#ahr)" class=""/><text x="220" y="48" fill="#c0312b" font-size="14" text-anchor="start" class="hw">E ΔS out of top only</text><text x="160" y="152" fill="#2a4fb8" font-size="14" text-anchor="middle" class="hw">ΔS</text></g></svg><figcaption>Pill box across the surface: flux leaves through the outer cap only.</figcaption></figure>
       Take a small pill box straddling the surface, cap area \(\Delta S\). Inside the metal \(\vec E = 0\): no flux through the inner cap. \(\vec E\) is normal to the surface, so the side wall passes nothing. Only the outer cap passes \(E\,\Delta S\), and the box encloses \(\sigma\,\Delta S\):
       <div data-call="Common trap: σ/ε₀ here, not σ/2ε₀">\[E\,\Delta S = \frac{\sigma\,\Delta S}{\varepsilon_0}\ \Rightarrow\ \vec E = \frac{\sigma}{\varepsilon_0}\,\hat n .\]</div>
       Twice the field of a lone sheet: here all the flux goes out one side.</div>
@@ -897,8 +941,8 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <p id="r-shield"><b>Shielding.</b> In a hollow conductor with no charge in the cavity, a Gaussian surface inside the metal round the cavity encloses no charge, and the field in the cavity is zero whatever the outside field: the Faraday cage.</p>
   </div>
   <div class="row">
-    <div class="col"><figure class="photo"><img src="img/cage.jpg" alt="Person inside a metal Faraday cage while sparks strike it" loading="lazy"><figcaption>Faraday cage at the Palais de la Découverte, Paris. Sparks hit the mesh; inside, E = 0, so the person is safe.</figcaption><span class="cr">Photo: Antoine Taveneaux · CC BY-SA 3.0 · Wikimedia Commons</span></figure><div class="why"><b class="wk">Why does this happen?</b><p>The cage is a conductor with a large empty cavity. In the metal \(E = 0\), so a Gaussian surface drawn inside the metal round the cavity has zero flux: by Gauss’s law the cavity wall carries no net charge, and no field line can cross the cavity. Charges move on the <b>outer</b> surface only; the sparks stay outside and the person inside feels nothing.</p><div class="rl"><a class="recall" href="#p7" data-page="7" data-to="r-shield">↩ Recall: shielding: a cavity in a conductor (page 7)</a> <a class="recall" href="#p7" data-page="7" data-to="r-cond">↩ Recall: E = 0 inside a conductor (page 7)</a></div></div></div>
-    <div class="col"><figure class="photo r"><img src="img/vdg_hair.jpg" alt="Student touching a Van de Graaff dome, hair standing up" loading="lazy"><figcaption>Touch a charged dome and you become part of the conductor: the charge spreads over your outer surface, and like charges on each hair push the hairs apart.</figcaption><span class="cr">Photo: Drbaker171, English Wikipedia · public domain · Wikimedia Commons</span></figure><div class="why"><b class="wk">Why does this happen?</b><p>Touching the dome makes you part of one conductor, so the excess charge spreads over your outer surface, every hair included. Neighbouring hairs carry the same sign of charge, so they repel. The field just outside is \(\sigma/\varepsilon_0\), normal to the surface, so each hair is pushed straight out from the head.</p><div class="rl"><a class="recall" href="#p7" data-page="7" data-to="r-cond">↩ Recall: charge on the outer surface (page 7)</a> <a class="recall" href="#p7" data-page="7" data-to="r-pill">↩ Recall: E = σ/ε₀ just outside a conductor (page 7)</a></div></div></div>
+    <div class="col"><figure class="photo"><img src="img/cage.jpg" alt="Person inside a metal Faraday cage while sparks strike it" loading="lazy"><figcaption>Faraday cage at the Palais de la Découverte, Paris. Sparks hit the mesh; inside, E = 0, so the person is safe.</figcaption><span class="cr">Photo: Antoine Taveneaux, CC BY-SA 3.0, Wikimedia Commons</span></figure><div class="why"><b class="wk">Why does this happen?</b><p>The cage is a conductor with a large empty cavity. In the metal \(E = 0\), so a Gaussian surface drawn inside the metal round the cavity has zero flux: by Gauss’s law the cavity wall carries no net charge, and no field line can cross the cavity. Charges move on the <b>outer</b> surface only; the sparks stay outside and the person inside feels nothing.</p><div class="rl"><a class="recall" href="#p7" data-page="7" data-to="r-shield">↩ Recall: shielding: a cavity in a conductor (page 7)</a> <a class="recall" href="#p7" data-page="7" data-to="r-cond">↩ Recall: E = 0 inside a conductor (page 7)</a></div></div></div>
+    <div class="col"><figure class="photo r"><img src="img/vdg_hair.jpg" alt="Student touching a Van de Graaff dome, hair standing up" loading="lazy"><figcaption>Touch a charged dome and you become part of the conductor: the charge spreads over your outer surface, and like charges on each hair push the hairs apart.</figcaption><span class="cr">Photo: Drbaker171, English Wikipedia, public domain, Wikimedia Commons</span></figure><div class="why"><b class="wk">Why does this happen?</b><p>Touching the dome makes you part of one conductor, so the excess charge spreads over your outer surface, every hair included. Neighbouring hairs carry the same sign of charge, so they repel. The field just outside is \(\sigma/\varepsilon_0\), normal to the surface, so each hair is pushed straight out from the head.</p><div class="rl"><a class="recall" href="#p7" data-page="7" data-to="r-cond">↩ Recall: charge on the outer surface (page 7)</a> <a class="recall" href="#p7" data-page="7" data-to="r-pill">↩ Recall: E = σ/ε₀ just outside a conductor (page 7)</a></div></div></div>
   </div>
   <div class="prob qk" data-type="mcq" data-ans="0" id="c7"><div class="ptag">Quick check</div>
     <p>Extra charge \(Q\) is put on an isolated solid metal sphere. In equilibrium it resides</p>
@@ -925,11 +969,11 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <div class="ctl"><button class="btn solb">Show solution</button></div>
     <div class="sol hide"><div class="kicker">Solution</div>The wall carries \(-q\) arranged so that \(q\) and \(-q\) together give zero field in the metal and beyond. The outer surface carries \(+q\), spread uniformly (it does not see the inside). Outside, only that uniform shell acts: \(E = kq/x^2\) radially from \(C\), whatever the position of \(q\) ⇒ <b>(A)</b>.</div></div>
   <p class="bridge">Next: Summary sheet. Every result of the chapter on one page, to revise from.</p>
-  <div class="next"><button class="btn" data-go="6">← Back: Non-uniform ρ and cavities</button><button class="btn pri" data-go="8">Next: Summary sheet →</button></div>
+  <div class="next"><button class="btn" data-go="6">Back: Non-uniform ρ and cavities</button><button class="btn pri" data-go="8">Next: Summary sheet</button></div>
 </section>
 <!-- 8 SUMMARY -->
-<section class="page" id="p8"><div class="holes"><i></i><i></i><i></i></div><span class="pno">Page 8</span>
-  <div class="kicker">One page to revise from</div><h2>Summary sheet: Electric flux and Gauss's law</h2>
+<section class="page" id="p8">
+  <h2>Summary sheet: Electric flux and Gauss's law</h2>
   <div class="noprint"><button class="btn pri" id="printBtn">🖨 Print this sheet</button></div>
   <table class="sum">
     <tr><th>Idea</th><th>Result</th><th>Remember</th></tr>
@@ -949,7 +993,7 @@ details.opt{display:block;clear:both}details.opt>summary{display:list-item}
     <tr><td>Spherical cavity</td><td>\(\vec E = \rho\vec a/3\varepsilon_0\) (uniform)</td><td>Cylindrical cavity \(\rho\vec a/2\varepsilon_0\); full body + negative body</td></tr>
     <tr><td>Conductor</td><td>\(E = 0\) inside; charge on the surface; \(E = \sigma/\varepsilon_0\) just outside, normal</td><td>Empty cavity: \(E = 0\) (shielding)</td></tr>
   </table>
-  <div class="next"><button class="btn" data-go="7">← Back: Conductors</button><button class="btn" data-go="0">Back to the start</button></div>
+  <div class="next"><button class="btn" data-go="7">Back: Conductors</button><button class="btn" data-go="0">Back to the start</button></div>
 </section>
 </main>
 </div>
@@ -1043,9 +1087,9 @@ Lab.prototype.frame=function(dt){if(this.dirty)this.compute();var me=this,cam=th
   this.charges.slice().sort(function(u,v){return cam.p(v.p)[2]-cam.p(u.p)[2];}).forEach(function(ch){ball(cam,ch.p,13+3*Math.abs(ch.q),ch.q);});
   this.live={out:out,inn:inn,net:out-inn};
   if(!this.noHud){c.textAlign="left";c.font="600 13px JetBrains Mono";c.fillStyle="#5b6475";c.fillText("lines out",W-190,34);c.fillText("lines in",W-190,74);c.fillText("NET",W-190,124);
-    c.font="700 34px Caveat";c.fillStyle="#2f7d43";c.fillText(out,W-90,40);c.fillStyle="#c0312b";c.fillText(inn,W-90,80);c.fillStyle="#1d2433";c.font="700 48px Caveat";c.fillText(out-inn,W-90,134);
+    c.font="600 30px Source Serif 4";c.fillStyle="#2f7d43";c.fillText(out,W-90,40);c.fillStyle="#c0312b";c.fillText(inn,W-90,80);c.fillStyle="#1d2433";c.font="600 40px Source Serif 4";c.fillText(out-inn,W-90,134);
     c.strokeStyle="#1d2433";c.lineWidth=1;c.beginPath();c.moveTo(W-195,92);c.lineTo(W-30,92);c.stroke();
-    c.font="12px JetBrains Mono";c.fillStyle="#5b6475";c.fillText(SHAPES[this.shape].name+" · "+(this.done()?"finished":"shooting…"),16,24);}};
+    c.font="12px JetBrains Mono";c.fillStyle="#5b6475";c.fillText(SHAPES[this.shape].name+", "+(this.done()?"finished":"shooting…"),16,24);}};
 
 /* ---------- flux meter ---------- */
 var NT=12,NP=24,SUB=10;
@@ -1074,11 +1118,11 @@ function meterDraw(dt){var cam=MT.cam,c=cam.c,W=1000,H=430,r=MT.r,res=MT.res;cam
     if(front&&Math.floor(MT.k)===L.idx+1){var tip=add(L.cen,L.cen,0.45/1);arrow3(cam,L.cen,[L.cen[0]*1.45,L.cen[1]*1.45,L.cen[2]*1.45],"#1d2433",2,1);}});
   var sum=0;for(var i=0;i<Math.floor(MT.k);i++)sum+=res.tiles[i].f;
   c.textAlign="left";c.font="600 13px JetBrains Mono";c.fillStyle="#5b6475";c.fillText("tiles summed: "+Math.floor(MT.k)+" / "+res.tiles.length,W-300,34);c.fillText("Σ E·ΔA cos θ =",W-300,70);
-  c.font="700 46px Caveat";c.fillStyle="#1d2433";c.fillText(sf(sum,4),W-300,116);c.font="600 13px JetBrains Mono";c.fillStyle="#5b6475";c.fillText("N m²/C",W-150,116);
+  c.font="600 39px Source Serif 4";c.fillStyle="#1d2433";c.fillText(sf(sum,4),W-300,116);c.font="600 13px JetBrains Mono";c.fillStyle="#5b6475";c.fillText("N m²/C",W-150,116);
   // colour key
   for(var k=0;k<=20;k++){c.fillStyle="hsl("+(210-170*k/20)+",75%,55%)";c.fillRect(W-300+k*10,150,10,12);}c.fillStyle="#5b6475";c.font="11px JetBrains Mono";c.fillText("weak E·n",W-300,178);c.fillText("strong",W-110,178);
   c.fillText("r = "+r2(r,2)+" m, q = "+MT.q+" nC",16,24);
-  $("#mRead").textContent=MT.run?"sweeping…":"Φ = "+sf(res.phi,4)+" N m²/C   ·   E at top point = "+sf(res.Etop,3)+" N/C";}
+  $("#mRead").textContent=MT.run?"sweeping…":"Φ = "+sf(res.phi,4)+" N m²/C  ,   E at top point = "+sf(res.Etop,3)+" N/C";}
 /* ---------- plate ---------- */
 var PL={cam:new Cam($("#plate"),190,{yaw:-0.75,pitch:0.32,cx:300,cy:200,spin:0}),t:0};
 function plateDraw(dt){var cam=PL.cam,c=cam.c,W=620,H=380,th=+$("#pth").value*Math.PI/180;PL.t+=dt;cam.tick(dt);paper(c,W,H,20);
@@ -1112,8 +1156,8 @@ function coneDraw(dt){var cam=CO.cam,c=cam.c,W=760,H=440,R=+$("#cR").value,l=CO.
   seg3(cam,[0,0,0],[l,0,0],"#1d2433",1,1.6,0.6);
   ball(cam,[0,0,0],13,1);
   var phi=Math.atan(R)*180/Math.PI,form=0.5*(1-1/Math.sqrt(1+R*R));
-  c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.textAlign="left";c.fillText("disc radius R = "+r2(R,1)+" l   ·   cone half-angle φ = "+r2(phi,1)+"°",14,22);
-  c.textAlign="left";c.font="600 13px JetBrains Mono";c.fillText("lines through disc",W-230,40);c.font="700 40px Caveat";c.fillStyle="#c0312b";c.fillText(hits+" / 600",W-230,82);
+  c.fillStyle="#5b6475";c.font="12px JetBrains Mono";c.textAlign="left";c.fillText("disc radius R = "+r2(R,1)+" l  ,   cone half-angle φ = "+r2(phi,1)+"°",14,22);
+  c.textAlign="left";c.font="600 13px JetBrains Mono";c.fillText("lines through disc",W-230,40);c.font="600 34px Source Serif 4";c.fillStyle="#c0312b";c.fillText(hits+" / 600",W-230,82);
   c.font="600 13px JetBrains Mono";c.fillStyle="#5b6475";c.fillText("counted fraction  "+r2(hits/600,3),W-230,112);c.fillText("½(1 − cos φ)      "+r2(form,3),W-230,134);
   $("#cRO").textContent=r2(R,1)+" l";$("#cRead").textContent="φ_disc = (q/ε₀) × "+r2(form,3)+"   (½(1 − l/√(l²+R²)))";}
 
@@ -1233,9 +1277,9 @@ $$(".dfig").forEach(function(f){var sc=f.parentElement,names={};
   var steps=Array.prototype.filter.call(sc.querySelectorAll("[data-part]"),function(e){return e.dataset.part.split(" ").some(function(n){return names[n];});});
   function hl(e){var ps=e?e.dataset.part.split(" "):[];Array.prototype.forEach.call(f.querySelectorAll("[data-p]"),function(g){var on=ps.indexOf(g.getAttribute("data-p"))>=0;g.classList.toggle("hl",on);g.classList.toggle("dim",!!e&&!on);});steps.forEach(function(s){s.classList.toggle("stephl",s===e);});}
   steps.forEach(function(s){s.classList.add("steplink");s.addEventListener("mouseenter",function(){hl(s);});s.addEventListener("mouseleave",function(){hl(null);});});
-  if(steps.length){var b=document.createElement("button");b.className="btn stepfig";b.textContent="▶ Show each step on the figure";var i=-1,tm=null;
-    var stop=function(){clearInterval(tm);tm=null;hl(null);b.textContent="▶ Show each step on the figure";};
-    b.onclick=function(){if(tm){stop();return;}i=-1;b.textContent="■ Stop";var nx=function(){i++;if(i>=steps.length){stop();return;}hl(steps[i]);};nx();tm=setInterval(nx,1900);};f.appendChild(b);}
+  if(steps.length){var b=document.createElement("button");b.className="btn stepfig";b.textContent="Show each step on the figure";var i=-1,tm=null;
+    var stop=function(){clearInterval(tm);tm=null;hl(null);b.textContent="Show each step on the figure";};
+    b.onclick=function(){if(tm){stop();return;}i=-1;b.textContent="Stop";var nx=function(){i++;if(i>=steps.length){stop();return;}hl(steps[i]);};nx();tm=setInterval(nx,1900);};f.appendChild(b);}
 });
 /* ---------- callout arrows ---------- */
 var RM=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -1243,7 +1287,7 @@ $$("[data-call]").forEach(function(el){el.classList.add("callme");var n=document
   n.innerHTML=el.dataset.call+' <svg viewBox="0 0 60 36" width="50" height="30"><path d="M3,8 C26,0 50,8 52,31" fill="none" stroke="#c0312b" stroke-width="2.4" stroke-linecap="round"/><path d="M44,25 L52,32 L57,22" fill="none" stroke="#c0312b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   el.insertBefore(n,el.firstChild);});
 var watch=$$(".dfig,[data-call]");
-if(RM||!("IntersectionObserver" in window)){watch.forEach(function(e){e.classList.add("seen","lit");});}
+if(true){watch.forEach(function(e){e.classList.add("seen","lit");});}
 else{var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add("seen","lit");io.unobserve(en.target);}});},{threshold:0.5});watch.forEach(function(e){io.observe(e);});}
 
 /* ---------- recall links under photos ---------- */
